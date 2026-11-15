@@ -1,0 +1,31 @@
+{
+  "edition": "v3",
+  "total": 615,
+  "catalogs": [
+    {
+      "index": 1,
+      "id": "items",
+      "entries": 209,
+      "file": "katalog_01.json"
+    },
+    {
+      "index": 2,
+      "id": "systems",
+      "entries": 179,
+      "file": "katalog_02.json"
+    },
+    {
+      "index": 3,
+      "id": "world",
+      "entries": 115,
+      "file": "katalog_03.json"
+    },
+    {
+      "index": 4,
+      "id": "other",
+      "entries": 112,
+      "file": "katalog_04.json"
+    }
+  ],
+  "historical_versus_proposals": "Each catalog entry has period/confidence/source; all new admin values are custom proposals"
+}

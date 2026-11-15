@@ -1,0 +1,1278 @@
+{
+  "created": "2026-11-15",
+  "type": "Abyssal Dominion VFX concept",
+  "total": 41,
+  "items": [
+    {
+      "id": "kanonenrauch",
+      "name": "Kanonenrauch",
+      "category": "Abschuss",
+      "visual_color": "#c9d7e0",
+      "animation_type": "muzzle",
+      "style": "classic",
+      "duration_seconds_design": 0.38,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "6–10",
+      "description": "Mündungsrauch nach Salvenfeuer; kurze Expansion und schnelle Alpha-Ausblendung",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kanonenrauch.gif",
+        "png": "effekte/kanonenrauch.png",
+        "spritesheet": "effekte/kanonenrauch_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "muendungsfeuer",
+      "name": "Mündungsfeuer",
+      "category": "Abschuss",
+      "visual_color": "#ffb33f",
+      "animation_type": "muzzle",
+      "style": "classic",
+      "duration_seconds_design": 0.22,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "9–14",
+      "description": "Blitz, Feuerkegel und rußige Funken am Abschusspunkt",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/muendungsfeuer.gif",
+        "png": "effekte/muendungsfeuer.png",
+        "spritesheet": "effekte/muendungsfeuer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_standard",
+      "name": "Kanonenkugel – Standard",
+      "category": "Kugelflug",
+      "visual_color": "#d6c4a6",
+      "animation_type": "travel",
+      "style": "classic",
+      "duration_seconds_design": 0.55,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "2–5",
+      "description": "Dunkle Kugel mit kurzer Rauchspur, geringe visuelle Größe",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_standard.gif",
+        "png": "effekte/kugel_standard.png",
+        "spritesheet": "effekte/kugel_standard_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_elite",
+      "name": "Perlen-/Elitekugel",
+      "category": "Kugelflug",
+      "visual_color": "#e7c96f",
+      "animation_type": "travel",
+      "style": "classic",
+      "duration_seconds_design": 0.65,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "6–10",
+      "description": "Goldener Funkenkern und hellere Flugspur",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_elite.gif",
+        "png": "effekte/kugel_elite.png",
+        "spritesheet": "effekte/kugel_elite_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_explosiv",
+      "name": "Explosivkugel",
+      "category": "Kugelflug",
+      "visual_color": "#ff9646",
+      "animation_type": "travel",
+      "style": "classic",
+      "duration_seconds_design": 0.68,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–16",
+      "description": "Orange glühender Kern und heiße Partikel",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_explosiv.gif",
+        "png": "effekte/kugel_explosiv.png",
+        "spritesheet": "effekte/kugel_explosiv_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_leucht",
+      "name": "Leuchtkugel",
+      "category": "Kugelflug",
+      "visual_color": "#7dffba",
+      "animation_type": "travel",
+      "style": "classic",
+      "duration_seconds_design": 0.68,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "8–14",
+      "description": "Neongrüne Kugeln mit Lichtschweif",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_leucht.gif",
+        "png": "effekte/kugel_leucht.png",
+        "spritesheet": "effekte/kugel_leucht_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_voodoo",
+      "name": "Voodoo-Kugel",
+      "category": "Kugelflug",
+      "visual_color": "#bb83ff",
+      "animation_type": "travel",
+      "style": "magic",
+      "duration_seconds_design": 0.68,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–18",
+      "description": "Violettmagischer Flugkörper mit Funken",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_voodoo.gif",
+        "png": "effekte/kugel_voodoo.png",
+        "spritesheet": "effekte/kugel_voodoo_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_eis",
+      "name": "Frostkugel",
+      "category": "Kugelflug",
+      "visual_color": "#7de5ff",
+      "animation_type": "travel",
+      "style": "ice",
+      "duration_seconds_design": 0.7,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–18",
+      "description": "Eiskristallkern mit frostigen Staubpartikeln",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_eis.gif",
+        "png": "effekte/kugel_eis.png",
+        "spritesheet": "effekte/kugel_eis_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_gift",
+      "name": "Giftkugel",
+      "category": "Kugelflug",
+      "visual_color": "#a3dc56",
+      "animation_type": "travel",
+      "style": "poison",
+      "duration_seconds_design": 0.76,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–14",
+      "description": "Grünliche giftige Flugspur",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_gift.gif",
+        "png": "effekte/kugel_gift.png",
+        "spritesheet": "effekte/kugel_gift_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_phosphor",
+      "name": "Phosphor-Kugel",
+      "category": "Kugelflug",
+      "visual_color": "#5fe8c6",
+      "animation_type": "travel",
+      "style": "fire",
+      "duration_seconds_design": 0.8,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "8–13",
+      "description": "Bläulich-grüner Nachglüheffekt",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_phosphor.gif",
+        "png": "effekte/kugel_phosphor.png",
+        "spritesheet": "effekte/kugel_phosphor_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kugel_kuerbis",
+      "name": "Kürbis-Kugel",
+      "category": "Kugelflug",
+      "visual_color": "#ffad34",
+      "animation_type": "travel",
+      "style": "event",
+      "duration_seconds_design": 0.75,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–18",
+      "description": "Orange Halloween-Munition mit grünem Funkenakzent",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kugel_kuerbis.gif",
+        "png": "effekte/kugel_kuerbis.png",
+        "spritesheet": "effekte/kugel_kuerbis_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kettenkugel",
+      "name": "Kettenkugel",
+      "category": "Kugelflug",
+      "visual_color": "#f1bd6a",
+      "animation_type": "chain",
+      "style": "classic",
+      "duration_seconds_design": 0.75,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "2–4",
+      "description": "Zwei Kugeln an einer Kette statt starrer Reihe",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kettenkugel.gif",
+        "png": "effekte/kettenkugel.png",
+        "spritesheet": "effekte/kettenkugel_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "panzerbrecher",
+      "name": "Panzerbrecher",
+      "category": "Kugelflug",
+      "visual_color": "#ff4f5f",
+      "animation_type": "travel",
+      "style": "classic",
+      "duration_seconds_design": 0.55,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "4–8",
+      "description": "Schneller, scharf definierter Projektilkern",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/panzerbrecher.gif",
+        "png": "effekte/panzerbrecher.png",
+        "spritesheet": "effekte/panzerbrecher_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "harpune",
+      "name": "Harpunenflug",
+      "category": "Harpunen",
+      "visual_color": "#cfb59c",
+      "animation_type": "harpoon",
+      "style": "classic",
+      "duration_seconds_design": 0.7,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "3–6",
+      "description": "Sichtbare Harpunenspitze mit schlanker Fluglinie",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/harpune.gif",
+        "png": "effekte/harpune.png",
+        "spritesheet": "effekte/harpune_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "harpune_elite",
+      "name": "Elite-Harpune",
+      "category": "Harpunen",
+      "visual_color": "#64d9f3",
+      "animation_type": "harpoon",
+      "style": "magic",
+      "duration_seconds_design": 0.7,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "5–9",
+      "description": "Energetische Harpunenspitze für Monsterkämpfe",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/harpune_elite.gif",
+        "png": "effekte/harpune_elite.png",
+        "spritesheet": "effekte/harpune_elite_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "salve_cluster",
+      "name": "Salve als Kugel-Cluster",
+      "category": "Salve",
+      "visual_color": "#edb36a",
+      "animation_type": "salvo",
+      "style": "classic",
+      "duration_seconds_design": 0.8,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–22",
+      "description": "Leicht zeitversetzter, lockerer Kugelhaufen: keine starre Geschossreihe",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/salve_cluster.gif",
+        "png": "effekte/salve_cluster.png",
+        "spritesheet": "effekte/salve_cluster_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "treffer_holz",
+      "name": "Treffer auf Holzrumpf",
+      "category": "Treffer",
+      "visual_color": "#d7b18a",
+      "animation_type": "impact",
+      "style": "classic",
+      "duration_seconds_design": 0.48,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "18–26",
+      "description": "Holzsplitter, kurzer Explosionsstern und Rauch",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/treffer_holz.gif",
+        "png": "effekte/treffer_holz.png",
+        "spritesheet": "effekte/treffer_holz_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "treffer_panzer",
+      "name": "Treffer auf Panzerung",
+      "category": "Treffer",
+      "visual_color": "#ffb37a",
+      "animation_type": "impact",
+      "style": "classic",
+      "duration_seconds_design": 0.42,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "16–24",
+      "description": "Funkenflug ohne übergroßen Bildschirmblitz",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/treffer_panzer.gif",
+        "png": "effekte/treffer_panzer.png",
+        "spritesheet": "effekte/treffer_panzer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "einschlag_feuer",
+      "name": "Feuer-Einschlag",
+      "category": "Einschlag",
+      "visual_color": "#ff6938",
+      "animation_type": "impact",
+      "style": "fire",
+      "duration_seconds_design": 0.9,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "28–36",
+      "description": "Glühender Explosionsring, Flammenkern, auslaufende Glut",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/einschlag_feuer.gif",
+        "png": "effekte/einschlag_feuer.png",
+        "spritesheet": "effekte/einschlag_feuer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "einschlag_eis",
+      "name": "Frost-Einschlag",
+      "category": "Einschlag",
+      "visual_color": "#88e9ff",
+      "animation_type": "impact",
+      "style": "ice",
+      "duration_seconds_design": 0.82,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "24–34",
+      "description": "Blau-weiße Eissplitter und schimmernder Ring",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/einschlag_eis.gif",
+        "png": "effekte/einschlag_eis.png",
+        "spritesheet": "effekte/einschlag_eis_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "einschlag_voodoo",
+      "name": "Voodoo-Einschlag",
+      "category": "Einschlag",
+      "visual_color": "#ad76ff",
+      "animation_type": "impact",
+      "style": "magic",
+      "duration_seconds_design": 0.92,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "25–36",
+      "description": "Violette Energieentladung, Radialpartikel und Runenring",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/einschlag_voodoo.gif",
+        "png": "effekte/einschlag_voodoo.png",
+        "spritesheet": "effekte/einschlag_voodoo_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "einschlag_gift",
+      "name": "Gift-Einschlag",
+      "category": "Einschlag",
+      "visual_color": "#a5e95e",
+      "animation_type": "impact",
+      "style": "poison",
+      "duration_seconds_design": 0.95,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "20–32",
+      "description": "Grüne Partikelwolke und kleiner Explosionskern",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/einschlag_gift.gif",
+        "png": "effekte/einschlag_gift.png",
+        "spritesheet": "effekte/einschlag_gift_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "wasser_einschlag",
+      "name": "Wassereinschlag bei Fehlschuss",
+      "category": "Einschlag",
+      "visual_color": "#83cbed",
+      "animation_type": "splash",
+      "style": "water",
+      "duration_seconds_design": 0.72,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "28–42",
+      "description": "Gischt nach nicht getroffenem Schuss",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/wasser_einschlag.gif",
+        "png": "effekte/wasser_einschlag.png",
+        "spritesheet": "effekte/wasser_einschlag_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "wasser_ring",
+      "name": "Ringwelle auf Wasser",
+      "category": "Einschlag",
+      "visual_color": "#64b7ed",
+      "animation_type": "ripple",
+      "style": "water",
+      "duration_seconds_design": 0.9,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–18",
+      "description": "Mehrere dünne Wasser-Ringe von der Kontaktstelle",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/wasser_ring.gif",
+        "png": "effekte/wasser_ring.png",
+        "spritesheet": "effekte/wasser_ring_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "konfetti",
+      "name": "Konfetti-Treffer",
+      "category": "Events",
+      "visual_color": "#ed87c2",
+      "animation_type": "confetti",
+      "style": "event",
+      "duration_seconds_design": 1,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "18–32",
+      "description": "Bunte Partikel fallen nach dem Treffer herab",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/konfetti.gif",
+        "png": "effekte/konfetti.png",
+        "spritesheet": "effekte/konfetti_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween-Kürbisexplosion",
+      "category": "Events",
+      "visual_color": "#ff963e",
+      "animation_type": "impact",
+      "style": "event",
+      "duration_seconds_design": 1.15,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "30–44",
+      "description": "Orange Funken und violette Partikel",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/halloween.gif",
+        "png": "effekte/halloween.png",
+        "spritesheet": "effekte/halloween_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kristalltreffer",
+      "name": "Kristall-Explosion",
+      "category": "Events",
+      "visual_color": "#d2adff",
+      "animation_type": "impact",
+      "style": "magic",
+      "duration_seconds_design": 1.1,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "32–48",
+      "description": "Kristallsplitter und magischer Ring",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kristalltreffer.gif",
+        "png": "effekte/kristalltreffer.png",
+        "spritesheet": "effekte/kristalltreffer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "blitztreffer",
+      "name": "Blitz-Einschlag",
+      "category": "Einschlag",
+      "visual_color": "#baf1ff",
+      "animation_type": "lightning",
+      "style": "magic",
+      "duration_seconds_design": 0.6,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "16–26",
+      "description": "Gestaffelte helle Blitze ohne Dauerglow",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/blitztreffer.gif",
+        "png": "effekte/blitztreffer.png",
+        "spritesheet": "effekte/blitztreffer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "schild_absorption",
+      "name": "Schild absorbiert Treffer",
+      "category": "Schild / HP",
+      "visual_color": "#5cb6ff",
+      "animation_type": "shield",
+      "style": "shield",
+      "duration_seconds_design": 0.7,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "8–12",
+      "description": "Kurzer halbtransparenter Schildpuls über dem Schiff",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/schild_absorption.gif",
+        "png": "effekte/schild_absorption.png",
+        "spritesheet": "effekte/schild_absorption_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "schild_bruch",
+      "name": "Schildbruch",
+      "category": "Schild / HP",
+      "visual_color": "#bf89ff",
+      "animation_type": "shieldbreak",
+      "style": "shield",
+      "duration_seconds_design": 0.8,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "24–36",
+      "description": "Sechseckiges Energiefeld zerfällt in Fragmente",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/schild_bruch.gif",
+        "png": "effekte/schild_bruch.png",
+        "spritesheet": "effekte/schild_bruch_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "hp_schaden",
+      "name": "HP-Schaden",
+      "category": "Schild / HP",
+      "visual_color": "#ff6970",
+      "animation_type": "impact",
+      "style": "classic",
+      "duration_seconds_design": 0.5,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "10–16",
+      "description": "Kurzer roter Trefferblitz und Partikel",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/hp_schaden.gif",
+        "png": "effekte/hp_schaden.png",
+        "spritesheet": "effekte/hp_schaden_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "kritischer_treffer",
+      "name": "Kritischer Treffer",
+      "category": "Schild / HP",
+      "visual_color": "#ffe28e",
+      "animation_type": "critical",
+      "style": "classic",
+      "duration_seconds_design": 0.75,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "28–40",
+      "description": "Doppelter Impaktring und stärkere Funken",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/kritischer_treffer.gif",
+        "png": "effekte/kritischer_treffer.png",
+        "spritesheet": "effekte/kritischer_treffer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "heilung",
+      "name": "Reparatur / Heilung",
+      "category": "Buff / Status",
+      "visual_color": "#72eab3",
+      "animation_type": "heal",
+      "style": "support",
+      "duration_seconds_design": 1.1,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "14–24",
+      "description": "Aufsteigende Lichtpartikel und sanftes Reparaturkreuz",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/heilung.gif",
+        "png": "effekte/heilung.png",
+        "spritesheet": "effekte/heilung_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "schild_laden",
+      "name": "Schild aufladen",
+      "category": "Buff / Status",
+      "visual_color": "#7bc8ff",
+      "animation_type": "heal",
+      "style": "shield",
+      "duration_seconds_design": 1.2,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–20",
+      "description": "Blaue Partikel spiralförmig zum Schiff",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/schild_laden.gif",
+        "png": "effekte/schild_laden.png",
+        "spritesheet": "effekte/schild_laden_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "verbrennen",
+      "name": "Brennt / DoT",
+      "category": "Buff / Status",
+      "visual_color": "#ff974a",
+      "animation_type": "status",
+      "style": "fire",
+      "duration_seconds_design": 1.3,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–24",
+      "description": "Leichte Flammen über Ziel; Schäden gesondert berechnen",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/verbrennen.gif",
+        "png": "effekte/verbrennen.png",
+        "spritesheet": "effekte/verbrennen_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "vergiftung",
+      "name": "Vergiftet / DoT",
+      "category": "Buff / Status",
+      "visual_color": "#9dd653",
+      "animation_type": "status",
+      "style": "poison",
+      "duration_seconds_design": 1.3,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–24",
+      "description": "Grüne aufsteigende Gaspartikel",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/vergiftung.gif",
+        "png": "effekte/vergiftung.png",
+        "spritesheet": "effekte/vergiftung_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "fluch",
+      "name": "Voodoo-Fluch",
+      "category": "Buff / Status",
+      "visual_color": "#ab75ed",
+      "animation_type": "status",
+      "style": "magic",
+      "duration_seconds_design": 1.3,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "12–24",
+      "description": "Violette Partikel und gedämpfte Puls-Aura",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/fluch.gif",
+        "png": "effekte/fluch.png",
+        "spritesheet": "effekte/fluch_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "versenken",
+      "name": "NPC/Schiff versenkt",
+      "category": "Schiffsstatus",
+      "visual_color": "#f0a869",
+      "animation_type": "sink",
+      "style": "classic",
+      "duration_seconds_design": 1.5,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "36–54",
+      "description": "Explosion mit Rauchauslauf; Sinkbewegung im Spielcode",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/versenken.gif",
+        "png": "effekte/versenken.png",
+        "spritesheet": "effekte/versenken_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "schockwelle",
+      "name": "Boss-Schockwelle",
+      "category": "Monster / Boss",
+      "visual_color": "#7ba7ff",
+      "animation_type": "ripple",
+      "style": "magic",
+      "duration_seconds_design": 1,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "26–40",
+      "description": "Großer Ring für Boss-Fähigkeit, Reichweite als Spiellogik",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/schockwelle.gif",
+        "png": "effekte/schockwelle.png",
+        "spritesheet": "effekte/schockwelle_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "boss_spawn",
+      "name": "Boss erscheint",
+      "category": "Monster / Boss",
+      "visual_color": "#d49aff",
+      "animation_type": "portal",
+      "style": "magic",
+      "duration_seconds_design": 1.4,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "30–44",
+      "description": "Drehender Runenkreis und zentraler Portaleffekt",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/boss_spawn.gif",
+        "png": "effekte/boss_spawn.png",
+        "spritesheet": "effekte/boss_spawn_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    },
+    {
+      "id": "turm_treffer",
+      "name": "Gildenturm-Treffer",
+      "category": "Insel / Turm",
+      "visual_color": "#f6b06c",
+      "animation_type": "impact",
+      "style": "classic",
+      "duration_seconds_design": 0.8,
+      "frames": 16,
+      "fps_preview": 14.3,
+      "estimated_particles_range": "22–32",
+      "description": "Stein-, Metall- und Funkenpartikel für Turmkampf",
+      "stages": [
+        "Mündung / Trigger",
+        "Flug / Aufbau",
+        "Kontakt / Treffer",
+        "Nachwirkung / Fade"
+      ],
+      "files": {
+        "gif": "effekte/turm_treffer.gif",
+        "png": "effekte/turm_treffer.png",
+        "spritesheet": "effekte/turm_treffer_atlas.png"
+      },
+      "recommended": {
+        "browser_2d": "sprite atlas / 30–60 fps interpolation",
+        "android_3d": "billboard particles + shader optional",
+        "max_simultaneous_fx": "quality budget, distance culling"
+      },
+      "source_status": "Abyssal Dominion Eigenentwicklung; kein Seafight-Original",
+      "damage_logic": "rein kosmetisch; Schaden ausschließlich serverseitig berechnen"
+    }
+  ]
+}

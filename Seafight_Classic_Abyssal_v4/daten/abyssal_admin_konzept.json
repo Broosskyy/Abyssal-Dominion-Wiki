@@ -1,0 +1,274 @@
+{
+  "project": "Abyssal Dominion",
+  "version": "admin-console-concept-v1",
+  "status": "Functional offline UI mock; NOT connected to any live account, game or database",
+  "game_engine": "Godot 4.7.x / Crossplay Browser and App",
+  "roles": [
+    {
+      "id": "viewer",
+      "name": "Support / Beobachter",
+      "permissions": [
+        "players.read",
+        "audit.read"
+      ]
+    },
+    {
+      "id": "moderator",
+      "name": "Moderator",
+      "permissions": [
+        "players.read",
+        "players.mute",
+        "reports.view",
+        "audit.read"
+      ]
+    },
+    {
+      "id": "gm",
+      "name": "Game Master",
+      "permissions": [
+        "players.read",
+        "players.teleport",
+        "npc.spawn.test",
+        "events.preview",
+        "audit.read"
+      ]
+    },
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "permissions": [
+        "players.*",
+        "content.preview",
+        "economy.grant.staging",
+        "world.*",
+        "audit.*"
+      ]
+    },
+    {
+      "id": "owner",
+      "name": "Owner / Superadmin",
+      "permissions": [
+        "*",
+        "role.manage",
+        "config.publish",
+        "emergency.freeze"
+      ]
+    }
+  ],
+  "layout": {
+    "navigation": [
+      "Dashboard",
+      "Spieler & Support",
+      "Welt & NPCs",
+      "Inhalte & Assets",
+      "Wirtschaft",
+      "Berechtigungen & Audit"
+    ],
+    "desktop": "Dunkle maritime Admin-Konsole, linke Navigation, Statusmetriken, rechte Kontext-Aktionen",
+    "mobile": "Einspaltige Karten, große Buttons, horizontale Tabs; kein überlappendes UI"
+  },
+  "admin_map": {
+    "id": "ADM-01",
+    "name": "Zitadelle der Tiefen",
+    "access": "server-role owner/admin/gm",
+    "visibility": "private instanced",
+    "tower_slots": 10,
+    "entrance": "south open harbor 2D/3D shared navigation",
+    "test_spawn": "safe zone; independent of live economy",
+    "notes": "Large island with unobstructed entrance, central fortress, 10 towers, separate dock and testing sea."
+  },
+  "ships": [
+    {
+      "id": "ADM-IRONGUARD",
+      "name": "Eiserner Wächter",
+      "look": "Black iron hull, crimson accents, sharp military silhouette, heavy side cannons",
+      "image": "grafiken/admin_iron_guard.webp",
+      "test_hp": 280000,
+      "test_shield": 180000,
+      "role": "PVE testing / defense"
+    },
+    {
+      "id": "ADM-ROYALTIDE",
+      "name": "Kronenflut",
+      "look": "Royal blue fabric, gold bow ornaments, tall symmetric sails, regal ship",
+      "image": "grafiken/admin_royal_tide.webp",
+      "test_hp": 260000,
+      "test_shield": 210000,
+      "role": "Events / official appearance"
+    },
+    {
+      "id": "ADM-VOIDREAPER",
+      "name": "Leerenrufer",
+      "look": "Dark violet energy, spectral sails, void effects, very different bow",
+      "image": "grafiken/admin_void_reaper.webp",
+      "test_hp": 240000,
+      "test_shield": 240000,
+      "role": "GM test encounter / special effect showcase"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "ADM-CANNON-01",
+      "name": "Souverän-Kanone",
+      "attack_base": 120,
+      "extra_pve": 80,
+      "reload_s": 5,
+      "range_tiles": 32,
+      "inventory": "role-bound",
+      "economy": "nontradeable; test instance only",
+      "image": "grafiken/admin_cannon.webp"
+    },
+    {
+      "id": "ADM-AMMO-01",
+      "name": "Sternenbrand-Kugeln",
+      "base_damage": 125,
+      "bonus": "red-gold trail; crater burst",
+      "image": "grafiken/admin_ammo.webp"
+    },
+    {
+      "id": "ADM-AMMO-02",
+      "name": "Abgrund-Echos",
+      "base_damage": 90,
+      "bonus": "violet clustered volley, no permanent status in production",
+      "image": "grafiken/admin_ammo.webp"
+    },
+    {
+      "id": "ADM-AMMO-03",
+      "name": "Prüfgeschosse",
+      "base_damage": 0,
+      "bonus": "hitbox, targeting and VFX test only",
+      "image": "grafiken/admin_ammo.webp"
+    },
+    {
+      "id": "ADM-HARPOON-01",
+      "name": "Dreizack der Tiefe",
+      "base_damage": 650,
+      "bonus": "monster-only in private test instance",
+      "image": "grafiken/admin_harpoon.webp"
+    }
+  ],
+  "items": [
+    {
+      "id": "ADM-ITEM-01",
+      "name": "Kartenkompass",
+      "effect": "Teleport request to admin private test island; logs actor/target",
+      "image": "grafiken/admin_compass.webp"
+    },
+    {
+      "id": "ADM-ITEM-02",
+      "name": "Wachtersiegel",
+      "effect": "temporary invulnerability for private tests; disabled for public combat",
+      "image": "grafiken/admin_crest.webp"
+    },
+    {
+      "id": "ADM-ITEM-03",
+      "name": "Eventfackel",
+      "effect": "preview event scheduler; publish needs owner approval",
+      "image": "grafiken/admin_crest.webp"
+    },
+    {
+      "id": "ADM-ITEM-04",
+      "name": "Fehlerfinder",
+      "effect": "non-damaging target marker and coordinate overlay",
+      "image": "grafiken/admin_compass.webp"
+    },
+    {
+      "id": "ADM-ITEM-05",
+      "name": "Test-Beutebox",
+      "effect": "controlled staging loot; no normal player distribution",
+      "image": "grafiken/admin_crest.webp"
+    }
+  ],
+  "tools": [
+    {
+      "section": "Spieler",
+      "actions": [
+        "lookup account",
+        "view progression",
+        "support ticket",
+        "temporary mute",
+        "temporary ban (approval)",
+        "restore stuck ship",
+        "safe teleport",
+        "reset PvE combat state"
+      ],
+      "minimum_role": "moderator/gm depending on action"
+    },
+    {
+      "section": "Welt & Server",
+      "actions": [
+        "online player list",
+        "crossplay ping/status",
+        "zone load",
+        "NPC spawn test",
+        "monster spawn test",
+        "guild tower health",
+        "scheduled maintenance",
+        "event dry-run"
+      ],
+      "minimum_role": "gm"
+    },
+    {
+      "section": "Economy",
+      "actions": [
+        "inspect item ledger",
+        "preview grant",
+        "grant staging only",
+        "refund request",
+        "audit currency change",
+        "balance export"
+      ],
+      "minimum_role": "admin/owner"
+    },
+    {
+      "section": "Assets & Content",
+      "actions": [
+        "ship design registry",
+        "cannon/ammo value registry",
+        "effect preview",
+        "publish gated patch",
+        "version rollback plan"
+      ],
+      "minimum_role": "admin/owner"
+    },
+    {
+      "section": "Security",
+      "actions": [
+        "RBAC",
+        "two-factor authentication",
+        "server authoritative actions",
+        "audit logs with immutable IDs",
+        "rate limits",
+        "dual approval for high-risk grants",
+        "staging/live separation"
+      ],
+      "minimum_role": "owner"
+    }
+  ],
+  "server_security": {
+    "source_of_truth": "server",
+    "require_authenticated_role": true,
+    "default_deny": true,
+    "two_person_approval": [
+      "currency.grant.live",
+      "inventory.grant.live",
+      "config.publish.live",
+      "role.manage"
+    ],
+    "audit_log_fields": [
+      "event_id",
+      "at_utc",
+      "actor_user_id",
+      "actor_role",
+      "action",
+      "target",
+      "reason",
+      "environment",
+      "before",
+      "after",
+      "result"
+    ],
+    "prevent": "No client-side trust. No localStorage admin flags. No public PvP advantages. Grant IDs bound to owner and provenance. Revoke on role removal. Separate test and production."
+  },
+  "balances_note": "All admin asset combat numbers are preliminary ORIGINAL Abyssal testing proposals, never historical Seafight stats."
+}
