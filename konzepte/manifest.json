@@ -1,0 +1,520 @@
+{
+  "version": "2.0",
+  "origin": "original uploaded DOCX zip",
+  "canonical": "CON-25",
+  "documents": 26,
+  "categories": {
+    "vision": {
+      "name": "Vision, Bedienung & Steuerung",
+      "sections": 74,
+      "tables": 1,
+      "images": 5,
+      "words": 2521
+    },
+    "kampf": {
+      "name": "Kampf, Munition & VFX",
+      "sections": 97,
+      "tables": 36,
+      "images": 0,
+      "words": 3284
+    },
+    "schiffe": {
+      "name": "Schiffe, Flotte & Ausrüstung",
+      "sections": 42,
+      "tables": 21,
+      "images": 16,
+      "words": 1444
+    },
+    "progression": {
+      "name": "Level, Fortschritt & Endgame",
+      "sections": 34,
+      "tables": 18,
+      "images": 0,
+      "words": 868
+    },
+    "welt": {
+      "name": "Seekarten, Häfen, NPCs & Monster",
+      "sections": 44,
+      "tables": 28,
+      "images": 9,
+      "words": 825
+    },
+    "pve": {
+      "name": "PvE, Quests, Kessel & Events",
+      "sections": 116,
+      "tables": 61,
+      "images": 0,
+      "words": 2192
+    },
+    "pvp": {
+      "name": "PvP, Gilden & Gildeninseln",
+      "sections": 119,
+      "tables": 70,
+      "images": 0,
+      "words": 1836
+    },
+    "wirtschaft": {
+      "name": "Wirtschaft, Loot, Markt & Shop",
+      "sections": 52,
+      "tables": 34,
+      "images": 0,
+      "words": 785
+    },
+    "ui": {
+      "name": "UI, HUD, Werft & Mobile UX",
+      "sections": 22,
+      "tables": 9,
+      "images": 0,
+      "words": 286
+    },
+    "server": {
+      "name": "Multiplayer, Global/Test & Crossplay",
+      "sections": 48,
+      "tables": 4,
+      "images": 0,
+      "words": 1826
+    },
+    "admin": {
+      "name": "Admin, GM, Staff & Moderation",
+      "sections": 38,
+      "tables": 0,
+      "images": 0,
+      "words": 1668
+    },
+    "web": {
+      "name": "Webplattform, Account & Support",
+      "sections": 49,
+      "tables": 0,
+      "images": 0,
+      "words": 1786
+    },
+    "liveops": {
+      "name": "Analytics, LiveOps & Veröffentlichung",
+      "sections": 37,
+      "tables": 2,
+      "images": 8,
+      "words": 5378
+    },
+    "begleiter": {
+      "name": "Begleiter, Artefakte & AFK",
+      "sections": 17,
+      "tables": 0,
+      "images": 0,
+      "words": 731
+    },
+    "assets": {
+      "name": "Grafiken, Schiffsassets & Produktionsliste",
+      "sections": 30,
+      "tables": 14,
+      "images": 2,
+      "words": 809
+    },
+    "planung": {
+      "name": "Roadmap, QA & Designentscheidungen",
+      "sections": 19,
+      "tables": 6,
+      "images": 0,
+      "words": 443
+    }
+  },
+  "pictures": 39,
+  "tables": 304,
+  "sections": 838,
+  "source_doc_ids": [
+    "CON-25",
+    "CON-03",
+    "CON-26"
+  ],
+  "pictureMeta": [
+    {
+      "sha": "7a579db607b7e62d",
+      "source": "/word/media/image1.png",
+      "bytes": 634568,
+      "thumbnailBytes": 67836,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "27e5e849d2e68a79",
+      "source": "/word/media/image2.jpg",
+      "bytes": 196416,
+      "thumbnailBytes": 18098,
+      "size": [
+        780,
+        360
+      ]
+    },
+    {
+      "sha": "97f628770e2b1a2f",
+      "source": "/word/media/image3.png",
+      "bytes": 582389,
+      "thumbnailBytes": 64072,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "53a0729b49e6fd7f",
+      "source": "/word/media/image4.png",
+      "bytes": 250468,
+      "thumbnailBytes": 19248,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "b1dc2d04c5469048",
+      "source": "/word/media/image5.png",
+      "bytes": 260197,
+      "thumbnailBytes": 20344,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "6383cfa89ce00c01",
+      "source": "/word/media/image6.png",
+      "bytes": 386660,
+      "thumbnailBytes": 32068,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "bf6923c10bae031c",
+      "source": "/word/media/image7.png",
+      "bytes": 280256,
+      "thumbnailBytes": 23234,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "2145b4e874b85bad",
+      "source": "/word/media/image8.png",
+      "bytes": 2460075,
+      "thumbnailBytes": 51994,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "764c6741449e12ca",
+      "source": "/word/media/image9.png",
+      "bytes": 345043,
+      "thumbnailBytes": 32754,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "5d8d4cb857021cb4",
+      "source": "/word/media/image10.png",
+      "bytes": 413316,
+      "thumbnailBytes": 42654,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "f8e4d510f859432c",
+      "source": "/word/media/image11.png",
+      "bytes": 507142,
+      "thumbnailBytes": 54484,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "51dd266fbed2007d",
+      "source": "/word/media/image12.png",
+      "bytes": 446942,
+      "thumbnailBytes": 47326,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "e8fcd5bc00728817",
+      "source": "/word/media/image13.png",
+      "bytes": 434569,
+      "thumbnailBytes": 42902,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "9de5919aeed3d034",
+      "source": "/word/media/image14.png",
+      "bytes": 377602,
+      "thumbnailBytes": 35252,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "5add412fbf4800f9",
+      "source": "/word/media/image15.png",
+      "bytes": 418422,
+      "thumbnailBytes": 38494,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "1992ca17a398b606",
+      "source": "/word/media/image16.png",
+      "bytes": 311483,
+      "thumbnailBytes": 28500,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "71bdfb2cfab10036",
+      "source": "/word/media/image17.png",
+      "bytes": 364039,
+      "thumbnailBytes": 33512,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "0408d7ca0a9656e1",
+      "source": "/word/media/image18.png",
+      "bytes": 275994,
+      "thumbnailBytes": 24862,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "0c9c14da045da20b",
+      "source": "/word/media/image19.png",
+      "bytes": 177689,
+      "thumbnailBytes": 16304,
+      "size": [
+        757,
+        480
+      ]
+    },
+    {
+      "sha": "88aaf19ab06e7291",
+      "source": "/word/media/image20.jpg",
+      "bytes": 185465,
+      "thumbnailBytes": 18392,
+      "size": [
+        756,
+        480
+      ]
+    },
+    {
+      "sha": "edaabcd8989b8fbb",
+      "source": "/word/media/image21.png",
+      "bytes": 295871,
+      "thumbnailBytes": 34568,
+      "size": [
+        753,
+        480
+      ]
+    },
+    {
+      "sha": "823b0e6552b41b05",
+      "source": "/word/media/image22.png",
+      "bytes": 440536,
+      "thumbnailBytes": 46114,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "d7d5b1d0386717a9",
+      "source": "/word/media/image23.png",
+      "bytes": 2542884,
+      "thumbnailBytes": 46564,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "5d86a187cea13aeb",
+      "source": "/word/media/image24.png",
+      "bytes": 286902,
+      "thumbnailBytes": 26954,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "ea1cbe6ed70a7e64",
+      "source": "/word/media/image25.png",
+      "bytes": 456305,
+      "thumbnailBytes": 41364,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "17760f005de43b14",
+      "source": "/word/media/image26.png",
+      "bytes": 580303,
+      "thumbnailBytes": 65924,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "884be7587ea6170b",
+      "source": "/word/media/image27.png",
+      "bytes": 476730,
+      "thumbnailBytes": 49518,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "e8df13e2c89b43b2",
+      "source": "/word/media/image28.png",
+      "bytes": 521342,
+      "thumbnailBytes": 57028,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "6767241d74618c10",
+      "source": "/word/media/image29.png",
+      "bytes": 534628,
+      "thumbnailBytes": 61912,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "22f0766a6d81d678",
+      "source": "/word/media/image30.png",
+      "bytes": 368461,
+      "thumbnailBytes": 39740,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "946bff83ecd9974d",
+      "source": "/word/media/image31.png",
+      "bytes": 447966,
+      "thumbnailBytes": 47386,
+      "size": [
+        720,
+        480
+      ]
+    },
+    {
+      "sha": "77a69616378d63fd",
+      "source": "/word/media/image32.png",
+      "bytes": 111749,
+      "thumbnailBytes": 13182,
+      "size": [
+        780,
+        459
+      ]
+    },
+    {
+      "sha": "57e3aa9860b67b95",
+      "source": "/word/media/image33.png",
+      "bytes": 76450,
+      "thumbnailBytes": 10782,
+      "size": [
+        780,
+        456
+      ]
+    },
+    {
+      "sha": "cf0955862479fb6b",
+      "source": "/word/media/image34.png",
+      "bytes": 114625,
+      "thumbnailBytes": 13232,
+      "size": [
+        780,
+        459
+      ]
+    },
+    {
+      "sha": "8e9ffcecc6137e7a",
+      "source": "/word/media/image35.png",
+      "bytes": 83997,
+      "thumbnailBytes": 10296,
+      "size": [
+        780,
+        459
+      ]
+    },
+    {
+      "sha": "ee6ca913cad821a7",
+      "source": "/word/media/image36.png",
+      "bytes": 104309,
+      "thumbnailBytes": 8954,
+      "size": [
+        780,
+        251
+      ]
+    },
+    {
+      "sha": "f810a713b245abd4",
+      "source": "/word/media/image37.png",
+      "bytes": 114548,
+      "thumbnailBytes": 13810,
+      "size": [
+        780,
+        459
+      ]
+    },
+    {
+      "sha": "b43cd7f69b6620f4",
+      "source": "/word/media/image38.png",
+      "bytes": 128384,
+      "thumbnailBytes": 12950,
+      "size": [
+        780,
+        459
+      ]
+    },
+    {
+      "sha": "58845f12bbde28bf",
+      "source": "/word/media/image39.png",
+      "bytes": 125556,
+      "thumbnailBytes": 14900,
+      "size": [
+        780,
+        459
+      ]
+    }
+  ]
+}
