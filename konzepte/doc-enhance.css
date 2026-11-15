@@ -1,0 +1,13 @@
+/* Conservative enhancements for the 26 unchanged Word text/table views */
+:focus-visible{outline:3px solid #f4cf90;outline-offset:3px}
+.global-search-link{display:inline-block;margin:0 12px 8px 0;border:1px solid #65879d;background:#164158;color:#ffdfaa;border-radius:8px;padding:8px 11px;text-decoration:none;font-size:12px;font-weight:750}
+.skip-link{position:absolute;left:12px;top:-150px;background:#efd19c;color:#10283b;z-index:40;padding:8px 12px;border-radius:8px}.skip-link:focus{top:10px}
+.to-top{position:fixed;right:16px;bottom:16px;border:1px solid #7795af;background:#1c526c;color:#fff;width:44px;height:44px;border-radius:50%;font-size:21px;z-index:40;cursor:pointer;box-shadow:0 4px 14px #0006}
+.to-top[hidden]{display:none!important}
+.table-wrap,.tablewrap{max-width:100%;overflow-x:auto;scrollbar-width:thin;overscroll-behavior-inline:contain}
+.table-wrap:focus-visible,.tablewrap:focus-visible{outline:3px solid #e5ca92}
+.table-wrap table,.tablewrap table{min-width:580px}
+.word-section,.bodytext h2,.bodytext h3{scroll-margin-top:85px}
+@media(max-width:700px){main{padding:16px 12px 55px}.bodytext{padding:13px}.bodytext .table-wrap{margin-left:-5px;margin-right:-5px}.bodytext table{min-width:650px}.hero{padding:17px}.global-search-link{display:inline-block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{header,.to-top,.global-search-link,.skip-link{display:none!important}body{background:white!important;color:#111!important}.bodytext,.archivebox,.card{background:white!important;color:#111!important}.table-wrap{overflow:visible!important}table{font-size:9px;min-width:0!important;color:#111!important}}
