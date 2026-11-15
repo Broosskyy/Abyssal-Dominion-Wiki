@@ -1,11 +1,24 @@
-# Abyssal Dominion Wiki V4
+# Seafight Classic & Battle of Sea – Referenzwiki
 
-[Neue V4 öffnen](./Seafight_Classic_Abyssal_v4/index.html) · [Alte V3](./Seafight_Classic_Abyssal_v3/index.html)
+Diese Wiki ist **in erster Linie ein dokumentiertes Referenzarchiv zu den originalen Spielen** und kein eigenständiges Abyssal-Dominion-Artbook.
 
-8 Module: Items, Schiffssysteme, Gegner/Welt, zusätzliche Inhalte, Kampfrechner, Admin-Studio, Effekte/Animationen und Chat/Server. GitHub-Webversion mit 41 animierten SVG-Konzeptvorschauen und wiederverwendeten lokalen V3-Designgrafiken. Die originalen GIF-, PNG-Spritesheet- und MP4-Dateien des V4-Pakets sind in diesem Commit **noch nicht** enthalten. Sie befinden sich im lokal generierten V4-ZIP aus der ChatGPT-Konversation.
+**[▶ Referenzwiki (GitHub Pages)](https://broosskyy.github.io/Abyssal-Dominion-Wiki/)**
 
-**Serverstatus:** Global und Test sind die einzigen vorgesehenen Realms. HTML-Chat ist Demo. Der separate Python-WebSocket-Prototyp und Godot-Adapter liegen im V4-ZIP, sind hier noch nicht importiert und nicht live bereitgestellt.
+## Schwerpunkt
+- **Seafight Classic (2006–2014):** Munition, Kanonen, Harpunen, Preise, Kampfwerte, Schiffsdesigns, NPCs, Monster, Inseln, Gildentürme, Talente, Kastelle, Decks, Kessel, Events und historische Spielmechanik.
+- **Battle of Sea:** Gameplay, Menüs, Schiffsdesigns, Kanonen, Projektilflug, Spezialmunition, Treffer- und Einschlageffekte, Änderungen und Update-Historie.
+- **Originalbilder und Videos:** Extern verlinkte Aufnahmen mit Herkunft, Datierung und Quellenstatus – kein erfundener Ersatz für originale Spielgrafiken.
 
-## GitHub Pages
+## Kataloge
+- [01 · Munition, Kanonen, Harpunen, Gegenstände](Seafight_Classic_Abyssal_v4/01_items.html)
+- [02 · HP, Voodoo, Mannschaft, Talente, Kastelle, Decks](Seafight_Classic_Abyssal_v4/02_systeme.html)
+- [03 · NPCs, Monster, Inseln und Türme](Seafight_Classic_Abyssal_v4/03_welt.html)
+- [04 · Weitere Spielinhalte und Events](Seafight_Classic_Abyssal_v4/04_inhalte.html)
 
-Settings → Pages → Deploy from a branch → main / root. Startdatei: index.html. Keine Zugehörigkeit zu Bigpoint/Seafight; historische Angaben dienen der Recherche.
+## Eigene Entwicklungsentwürfe
+Das frühere [Abyssal-Entwicklungsarchiv V4](Seafight_Classic_Abyssal_v4/index.html) bleibt erhalten, ist aber strikt **getrennt vom historischen Referenzmaterial**. Eigene Spielgrafiken dürfen nicht als Originalscreenshots oder Originalanimationen ausgegeben werden.
+
+## Quellenstatus
+Die historischen Screenshots bleiben den jeweiligen Rechteinhabern zugeordnet und werden über ihre Ursprungsseiten eingebunden oder verlinkt. Nicht mehr verfügbare Fremdbilder werden als fehlend gekennzeichnet. Daten aus nachträglich bearbeiteten FAQs werden nicht ohne Zeitbeleg auf 2006–2014 zurückdatiert.
+
+Nicht offizielles Fan-/Recherchearchiv, keine Zugehörigkeit zu Bigpoint/Seafight oder Battle of Sea.
