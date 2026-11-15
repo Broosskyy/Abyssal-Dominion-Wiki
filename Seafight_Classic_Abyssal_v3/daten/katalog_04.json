@@ -1,0 +1,3185 @@
+{
+  "edition": "v3.0 / 15.11.2026",
+  "focus": "Historischer Seafight-Vergleich 2006–2014",
+  "id": "other",
+  "entries": [
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 2",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "1.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 3",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "3.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 4",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "6.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 5",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "9.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 6",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "15.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 7",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "40.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 8",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "50.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 9",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "60.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 10",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "70.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 11",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "80.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 12",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "85.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 13",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "90.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 14",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "95.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 15",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "100.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 16",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "110.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 17",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "120.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 18",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "130.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 19",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "140.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenprüfung auf Level 20",
+      "description": "Prüfung regulär absolvieren oder 2013 dokumentierte Überspringoption gegen Perlen.",
+      "values": {
+        "Überspringen": "150.000 Perlen"
+      },
+      "period": "November 2013",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenlevel",
+      "description": "Steuert zugängliche Karten, Quests, Prüfungen. ",
+      "values": {
+        "Klassische Stufen": "bis Level 20"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Elitelevel",
+      "description": "Steigt durch Elitepunkte, schaltet Design-/Schadensboni frei.",
+      "values": {
+        "Designbeispiel": "Bifröst 2013: Staffeln bis Elite 27"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Erfahrungspunkte (EP)",
+      "description": "Kämpfe, Aufgaben, Prüfungen und Bonusmaps.",
+      "values": {
+        "Auswirkung": "Piratenfortschritt / Rang"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "MAP14"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Elitepunkte (ELP)",
+      "description": "Elite-Munition und Elite-Fortschritt.",
+      "values": {
+        "Hinweis": "nicht mit EP verwechseln"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Battlepoints",
+      "description": "PvP-Wertung mit Rangstufen.",
+      "values": {
+        "Quelle": "Seekarten- / Rangsystem"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Progression & Prüfungen",
+      "name": "Piratenrang",
+      "description": "Spieler-Prestigerang.",
+      "values": {
+        "Abgrenzung": "kein NPC-Level"
+      },
+      "period": "2006–2014, Details versionsabhängig",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Historisch, Detailwerte offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Koordinaten-Quests",
+      "description": "Ziele mit festgelegten Koordinaten abfahren.",
+      "values": {
+        "Bedingung": "auf der Questkarte bleiben"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "MAP14"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "NPC-Jagdquest",
+      "description": "Anzahl bestimmter NPCs versenken.",
+      "values": {
+        "Kartenwechsel": "laut Quest-FAQ möglich"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "MAP14"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Monsterjagdquest",
+      "description": "Monster mit Harpunen erlegen.",
+      "values": {
+        "Kartenwechsel": "laut Quest-FAQ möglich"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "MAP14"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Piratenprüfung",
+      "description": "Aufgaben zur Freischaltung höherer Karten.",
+      "values": {
+        "Alternative": "Überspringen gegen Perlen (2013)"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "TEST13"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Questbelohnungen",
+      "description": "Gold, Perlen, EP, Items; je Quest unterschiedlich.",
+      "values": {
+        "Regel": "Quests und Prüfung nicht parallel"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "MAP14"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Logbuch",
+      "description": "Detaillierte Chronik für Beute und Aktionen.",
+      "values": {
+        "Aufzeichnung": "Belohnungen / Fortschritt"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Quests & Aufgaben",
+      "name": "Tägliche Quests",
+      "description": "In späteren Fassungen dokumentiert; genaue Einführung offen.",
+      "values": {
+        "2014-Werte": "nicht belegt"
+      },
+      "period": "2013er FAQ, Bearbeitungen möglich",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "FAQ / Zeitversion prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Kessel von Aruba",
+      "description": "Mojo-Glücksspiel: Bonusmapteile und andere Belohnungen.",
+      "values": {
+        "Karten": "Virgo, Capricornus, Sagittarius, Cancer"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Virgo",
+      "description": "Bonusmap mit einzelnen NPC-Wellen.",
+      "values": {
+        "Zusammenbau": "Schriftrollenteile aus Kessel"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Capricornus",
+      "description": "Bonusmap mit NPC-Wellen.",
+      "values": {
+        "Zusammenbau": "Schriftrollenteile aus Kessel"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Sagittarius",
+      "description": "Bonusmap mit NPC-Wellen.",
+      "values": {
+        "Zusammenbau": "Schriftrollenteile aus Kessel"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Cancer",
+      "description": "Bonusmap mit NPC-Wellen.",
+      "values": {
+        "Zusammenbau": "Schriftrollenteile aus Kessel"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Aquarius",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Aries",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Gemini",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Libra",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Leo",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Taurus",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Pisces",
+      "description": "Zeitweise käuflich erwerbbare Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "zeitlich begrenzt"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Scorpio",
+      "description": "Sonderkarte über Saba-Lotterie.",
+      "values": {
+        "Freischaltung": "mögliche Lotteriebelohnung"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Pumpkin",
+      "description": "Halloween-Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "Events"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Snowflake",
+      "description": "Winter-Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "Events"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Winter",
+      "description": "Winter-Event-Bonusmap.",
+      "values": {
+        "Verfügbarkeit": "Events"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Bonusmap-Wellen",
+      "description": "NPC-Gruppen innerhalb einer Bonusmap.",
+      "values": {
+        "Belohnung": "pro Welle und Abschluss",
+        "Rückkehr": "Fortschritt laut FAQ speicherbar"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Bonusmap-Transfer",
+      "description": "15-Sekunden-Countdown vor Teleport.",
+      "values": {
+        "Abbruch": "Bewegen, Angreifen, getroffen werden"
+      },
+      "period": "2013–2014",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Offizielles FAQ – nachträgliche Änderungen möglich",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Sonnenpiraten-Raid",
+      "description": "PvE-/PvP-Sonderkarte mit Admiralspawn.",
+      "values": {
+        "Ab Dez. 2014": "200 NPCs für Admiral statt 150"
+      },
+      "period": "2013–2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Bonusmaps, Raids & Mojo",
+      "name": "Behemoth-Angriff",
+      "description": "Weitere Raidkarte.",
+      "values": {
+        "Ab Dez. 2014": "mindestens 800 Perlen statt 500 pro betreffendem NPC"
+      },
+      "period": "2013–2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Seakarte / Schiffsteuerung",
+      "description": "Seekarte mit Mausklicksteuerung und Zielwahl.",
+      "values": {
+        "Navigation": "per Klick / Koordinatenoption"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "https://images.cgames.de/images/gsgp/287/seafight_2199298.jpg",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Minimap",
+      "description": "Schiffe/NPCs/Spieler als Marker.",
+      "values": {
+        "Spieler": "grüner Punkt",
+        "NPC": "orange",
+        "Gegner": "rot"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Schatzsucher",
+      "description": "Glitzis auf der Minimap hervorheben.",
+      "values": {
+        "Anzeige": "gelbe Punkte"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Weltkarte",
+      "description": "Kartenübersicht mit erreichbaren Gewässern, Gildeninselbesitz.",
+      "values": {
+        "Funktion": "Orientierung"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Koordinatennavigation",
+      "description": "Koordinate eingeben und Ziel automatisch ansteuern.",
+      "values": {
+        "Voraussetzung in damaliger FAQ": "Premium"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "HP-Anzeige",
+      "description": "Balken für Rumpf-Hitpoints.",
+      "values": {
+        "Ressource": "HP"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Voodoo-Punkte-Anzeige",
+      "description": "Balken für Voodoopunkte / vorgelagerten Schutz.",
+      "values": {
+        "Ressource": "VP"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Zielmarkierung",
+      "description": "NPC oder Spieler auswählen.",
+      "values": {
+        "Detail": "historische Animationen nicht quantifiziert"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Chat",
+      "description": "Interner Chat und Gruppenkommunikation.",
+      "values": {
+        "Gruppe": "separater Gruppenchat"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "GROUP13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Gruppe / Flotte",
+      "description": "Spieler koordinieren, Belohnung unter aktiven Gruppenmitgliedern verteilen.",
+      "values": {
+        "Einladungsfenster": "30 Sekunden",
+        "Belohnung": "Gold, Perlen, EP geteilt; außer Eventschiffe"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "GROUP13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Gruppen-Ping",
+      "description": "Koordinate/Position markieren.",
+      "values": {
+        "Funktion": "Koordination"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "GROUP13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Gruppenleader",
+      "description": "Führung übertragen und Mitglieder entfernen.",
+      "values": {
+        "Kennzeichen": "Krone am Leader"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "GROUP13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Glitzi",
+      "description": "Schwimmende einsammelbare Beute.",
+      "values": {
+        "Fund": "Seekarte",
+        "Bonus": "Gold / Perlen / weitere Loot-Pools versionsabhängig"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "PEARL13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Schatztruhe",
+      "description": "Einsammelobjekt mit Schlüssel.",
+      "values": {
+        "Mechanik": "Auf Seekarte öffnen"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "QUEST13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Wrack / Schiffswrack",
+      "description": "Spezialobjekt mit harpunenbezogenen oder Event-Belohnungen.",
+      "values": {
+        "Loot": "zeit- und eventabhängig"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Schwarzmarkt",
+      "description": "Zeitlich begrenzter Eventshop.",
+      "values": {
+        "Bezahlung": "Eventwährung / Perlen"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Marktplatz / Auktion",
+      "description": "Gegenstände gegen Gold bieten oder gegen Perlen kaufen.",
+      "values": {
+        "Kernfunktion": "Bieten / Direktkauf"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "PEARL13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Paymentshop",
+      "description": "Kauf gegen Echtgeld, als Alternative zu Spielwährungen.",
+      "values": {
+        "Kernfunktion": "Perlen / besondere Angebote"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "PEARL13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Werft",
+      "description": "Schiff, Kanonen, Decks und Ausrüstung verwalten.",
+      "values": {
+        "Gebrauch": "je Version geändert"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Gildenmenü",
+      "description": "Gildenmitgliedschaft, Kürzel und Verwaltung.",
+      "values": {
+        "Inselbesitz": "Weltkarte"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarte & Menüs",
+      "name": "Logbuch / Mail",
+      "description": "Historie und Mitteilungen im Hintergrundsystem.",
+      "values": {
+        "Gegenstand": "Spielaufzeichnungen"
+      },
+      "period": "2013er Classic-FAQ",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Offizielles FAQ – genaue Versionsstand prüfen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gilde gründen",
+      "description": "Zusammenschluss von Spielern mit Gildenkürzel.",
+      "values": {
+        "Elemente": "Mitglieder, Rang, Gildenkasse, Inselbesitz"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gilden-Kürzel",
+      "description": "Clan-/Gilden-Tag sichtbar.",
+      "values": {
+        "Auf Seekarte": "am Spielernamen / Inselbesitz"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "UI13"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gildeninsel erobern",
+      "description": "Angriff auf Gildentürme und Besitzwechsel.",
+      "values": {
+        "Grundprinzip": "alle Türme zerstören"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "ISLANDFAN"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Turmbau und Reparatur",
+      "description": "Gilde investiert Währungen in Turmkonfiguration.",
+      "values": {
+        "Konfigurationsarten": "defensiv, neutral, offensiv"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gildensteuer",
+      "description": "Anteil von Einkünften zur Gilde.",
+      "values": {
+        "2014-Prozentwert": "nicht belastbar verifiziert"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gildendiplomatie",
+      "description": "Verbündete und Gegner der Gilde.",
+      "values": {
+        "Beziehungen": "Freund/Feind-System"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "ISLAND"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gildenrang und Rechte",
+      "description": "Mitgliederbefugnisse.",
+      "values": {
+        "Beispiele": "Turmbau, Kassenverwaltung",
+        "Datierung": "Version prüfen"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Gildenkasse",
+      "description": "Geld-/Perlenverwaltung.",
+      "values": {
+        "Währungen": "Gold, Perlen"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gilden & soziale Systeme",
+      "name": "Handelsplatz",
+      "description": "Ausrüstungs- und Munitionsversorgung.",
+      "values": {
+        "Funktion": "Händler, Markt / Shop"
+      },
+      "period": "älteres System, Status 2014 nicht überall belegt",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisches Grundprinzip",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Halloween / Kürbisfestival",
+      "description": "Eventschiffe, besondere Glitzis, Eventtruhen, Pets.",
+      "values": {
+        "Zeitraum": "31.10.–11.11.2014",
+        "Event-NPCs": "Revento, Gargouille, Infernos, Dullahan"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Kürbisfestival – Designs",
+      "description": "Eventbelohnungen über Essenzen.",
+      "values": {
+        "Anzahl": "4 Designs in Teil I"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Kürbisfestival – Pets",
+      "description": "Erwerb gegen Essenzen.",
+      "values": {
+        "Anzahl": "3 Pets",
+        "Beispiele": "Bartholomew, Immortur, Doombearer"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Kürbisfestival – Eventtruhe",
+      "description": "Spezialtruhen gegen Eventschlüssel.",
+      "values": {
+        "Mindestloot": "5 Kürbisessenzen"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Winterevent",
+      "description": "Kalender, Eisflöße, Eventtruhen und NPCs.",
+      "values": {
+        "Zeitraum": "01.–24.12.2013"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Bifröst-Schiff",
+      "description": "4 Teile sammeln, mehrere Eventaufgaben.",
+      "values": {
+        "Designteile": "4",
+        "Elite-27-Boni": "15 % Schaden / 83.000 HP / 40.000 VP"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Winterkalender",
+      "description": "24 Türchen.",
+      "values": {
+        "Bifröst-Bedingung": "mindestens 20 von 24 Türen"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Geschenk-Jagd",
+      "description": "Geschenk über Zeit halten für Ranglistenpunkte.",
+      "values": {
+        "Phase": "13.–20.12.2013",
+        "Tageswertung": "24 Stunden"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Winter – Eventpet Jötnar",
+      "description": "Pet aus Schwarzmarkt oder Bjorgold-Glitzis.",
+      "values": {
+        "Währung": "Lebkuchenmännchen"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "8. Geburtstag / Great Pack Hunt",
+      "description": "Mehrere Eventschiffe und unterschiedliche Seelentypen.",
+      "values": {
+        "Zeitraum": "18.–28.03.2014",
+        "Event-NPCs": "Atalan, Atalanta, Acheloos, Acheloosos"
+      },
+      "period": "2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Geburtstag – Eventseelen",
+      "description": "Verfluchte und strahlende Seelen.",
+      "values": {
+        "Quellen": "Event-NPCs und Aktionsinhalte"
+      },
+      "period": "2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Event-Bestenliste",
+      "description": "Ranking auf Eventleistung.",
+      "values": {
+        "Wertung": "von Event abhängig"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Event-Spezialmunition",
+      "description": "Munition mit Bonus gegen spezifische Eventschiffe.",
+      "values": {
+        "Beispiele": "Schneekugeln, Kürbiskugeln"
+      },
+      "period": "2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Events & Spezialinhalte",
+      "name": "Event-Währungstausch",
+      "description": "Verbleibende Eventgüter nach Ende umtauschen.",
+      "values": {
+        "Winterbeispiel": "100 Eiskugeln je Lebkuchenmännchen"
+      },
+      "period": "2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Gold",
+      "description": "Standardwährung für klassische Items.",
+      "values": {
+        "Erwerb": "NPCs / Quests / Glitzis"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "PEARL13"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Perlen",
+      "description": "Premium-Ingamewährung.",
+      "values": {
+        "Erwerb": "stärkere NPCs / Glitzis / Quests / Bonusmaps / Zahlung"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "PEARL13"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Kristalle",
+      "description": "Upgrade- und Eventmaterial.",
+      "values": {
+        "Einsatz": "Kristall-Decks / Item-Upgrades"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Mojo",
+      "description": "Einsatz im Kessel von Aruba.",
+      "values": {
+        "Funktion": "Teile der vier Basiskarten"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "BONUS13"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Schwarzmarkt-Essenzen",
+      "description": "Temporäre Halloweenwährung.",
+      "values": {
+        "Typen": "Kürbis, Spinne, Skelett"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Lebkuchenmännchen",
+      "description": "Winter-Eventwährung.",
+      "values": {
+        "Umtausch": "1 → 100 Eiskugeln nach 2013-Event"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Eventschlüssel",
+      "description": "Spezialtruhen öffnen.",
+      "values": {
+        "Ende Event": "2013 Winter und 2014 Halloween → normale Truhenschlüssel"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Medaillons",
+      "description": "Raid-Zugang in bestimmten Versionen.",
+      "values": {
+        "Details": "Quellenstand prüfen"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Seelen (Event)",
+      "description": "Verfluchte/strahlende Seelen im Great Pack Hunt.",
+      "values": {
+        "Funktion": "Eventshop"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Glitzi-Doppler",
+      "description": "Verbesserung der Sammelerträge.",
+      "values": {
+        "Historische Prozentzahl": "nicht hier gesichert"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Währungen & Handel",
+      "name": "Happy Hour / Mega Happy Hour",
+      "description": "Zeitweilige Sonderangebote im Paymentbereich.",
+      "values": {
+        "Rabatte": "je Aktion unterschiedlich"
+      },
+      "period": "2006–2014, editionsabhängig",
+      "source": [
+        "BIBLE"
+      ],
+      "confidence": "Historisch, Detailwerte ggf. offen",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Balancing & Regeln",
+      "name": "Salven-Munitionsverbrauch",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Entwicklungsregel 2026",
+      "source": [
+        "FORMULA14"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Balancing & Regeln",
+      "name": "Monsterjagd: Harpunenkosten pro Kill",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Entwicklungsregel 2026",
+      "source": [
+        "FORMULA14"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Balancing & Regeln",
+      "name": "Munition: Preis pro Einheit",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Entwicklungsregel 2026",
+      "source": [
+        "FORMULA14"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Balancing & Regeln",
+      "name": "NPC-Wirtschaft: Beute abzüglich Verbrauch",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Entwicklungsregel 2026",
+      "source": [
+        "FORMULA14"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Balancing & Regeln",
+      "name": "Audit-Logs und geschützte Admin-Befehle",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Entwicklungsregel 2026",
+      "source": [
+        "FORMULA14"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    }
+  ],
+  "sources": {
+    "W10K": {
+      "title": "Historische Kanonenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%A4%A7%E7%A0%B2",
+      "period": "2010 (Wiki) "
+    },
+    "W10M": {
+      "title": "Historische Munitionsübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E7%A0%B2%E5%BC%BE",
+      "period": "2010 (Wiki), Packungsgröße Goldmunition umstritten"
+    },
+    "W10H": {
+      "title": "Historische Händler-/Harpunenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/seafight/%E5%95%86%E4%BA%BA",
+      "period": "2010 (Wiki)"
+    },
+    "W10D": {
+      "title": "Seafight Wiki Japan – Decks (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E7%94%B2%E6%9D%BF",
+      "period": "Archiv/FAQ"
+    },
+    "W10Z": {
+      "title": "Seafight Wiki Japan – Zubehör (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E4%BB%98%E5%B1%9E%E5%93%81",
+      "period": "Archiv/FAQ"
+    },
+    "W10S": {
+      "title": "Seafight Wiki Japan – Segel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E5%B8%86",
+      "period": "Archiv/FAQ"
+    },
+    "W10U": {
+      "title": "Seafight Wiki Japan – Kristallaufwertung (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%BC%B7%E5%8C%96",
+      "period": "Archiv/FAQ"
+    },
+    "W10P": {
+      "title": "Seafight Wiki Japan – Pistolen (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB",
+      "period": "Archiv/FAQ"
+    },
+    "W10B": {
+      "title": "Seafight Wiki Japan – Säbel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%82%B5%E3%83%BC%E3%83%99%E3%83%AB",
+      "period": "Archiv/FAQ"
+    },
+    "W10A": {
+      "title": "Seafight Wiki Japan – Aruba (2010)",
+      "url": "https://wikiwiki.jp/op6543/ARUBA%E3%81%AE%E5%A4%A7%E9%87%9C/%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0",
+      "period": "Archiv/FAQ"
+    },
+    "W10E": {
+      "title": "Seafight Wiki Japan – Elite-Schiffe (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%88%E8%88%B9",
+      "period": "Archiv/FAQ"
+    },
+    "ID14": {
+      "title": "Elitepvpers: Item-IDs, Beitrag 13.12.2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3526117-specific-item-id-request.html",
+      "period": "Archiv/FAQ"
+    },
+    "F13": {
+      "title": "Seafight DE: Marktplatz-FAQ, gestartet 18.11.2013 (später aktualisiert)",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "period": "Archiv/FAQ"
+    },
+    "FA13": {
+      "title": "Seafight EN: Munitions-FAQ, gestartet 18.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/ammunition.9856/",
+      "period": "Archiv/FAQ"
+    },
+    "FB13": {
+      "title": "Seafight EN: Action Items, gestartet 01.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/action-items.1824/",
+      "period": "Archiv/FAQ"
+    },
+    "OLD": {
+      "title": "Historische deutsche Fan-Hilfeseite / Waffenbilder",
+      "url": "https://seafight-hilfe.de.tl/Waffen.htm",
+      "period": "Archiv/FAQ"
+    },
+    "OLDH": {
+      "title": "Historische deutsche Fan-Hilfeseite / Händler",
+      "url": "https://seafight-hilfe.de.tl/H.ae.ndler.htm",
+      "period": "Archiv/FAQ"
+    },
+    "EV": {
+      "title": "Seafight-Historie (Retrospektive mit Datumsangaben, 2019)",
+      "url": "https://board-de.seafight.com/threads/seafight-2018-revue-passieren-lassen.83290/",
+      "period": "Archiv/FAQ"
+    },
+    "EM": {
+      "title": "Historische Fan-Seite – Eventitems (Archivstand nicht datiert)",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "period": "Archiv/FAQ"
+    },
+    "2012": {
+      "title": "Spielerbeleg vom Juli 2012 zu Schiffsausrüstung",
+      "url": "https://www.elitepvpers.com/forum/seafight/2048440-sell-2-elited-seafight-boats-under-70-a.html",
+      "period": "Archiv/FAQ"
+    },
+    "2013": {
+      "title": "Spielerbeleg August 2013 zu Munition/IDs",
+      "url": "https://www.elitepvpers.com/forum/seafight/2799625-ammo-cannon-ids.html",
+      "period": "Archiv/FAQ"
+    },
+    "DH14": {
+      "title": "Offizielles Seafight IT FAQ – Schicksalshammer, 15.10.2014",
+      "url": "https://board-it.seafight.com/threads/faq-il-cannone-martello-del-destino.53361/",
+      "period": "Archiv/FAQ"
+    },
+    "VA14": {
+      "title": "Offizielles Seafight DE Forum – Originaldiskussion 08.–09.08.2014",
+      "url": "https://board-de.seafight.com/threads/was-ist-das-fuer-ein-juwel.46134/",
+      "period": "Archiv/FAQ"
+    },
+    "CN18": {
+      "title": "Offizielles Seafight EN FAQ – Kanonenwerte (Einträge 2018; NICHT 2014)",
+      "url": "https://board-en.seafight.com/threads/cannons.1822/",
+      "period": "Archiv/FAQ"
+    },
+    "SH14": {
+      "title": "Seafight ES – historische Schiffsdesigns/Bokors Kelch 2014",
+      "url": "https://board-es.seafight.com/threads/edicion-de-nuevos-disenos-no-tocar.50620/",
+      "period": "Archiv/FAQ"
+    },
+    "MENU13": {
+      "title": "Seafight DE · Seekarte & HP/VP (FAQ ab 2013; später bearbeitet)",
+      "url": "https://board-de.seafight.com/threads/die-seekarte-die-menueleisten.857/",
+      "when": "FAQ 2013, Redaktion später möglich"
+    },
+    "CREW13": {
+      "title": "Seafight DE · Taverne und Crew (FAQ ab 2013)",
+      "url": "https://board-de.seafight.com/threads/die-taverne-und-crew.863/",
+      "when": "FAQ 2013, spätere Erweiterungen möglich"
+    },
+    "SKILL13": {
+      "title": "Seafight EN · Skill Tree (2013-FAQ, bearb. 2018)",
+      "url": "https://board-en.seafight.com/threads/skill-tree.966/",
+      "when": "2013-FAQ, zuletzt 2018 editiert"
+    },
+    "SKILL5": {
+      "title": "Ältere deutschsprachige Talente-Übersicht mit 5 Stufen",
+      "url": "https://jackolantern.yooco.de/talente",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5OG": {
+      "title": "Ältere Talentwerte · Pfad Ogoun",
+      "url": "https://jackolantern.yooco.de/pfad_des_ougun",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5AG": {
+      "title": "Ältere Talentwerte · Pfad Agwe",
+      "url": "https://jackolantern.yooco.de/pfad_des_agwe",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5LE": {
+      "title": "Ältere Talentwerte · Pfad Legba",
+      "url": "https://jackolantern.yooco.de/pfad_des_legba",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5BA": {
+      "title": "Ältere Talentwerte · Basis",
+      "url": "https://jackolantern.yooco.de/basisfhigkeiten",
+      "when": "undatierter Archivstand"
+    },
+    "CASTBUG": {
+      "title": "Archiv · alte Bug-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/bug_kastelle",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CASTMAST": {
+      "title": "Archiv · alte Mast-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/mast_kastelle",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CASTHECK": {
+      "title": "Archiv · alte Heck-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/heck_kastell",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CAST2014": {
+      "title": "Seafight-Accountbeschreibung aus dem Jahr 2014 · Kastelle und Decks",
+      "url": "https://www.elitepvpers.com/forum/browsergames-trading/2405543-b-2-top-seafight-accs-de1-de2-s-psc-ukash-paypal-skrill.html",
+      "when": "Spielerbeleg; Zeitkontext prüfen"
+    },
+    "SLOTS2014": {
+      "title": "Seafight-Spielerdiskussion zu Slotpreisen (2014)",
+      "url": "https://www.elitepvpers.com/forum/seafight/2133208-seafight-talk-56.html",
+      "when": "September 2014, Spielerbeleg"
+    },
+    "D14": {
+      "title": "Seafight EN · Decks-FAQ 2. August 2014",
+      "url": "https://board-en.seafight.com/threads/decks.47455/",
+      "when": "02.08.2014, FAQ"
+    },
+    "D13": {
+      "title": "Seafight · Kristallhöhle Deck-Aufwertung (2013)",
+      "url": "https://board-en.seafight.com/threads/deck-upgrades-in-the-crystal-cave.23/",
+      "when": "12.11.2013"
+    },
+    "D14CHANGE": {
+      "title": "Seafight · Gold→Perlen→Kristall-Deck (2014)",
+      "url": "https://board-en.seafight.com/threads/php-ams-update.22046/",
+      "when": "2014"
+    },
+    "D15": {
+      "title": "Seafight · Deck-Ablösung durch Slots (Ankündigung 2015)",
+      "url": "https://board-en.seafight.com/threads/milestone-5-transmogrification-system.55402/",
+      "when": "14.01.2015, nur Grenze"
+    },
+    "DECKPRICE": {
+      "title": "Spielerrechnung · Deck-Preise im Mai 2014",
+      "url": "https://board-en.seafight.com/threads/cost-of-the-game.27989/",
+      "when": "Mai 2014, Community-Näherung"
+    },
+    "HP14": {
+      "title": "Seafight DE · Spieleraufstellung HP / VP vom 1. Juni 2014",
+      "url": "https://board-de.seafight.com/threads/maximale-hp-maximale-vp-update-liste.33519/",
+      "when": "01.06.2014, umstrittene Summe"
+    },
+    "HPFAQLATE": {
+      "title": "Seafight EN · HP/VP Höchstwerte – später aktualisierte FAQ",
+      "url": "https://board-en.seafight.com/threads/hp-and-vp-maximum-amounts.100/",
+      "when": "FAQ ab 2013, Stand später erweitert; nicht ungeprüft 2014 zuordnen"
+    },
+    "BLESS14": {
+      "title": "Seafight DE · Gunst der Königin / Kristallsegen vom 16. August 2014",
+      "url": "https://board-de.seafight.com/threads/gunst-der-koenigin-erhalten.47358/",
+      "when": "16.08.2014, Teamantwort"
+    },
+    "BUFFOLD": {
+      "title": "Klassische Elite- und Eventitems, Amulette, Segen",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "when": "Archivierte Classic-Übersicht"
+    },
+    "MARKET13": {
+      "title": "Seafight DE · Der Marktplatz und historische Items",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "when": "ab 2013, später mehrfach bearbeitet"
+    },
+    "CHEST14": {
+      "title": "Seafight DE · Schatztruhen-Diskussion 2014",
+      "url": "https://board-de.seafight.com/threads/truhen-inhalt.51768/",
+      "when": "September 2014"
+    },
+    "ALT:W10K": {
+      "title": "Seafight Wiki Japan – Kanonen (Stand 2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%A4%A7%E7%A0%B2",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10M": {
+      "title": "Seafight Wiki Japan – Kanonenkugeln (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E7%A0%B2%E5%BC%BE",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10H": {
+      "title": "Seafight Wiki Japan – Händler/Harpunen (2010)",
+      "url": "https://wikiwiki.jp/seafight/%E5%95%86%E4%BA%BA",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10D": {
+      "title": "Seafight Wiki Japan – Decks (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E7%94%B2%E6%9D%BF",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10Z": {
+      "title": "Seafight Wiki Japan – Zubehör (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E4%BB%98%E5%B1%9E%E5%93%81",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10S": {
+      "title": "Seafight Wiki Japan – Segel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E5%B8%86",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10U": {
+      "title": "Seafight Wiki Japan – Kristallaufwertung (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%BC%B7%E5%8C%96",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10P": {
+      "title": "Seafight Wiki Japan – Pistolen (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10B": {
+      "title": "Seafight Wiki Japan – Säbel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%82%B5%E3%83%BC%E3%83%99%E3%83%AB",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10A": {
+      "title": "Seafight Wiki Japan – Aruba (2010)",
+      "url": "https://wikiwiki.jp/op6543/ARUBA%E3%81%AE%E5%A4%A7%E9%87%9C/%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10E": {
+      "title": "Seafight Wiki Japan – Elite-Schiffe (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%88%E8%88%B9",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:ID14": {
+      "title": "Elitepvpers: Item-IDs, Beitrag 13.12.2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3526117-specific-item-id-request.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:F13": {
+      "title": "Seafight DE: Marktplatz-FAQ, gestartet 18.11.2013 (später aktualisiert)",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:FA13": {
+      "title": "Seafight EN: Munitions-FAQ, gestartet 18.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/ammunition.9856/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:FB13": {
+      "title": "Seafight EN: Action Items, gestartet 01.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/action-items.1824/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:OLD": {
+      "title": "Historische deutsche Fan-Hilfeseite / Waffenbilder",
+      "url": "https://seafight-hilfe.de.tl/Waffen.htm",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:OLDH": {
+      "title": "Historische deutsche Fan-Hilfeseite / Händler",
+      "url": "https://seafight-hilfe.de.tl/H.ae.ndler.htm",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:EV": {
+      "title": "Seafight-Historie (Retrospektive mit Datumsangaben, 2019)",
+      "url": "https://board-de.seafight.com/threads/seafight-2018-revue-passieren-lassen.83290/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:EM": {
+      "title": "Historische Fan-Seite – Eventitems (Archivstand nicht datiert)",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:2012": {
+      "title": "Spielerbeleg vom Juli 2012 zu Schiffsausrüstung",
+      "url": "https://www.elitepvpers.com/forum/seafight/2048440-sell-2-elited-seafight-boats-under-70-a.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:2013": {
+      "title": "Spielerbeleg August 2013 zu Munition/IDs",
+      "url": "https://www.elitepvpers.com/forum/seafight/2799625-ammo-cannon-ids.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:DH14": {
+      "title": "Offizielles Seafight IT FAQ – Schicksalshammer, 15.10.2014",
+      "url": "https://board-it.seafight.com/threads/faq-il-cannone-martello-del-destino.53361/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:VA14": {
+      "title": "Offizielles Seafight DE Forum – Originaldiskussion 08.–09.08.2014",
+      "url": "https://board-de.seafight.com/threads/was-ist-das-fuer-ein-juwel.46134/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:CN18": {
+      "title": "Offizielles Seafight EN FAQ – Kanonenwerte (Einträge 2018; NICHT 2014)",
+      "url": "https://board-en.seafight.com/threads/cannons.1822/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:SH14": {
+      "title": "Seafight ES – historische Schiffsdesigns/Bokors Kelch 2014",
+      "url": "https://board-es.seafight.com/threads/edicion-de-nuevos-disenos-no-tocar.50620/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "NPC14": {
+      "title": "Seafightplayers – NPCs (ca. 2014)",
+      "url": "https://seafightplayers.wordpress.com/npcs/",
+      "period": "ca. 2014 – Fanliste"
+    },
+    "CREATURE14": {
+      "title": "Seafightplayers – Creatures / Monster (ca. 2014)",
+      "url": "https://seafightplayers.wordpress.com/creatures/",
+      "period": "ca. 2014 – Fanliste"
+    },
+    "DECK2014": {
+      "title": "Offizielle Deck-FAQ",
+      "url": "https://board-en.seafight.com/threads/decks.47455/",
+      "period": "August 2014, Thread nachträglich bearbeitet"
+    },
+    "DECK2013": {
+      "title": "Offizielle Ankündigung zu Deck-Veredelungen",
+      "url": "https://board-en.seafight.com/threads/deck-upgrades-in-the-crystal-cave.23/",
+      "period": "November 2013, offizielle Ankündigung"
+    },
+    "CURRENCY2013": {
+      "title": "Seafight DE – Gold, Perlen und Kristalle",
+      "url": "https://board-de.seafight.com/threads/spielwaehrung-gold-perlen-kronen-kristalle-und-yulong-muenzen.859/",
+      "period": "18.11.2013 angelegt, weitere Währungen später ergänzt"
+    },
+    "NPC11": {
+      "title": "Seafight-Nacho – NPC HP und Gold",
+      "url": "https://seafightnacho.blogspot.com/",
+      "period": "28.09.2011 – Fanliste"
+    },
+    "NPC12": {
+      "title": "MaxiGame Türkisch – NPC Schiffe",
+      "url": "https://www.maxigamerz.com/konu/seafight-npc-gemiler.205706/",
+      "period": "ca. 2012–2013 – Community"
+    },
+    "MON": {
+      "title": "Seafight Monster und ihre Belohnungen – Archiv",
+      "url": "https://jackolantern.yooco.de/monster_und_ihre_belohnungen",
+      "period": "Datierung unsicher – Fanarchiv"
+    },
+    "NPCOFF": {
+      "title": "Seafight – NPCs offizieller FAQ-Thread",
+      "url": "https://board-en.seafight.com/threads/npcs.1823/",
+      "period": "Thread 2013, nachträglich aktualisiert"
+    },
+    "MAPPT": {
+      "title": "Seafight PT – NPC Übersicht auf Karten",
+      "url": "https://board-pt.seafight.com/threads/npcs.6130/",
+      "period": "älterer Guide, Verfügbarkeit schwankend"
+    },
+    "MAP14": {
+      "title": "Seafight – Quests FAQ",
+      "url": "https://board-en.seafight.com/threads/quests.1920/",
+      "period": "02.12.2013, Inhalt möglicherweise aktualisiert"
+    },
+    "WORLD": {
+      "title": "Seafight – Weltkarte",
+      "url": "https://board-en.seafight.com/threads/world-map.171887/",
+      "period": "nach 2014 – nur Vergleich, keine Classic-Daten"
+    },
+    "ISLAND": {
+      "title": "Seafight – Gildeninseln",
+      "url": "https://board-en.seafight.com/threads/guild-islands.172089/",
+      "period": "nach 2014 – nur Vergleich"
+    },
+    "TOWER16": {
+      "title": "Seafight DE – Gildenturmabgleich",
+      "url": "https://board-de.seafight.com/threads/gildenturmabgleich.69768/",
+      "period": "26.07.2016 – rückblickend alte Turmnamen"
+    },
+    "TOWER17": {
+      "title": "Seafight – Guild Tower Statistics",
+      "url": "https://board-en.seafight.com/threads/guild-tower-statistics.167996/",
+      "period": "27.01.2017 – NICHT Classic-Werte"
+    },
+    "WIN13": {
+      "title": "Seafight – Winterevent 2013 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-winter-event-2013.1696/",
+      "period": "30.11.2013"
+    },
+    "PUMP14": {
+      "title": "Seafight – Kürbisfestival 2014 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-pumpkin-festival-2014.53682/",
+      "period": "30.10.2014"
+    },
+    "HUNT14": {
+      "title": "Seafight – Great Pack Hunt 2014 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-great-pack-hunt-seafights-8th-birthday.17930/",
+      "period": "18.03.2014"
+    },
+    "RAID14": {
+      "title": "Seafight – Raid Map Changes",
+      "url": "https://board-en.seafight.com/threads/raid-map-changes.54446/",
+      "period": "03.12.2014"
+    },
+    "BONUS13": {
+      "title": "Seafight – Bonus Maps",
+      "url": "https://board-en.seafight.com/threads/bonus-maps.1813/",
+      "period": "01.12.2013, FAQ möglicherweise aktualisiert"
+    },
+    "TEST13": {
+      "title": "Seafight – Paying Pearls Instead of Testing",
+      "url": "https://board-en.seafight.com/threads/paying-pearls-instead-of-testing.27/",
+      "period": "12.11.2013"
+    },
+    "GROUP13": {
+      "title": "Seafight – Group System",
+      "url": "https://board-en.seafight.com/threads/group-system.1921/",
+      "period": "02.12.2013"
+    },
+    "PEARL13": {
+      "title": "Seafight – Pearls",
+      "url": "https://board-en.seafight.com/threads/pearls.1830/",
+      "period": "2013 – Änderungen möglich"
+    },
+    "UI13": {
+      "title": "Seafight DE – Menüleisten Seekarte",
+      "url": "https://board-de.seafight.com/threads/die-seekarte-die-menueleisten.857/",
+      "period": "2013 – FAQ möglicherweise aktualisiert"
+    },
+    "BIBLE": {
+      "title": "Seafight – FAQ Index",
+      "url": "https://board-en.seafight.com/threads/index.2506/",
+      "period": "2013 angelegt; dynamisch ergänzt"
+    },
+    "QUEST13": {
+      "title": "Seafight – Quests 3–4",
+      "url": "https://board-en.seafight.com/threads/quests-level-3-4.1916/",
+      "period": "Thread 2013; manche Questbelohnungen später aktualisiert"
+    },
+    "WORLD2010": {
+      "title": "Seafight klassische Seekarte – GamePro Screenshot",
+      "url": "https://www.gamepro.de/galerien/seafight%2C92671.html",
+      "period": "Archivbild, genaue Datierung offen"
+    },
+    "ISLANDFAN": {
+      "title": "Seafight Wiki – Guild Towers",
+      "url": "https://seafight.fandom.com/wiki/Guild_Towers",
+      "period": "Fanwiki, spätere Änderungen möglich"
+    },
+    "FORMULA14": {
+      "title": "Seafight-Team zu nicht abgeschlossenen Schadensformeln (13.11.2014)",
+      "url": "https://board-de.seafight.com/threads/kannonenschaden-frage-an-aloyse.53353/page-10",
+      "period": "November 2014, offizielle Äußerung, Grafiken ggf. extern nicht mehr erreichbar"
+    },
+    "VARIANCE14": {
+      "title": "Forum Team zur Schadensvarianz bei Kanonen",
+      "url": "https://board-en.seafight.com/threads/cannon-damage.21878/",
+      "period": "April 2014"
+    },
+    "CANNON17": {
+      "title": "Erklärte Kanonenformel und Zusatzschaden – 2017",
+      "url": "https://board-en.seafight.com/threads/critical-damage.169704/",
+      "period": "2017 – NICHT 2014-Originalformel"
+    },
+    "COST14": {
+      "title": "Deck- und Upgrade-Preisrechnung aus Seafight-Forum",
+      "url": "https://board-en.seafight.com/threads/cost-of-the-game.27989/",
+      "period": "2014, Spielerbeitrag"
+    },
+    "CASTLE14": {
+      "title": "Kastelle 2014, Community-Anleitung",
+      "url": "https://board-en.seafight.com/threads/castles-a-how-to-guide.54240/",
+      "period": "November 2014, Community"
+    },
+    "CASTLECOST14": {
+      "title": "Kastellkosten/Slotkosten, Community-Zusammenstellung 2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3253666-seafight-usefull-infomation-2.html",
+      "period": "Mai 2014, nicht amtlich"
+    },
+    "SHIELD13": {
+      "title": "Voodoo-Schild / Schadensreihenfolge",
+      "url": "https://board-en.seafight.com/threads/voodoo-shield.1716/",
+      "period": "Thread 2013, später bearbeitet"
+    },
+    "TOWERS17": {
+      "title": "Gildentürme 2017, nur spätere Vergleichswerte",
+      "url": "https://board-en.seafight.com/threads/guild-tower-statistics.167996/",
+      "period": "2017; nicht als 2014 ausgeben"
+    },
+    "PAYMENT14": {
+      "title": "Paymentartikel-Preise (2014)",
+      "url": "https://board-de.seafight.com/threads/die-paymentartikel.35688/",
+      "period": "2014, offizielle FAQ; Aktualisierungen möglich"
+    }
+  },
+  "gallery": [
+    {
+      "url": "https://board-es.seafight.com/attachments/area-2-jpg.3778/",
+      "title": "Marktplatz / Perlen / Auktionen",
+      "note": "Screenshot-Version nicht exakt datiert",
+      "source": "https://board-es.seafight.com/threads/faq-pagina-de-inicio-seafight.52324/"
+    },
+    {
+      "url": "https://images.cgames.de/images/gsgp/287/seafight_2199298.jpg",
+      "title": "Seekarte / Minimap / HUD",
+      "note": "Alte Seekartenreferenz, Bilddatierung ungesichert",
+      "source": "https://www.gamepro.de/galerien/seafight%2C92671.html"
+    },
+    {
+      "url": "https://static.onlc.eu/web-seafightNDD/126418057250.jpg",
+      "title": "Historische Elite- und Eventschiffe",
+      "note": "Sammlung aus Fanarchiv, nicht alle Schiffe exakt 2006–2014",
+      "source": "https://web-seafight.onlc.fr/5-Les-designs.html"
+    },
+    {
+      "url": "https://i.imgur.com/8HiI7u2.png",
+      "title": "Kraken-Sonderkarte und Effektkreis",
+      "note": "Screenshot-Datum nicht verifiziert",
+      "source": "https://board-es.seafight.com/threads/mapa-laguna-del-kraken.61835/"
+    }
+  ],
+  "disclaimer": "Nicht jeder Eintrag ist exakt auf 2006–2014 datierbar. Wertquellen und spätere Vergleichsbilder sind explizit markiert.",
+  "new_features": [
+    "Numerische Preisfelder mit Packungsgröße",
+    "Belegstatus",
+    "Illustrationszuordnung",
+    "Quellen & Kampfrechner",
+    "Originalgrafiken für Abyssal Admin"
+  ]
+}

@@ -1,0 +1,3535 @@
+{
+  "edition": "v3.0 / 15.11.2026",
+  "focus": "Historischer Seafight-Vergleich 2006–2014",
+  "id": "world",
+  "entries": [
+    {
+      "category": "NPCs",
+      "name": "Blackbeard’s Pirates",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "1.500",
+        "Schaden / Angriff": "90–125",
+        "EP": "2",
+        "Beute": "1.500 Gold",
+        "Karte(n)": "1"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Calico’s Jack",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "3.000",
+        "Schaden / Angriff": "90–125",
+        "EP": "4",
+        "Beute": "4.700 Gold",
+        "Karte(n)": "1"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Rackham",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "4.000",
+        "Schaden / Angriff": "90–125",
+        "EP": "5",
+        "Beute": "6.900 Gold",
+        "Karte(n)": "1"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Red Korsar",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "1.500–2.200",
+        "Schaden / Angriff": "150–260",
+        "EP": "2",
+        "Beute": "12.000 Gold",
+        "Karte(n)": "2–6"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14",
+        "NPC11"
+      ],
+      "confidence": "Datierung unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Los Renegados",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "4.500–10.000",
+        "Schaden / Angriff": "150–260",
+        "EP": "6",
+        "Beute": "43.000 Gold",
+        "Karte(n)": "2–6"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Wild 13",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "14.000–18.000",
+        "Schaden / Angriff": "150–260",
+        "EP": "10",
+        "Beute": "67.000 Gold",
+        "Karte(n)": "2–6"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Tortuga Gang",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "18.500–20.000",
+        "Schaden / Angriff": "150–260",
+        "EP": "13",
+        "Beute": "62.000 Gold",
+        "Karte(n)": "2–9"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Sinclare’s Men",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "22.000–30.000",
+        "Schaden / Angriff": "150–260",
+        "EP": "16",
+        "Beute": "111.000 Gold",
+        "Karte(n)": "2–9"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Rat Pack",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "32.000–40.000",
+        "Schaden / Angriff": "150–260",
+        "EP": "18",
+        "Beute": "140.000 Gold",
+        "Karte(n)": "2–9"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14",
+        "NPC11"
+      ],
+      "confidence": "Datierung unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Los Amistadores",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "37.500",
+        "Schaden / Angriff": "900–1.400",
+        "EP": "25",
+        "Beute": "160.000 Gold",
+        "Karte(n)": "7–9"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Calico’s Men",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "47.500",
+        "Schaden / Angriff": "900–1.400",
+        "EP": "98",
+        "Beute": "210.000 Gold",
+        "Karte(n)": "6–9 (Versionen unterscheiden sich)"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Morgan’s Buccaneers",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "55.000",
+        "Schaden / Angriff": "900–1.400",
+        "EP": "117",
+        "Beute": "270.000 Gold",
+        "Karte(n)": "7–9"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Flying Dutchman",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "375.000–410.000",
+        "Schaden / Angriff": "900–1.400",
+        "EP": "1.965",
+        "Beute": "250 Perlen",
+        "Karte(n)": "7–10"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14",
+        "NPC11"
+      ],
+      "confidence": "Datierung unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Tiamat",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "1.000.000",
+        "Schaden / Angriff": "7.500",
+        "EP": "5.135",
+        "Beute": "500 Perlen",
+        "Karte(n)": "9–10"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14",
+        "NPC11"
+      ],
+      "confidence": "Datierung unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Kiribati",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "90.000–95.000",
+        "Schaden / Angriff": "1.100–1.600",
+        "EP": "115",
+        "Beute": "60 Perlen",
+        "Karte(n)": "10–11"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Kilimatu",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "135.000–145.000",
+        "Schaden / Angriff": "1.100–1.600",
+        "EP": "170",
+        "Beute": "85 Perlen",
+        "Karte(n)": "10"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Kiliwallis",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "210.000–215.000",
+        "Schaden / Angriff": "1.100–1.600",
+        "EP": "255",
+        "Beute": "130 Perlen",
+        "Karte(n)": "10"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Kokelau",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "430.000–520.000",
+        "Schaden / Angriff": "1.100–1.600",
+        "EP": "620",
+        "Beute": "310 Perlen",
+        "Karte(n)": "10–11"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Trinidad",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "70.000–75.000",
+        "Schaden / Angriff": "1.200–1.600",
+        "EP": "50",
+        "Beute": "300.000–326.000 Gold",
+        "Karte(n)": "11–14"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Santa Lucia",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "88.000–95.000",
+        "Schaden / Angriff": "1.200–1.600",
+        "EP": "180",
+        "Beute": "410.000–424.000 Gold",
+        "Karte(n)": "11–14"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Esmeralda",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "105.000–110.000",
+        "Schaden / Angriff": "1.200–1.600",
+        "EP": "200–210",
+        "Beute": "520.000–540.000 Gold",
+        "Karte(n)": "11–15"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Almirante",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "2.656.000–2.735.000",
+        "Schaden / Angriff": "1.200–1.600",
+        "EP": "17.875",
+        "Beute": "1.700 Perlen",
+        "Karte(n)": "12–13"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14",
+        "NPC11"
+      ],
+      "confidence": "Datierung unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Almiranto",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "2.100.000",
+        "Schaden / Angriff": "1.900",
+        "EP": "10.600",
+        "Beute": "1.100 Perlen",
+        "Karte(n)": "14"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Marant",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "32.500",
+        "Schaden / Angriff": "1.200",
+        "EP": "210",
+        "Beute": "60.000 Gold",
+        "Karte(n)": "14"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Nerus",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "150.000",
+        "Schaden / Angriff": "1.600",
+        "EP": "630",
+        "Beute": "43 Perlen",
+        "Karte(n)": "14–16"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Quintor",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "675.000",
+        "Schaden / Angriff": "8.000",
+        "EP": "3.395",
+        "Beute": "576 Perlen",
+        "Karte(n)": "15, 17–20"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Vuur",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "45.000",
+        "Schaden / Angriff": "4.500",
+        "EP": "140",
+        "Beute": "35 Perlen",
+        "Karte(n)": "15, 17–20"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Syanite",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "165.000",
+        "Schaden / Angriff": "1.800",
+        "EP": "645",
+        "Beute": "75 Perlen",
+        "Karte(n)": "16–17"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Boreas",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "187.000",
+        "Schaden / Angriff": "1.900",
+        "EP": "720",
+        "Beute": "95 Perlen",
+        "Karte(n)": "17–18"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Magmor",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "375.000",
+        "Schaden / Angriff": "2.000",
+        "EP": "1.061",
+        "Beute": "204 Perlen",
+        "Karte(n)": "18–19"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Notos",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "525.000",
+        "Schaden / Angriff": "nicht belegt",
+        "EP": "1.397",
+        "Beute": "367 Perlen",
+        "Karte(n)": "19–20"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Swashbuckler",
+      "description": "Schiff/NPC",
+      "values": {
+        "HP": "385.000",
+        "Schaden / Angriff": "1.140",
+        "EP": "800",
+        "Beute": "1.650.000 Gold",
+        "Karte(n)": "16–20"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Historische Liste",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Jack",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "1",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Sinclare",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "2–6",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert",
+        "HP": "306.000"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "MON"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Calico",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "6–9",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert",
+        "HP": "570.000"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "MON"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Kiribati",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "10–11",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert",
+        "HP": "1.000.000"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "MON"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Lucia",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "11–14",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert",
+        "HP": "2.185.000"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "MON"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Admiräle",
+      "name": "Admiral Quintor",
+      "description": "Admiral, teilweise nach Versenkungen anderer NPCs ausgelöst.",
+      "values": {
+        "Karten": "15, 17–20",
+        "Wertehinweis": "Fanarchiv, Fassung ungesichert",
+        "HP": "3.900.000"
+      },
+      "period": "historische NPC-Ära",
+      "source": [
+        "NPC14"
+      ],
+      "confidence": "Community / Wertdatierung unsicher",
+      "image": "",
+      "note": "Admiralswerte nicht automatisch als 2014-Werte ausgeben.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Serena",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "51–900",
+        "Beute": "5.000–9.000 Gold",
+        "Karten": "1–4",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "https://game-game.com/ui/css/images/upload/59/2193806278064d10c7491730b83823a8_full.jpg",
+      "note": "Das Beispielbild zeigt mehrere Serena-Monster und ist nicht sicher 2006–2014 datiert. Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Orca",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "150–800",
+        "Beute": "4.000–8.300 Gold",
+        "Karten": "1–3",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Trankus",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "50–600",
+        "Beute": "3.000–6.000 Gold",
+        "Karten": "1–3",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Skiliadon",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "11.000–14.000",
+        "Beute": "50.000–110.000 Gold",
+        "Karten": "10–12",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Berenga",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "16.000–19.000",
+        "Beute": "100.000–160.000 Gold",
+        "Karten": "10–12",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Alligant",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "13.000–17.000",
+        "Beute": "70.000–130.000 Gold",
+        "Karten": "11–14",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Elmato",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "12.000–16.000",
+        "Beute": "70.000–120.000 Gold",
+        "Karten": "11–13",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Limfirii",
+      "description": "Klassisches Harpunenziel; Werte aus nicht zeitdatiertem Fanarchiv.",
+      "values": {
+        "HP": "20.000–22.000",
+        "Beute": "120.000–190.000 Gold",
+        "Karten": "12–14",
+        "Waffe": "Harpunen"
+      },
+      "period": "zeitlicher Bezug nicht exakt belegt",
+      "source": [
+        "MON",
+        "CREATURE14"
+      ],
+      "confidence": "Fanquelle – Datum unsicher",
+      "image": "",
+      "note": " Kartenangaben unterscheiden sich zwischen Fanlisten (2014-Kreaturenliste und undatiertes Archiv).",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Firubar",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "1–7",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Iguana",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "2–8",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Gigantur",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "2–8",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Azzlan",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "3–9",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Azurenos",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "3–9",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Octalus",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "4–9",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Raskvarik",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "7–10",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Valocto",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "7–10",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Zirkzeaa",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "8–10",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Glasciadon",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "8–10",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Ghirdora",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "10–13",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Vilundara",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "15–17",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Brapiapoda",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "15–17",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Bicuvila",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "17–19",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Monster",
+      "name": "Marduk",
+      "description": "Monster aus einer ca. 2014 dokumentierten Kreaturenliste; Schaden und Beute im dortigen Eintrag nicht ausgewiesen.",
+      "values": {
+        "Karte(n)": "20",
+        "Waffe": "Harpunen",
+        "HP": "noch nicht zeitgenössisch verifiziert",
+        "Beute": "offen"
+      },
+      "period": "ca. 2014",
+      "source": [
+        "CREATURE14"
+      ],
+      "confidence": "Community, ca. 2014",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Bjorgold",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "6 Glitzis mit Eventbeute bei Versenkung",
+        "Karte(n)": "alle PvP-Karten"
+      },
+      "period": "Dez. 2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Hugin",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Eventbeute; Goldmunition möglich",
+        "Karte(n)": "alle PvP-Karten"
+      },
+      "period": "Dez. 2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Jörmungander",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Eventbeute; Perlenmunition nötig",
+        "Karte(n)": "alle PvP-Karten"
+      },
+      "period": "Dez. 2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Böser Schneemann",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Eventglitzis und Designteil-Chance",
+        "Karte(n)": "Seekarten / Event"
+      },
+      "period": "Dez. 2013",
+      "source": [
+        "WIN13"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Atalan",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Verfluchte Seelen, Eventitems",
+        "Karte(n)": "alle Karten"
+      },
+      "period": "März 2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Atalanta",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Verfluchte Seelen, Eventitems",
+        "Karte(n)": "Karten 1–5"
+      },
+      "period": "März 2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Acheloos",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Verfluchte Seelen",
+        "Karte(n)": "alle Karten"
+      },
+      "period": "März 2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Acheloosos",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Verfluchte / strahlende Seelen",
+        "Karte(n)": "Karten 6–15"
+      },
+      "period": "März 2014",
+      "source": [
+        "HUNT14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Revento",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Kürbisessenz; beschwört Kürbiskönig",
+        "Karte(n)": "alle Karten"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Gargouille",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Spinnenessenz; beschwört Schattenspinne",
+        "Karte(n)": "ab Karte 6"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Infernos",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Skelettessenz; beschwört Rastlose Knochen",
+        "Karte(n)": "ab Karte 16"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Kürbiskönig",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "EP & Perlen nach verursachtem Schaden",
+        "Karte(n)": "aus Revento"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Schattenspinne",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "EP & Perlen nach verursachtem Schaden",
+        "Karte(n)": "aus Gargouille"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Rastlose Knochen",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "EP & Perlen nach verursachtem Schaden",
+        "Karte(n)": "aus Infernos"
+      },
+      "period": "Okt.–Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Event-NPCs",
+      "name": "Dullahan",
+      "description": "Schiff/NPC",
+      "values": {
+        "Beute": "Mojo/Kristalle; Design-Bonusmap und alte Embleme",
+        "Karte(n)": "Karten 6–20"
+      },
+      "period": "Nov. 2014",
+      "source": [
+        "PUMP14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "HP nicht belegt; bewusst offengelassen.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Raid & Bosse",
+      "name": "Sonnenpiraten-Raid",
+      "description": "Instanz mit NPCs und Admiral Amaterasu.",
+      "values": {
+        "Regeländerung 2014": "Admiral-Spawning von 150 auf 200 NPC-Versenkungen erhöht"
+      },
+      "period": "Dez. 2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Raid & Bosse",
+      "name": "Behemoth-Raid",
+      "description": "Raid-Alternative für weiter fortgeschrittene Spieler.",
+      "values": {
+        "Änderung Dez. 2014": "minimale NPC-Perlenbeute von 500 auf 800 erhöht"
+      },
+      "period": "Dez. 2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Raid & Bosse",
+      "name": "Leviathan",
+      "description": "Behemoth-Raidgegner; genaue 2014-HP in ausgewerteter Quelle nicht belegt.",
+      "values": {
+        "Rolle": "Raid-NPC",
+        "Werte": "offen"
+      },
+      "period": "2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Raid & Bosse",
+      "name": "Amaterasu",
+      "description": "Sonnenpiraten-Raidboss.",
+      "values": {
+        "Rolle": "Admiral",
+        "HP": "in 2014-Quellen hier nicht verifiziert"
+      },
+      "period": "2014",
+      "source": [
+        "RAID14"
+      ],
+      "confidence": "Offiziell datiert",
+      "image": "",
+      "note": "",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Raid & Bosse",
+      "name": "Tentakel/Kraken",
+      "description": "Seekarten-Tentakel und Kraken-Sonderkarte (Versionsvarianten).",
+      "values": {
+        "Mechanik": "Harpunen- / Spezialgegner",
+        "HP": "zeitbezogen prüfen"
+      },
+      "period": "2013er FAQ, aktualisiert",
+      "source": [
+        "NPCOFF"
+      ],
+      "confidence": "Zeitbezug prüfen",
+      "image": "https://i.imgur.com/8HiI7u2.png",
+      "note": "Screenshot-Datum der Krakenkarte ungesichert.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 1",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Klassische niedrige Seekarten",
+        "Beispielgegner": "Blackbeard’s Pirates, Calico’s Jack, Rackham (ca. 2014)"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 2",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Klassische niedrige Seekarten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 3",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Klassische niedrige Seekarten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 4",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Klassische niedrige Seekarten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 5",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Klassische niedrige Seekarten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 6",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Tropische See / mittlere Karten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 7",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Tropische See / mittlere Karten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 8",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Tropische See / mittlere Karten"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 9",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Tropische See / mittlere Karten",
+        "Beispielgegner": "Flying Dutchman, Tiamat, Calico’s Men"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 10",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Tropische See / mittlere Karten",
+        "Beispielgegner": "Tiamat, Kiribati, Kilimatu"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 11",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Höhere Seekarten / Eisregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 12",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Höhere Seekarten / Eisregion",
+        "Beispielgegner": "Trinidad, Santa Lucia, Almirante"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "https://images.cgames.de/images/gsgp/287/seafight_2199298.jpg",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 13",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Höhere Seekarten / Eisregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 14",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Höhere Seekarten / Eisregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 15",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Höhere Seekarten / Eisregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 16",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Hohe Seekarten / Lavaregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 17",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Hohe Seekarten / Lavaregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 18",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Hohe Seekarten / Lavaregion",
+        "Beispielgegner": "Magmor, Quintor, Vuur"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 19",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Hohe Seekarten / Lavaregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Seekarten",
+      "name": "Kartenstufe 20",
+      "description": "Kartenlevel, keine feste 1/1- oder 1/2-Aufteilung belegt.",
+      "values": {
+        "Region (grob)": "Hohe Seekarten / Lavaregion"
+      },
+      "period": "2011–2014",
+      "source": [
+        "NPC11",
+        "NPC14"
+      ],
+      "confidence": "Community – generelle Zuordnung",
+      "image": "",
+      "note": "Die Unterteilung in /1 und /2 darf nicht ohne historische Quelle auf die Classic-Zeit übertragen werden.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Inseln & Gildeninseln",
+      "name": "Normale Inseln",
+      "description": "Spielmechanik/Optik; aktuelle Referenzseiten nicht als 2014-Beleg behandeln.",
+      "values": {
+        "Rolle": "Landschaft / Kollision / Orientierung",
+        "Eroberbar": "nein, von Gildeninseln unterscheiden"
+      },
+      "period": "Classic-Konzept; Quelle später",
+      "source": [
+        "ISLAND"
+      ],
+      "confidence": "Rückblick / nur Mechanik",
+      "image": "",
+      "note": "Bilder aus späteren Versionen zur optischen Orientierung, nicht zeitgenössisch.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Inseln & Gildeninseln",
+      "name": "Gildeninsel – Eroberung",
+      "description": "Spielmechanik/Optik; aktuelle Referenzseiten nicht als 2014-Beleg behandeln.",
+      "values": {
+        "Prinzip": "Türme vollständig zerstören, danach Gildenbesitz",
+        "Besitzanzeige": "Gildenkürzel an Insel / Weltkarte"
+      },
+      "period": "Classic-Konzept; Quelle später",
+      "source": [
+        "ISLANDFAN"
+      ],
+      "confidence": "Rückblick / nur Mechanik",
+      "image": "",
+      "note": "Bilder aus späteren Versionen zur optischen Orientierung, nicht zeitgenössisch.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Inseln & Gildeninseln",
+      "name": "Gildeninsel – Verteidigung",
+      "description": "Spielmechanik/Optik; aktuelle Referenzseiten nicht als 2014-Beleg behandeln.",
+      "values": {
+        "Turmtypen": "defensiv, neutral, offensiv",
+        "Möglichkeiten": "Bau, Reparatur, Besitzwechsel"
+      },
+      "period": "Classic-Konzept; Quelle später",
+      "source": [
+        "ISLAND"
+      ],
+      "confidence": "Rückblick / nur Mechanik",
+      "image": "",
+      "note": "Bilder aus späteren Versionen zur optischen Orientierung, nicht zeitgenössisch.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Inseln & Gildeninseln",
+      "name": "Gildeninsel – Bauplätze",
+      "description": "Spielmechanik/Optik; aktuelle Referenzseiten nicht als 2014-Beleg behandeln.",
+      "values": {
+        "Anzahl": "historisch abhängig von Inseltyp, nicht fest für 2014 belegt",
+        "Werte": "nicht pauschal 10–12 behaupten"
+      },
+      "period": "Classic-Konzept; Quelle später",
+      "source": [
+        "ISLAND"
+      ],
+      "confidence": "Rückblick / nur Mechanik",
+      "image": "https://board-en.seafight.com/attachments/islands2-png.10948/",
+      "note": "Bilder aus späteren Versionen zur optischen Orientierung, nicht zeitgenössisch.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Inseln & Gildeninseln",
+      "name": "Gildeninsel – Seezugang",
+      "description": "Spielmechanik/Optik; aktuelle Referenzseiten nicht als 2014-Beleg behandeln.",
+      "values": {
+        "Merkmal": "Inselfestung und umgebende See",
+        "Regel": "Kollisionsgeometrie abhängig von Grafik"
+      },
+      "period": "Classic-Konzept; Quelle später",
+      "source": [
+        "ISLAND"
+      ],
+      "confidence": "Rückblick / nur Mechanik",
+      "image": "https://board-pt.seafight.com/attachments/ilha-1-png.818/",
+      "note": "Bilder aus späteren Versionen zur optischen Orientierung, nicht zeitgenössisch.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Eurig",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 1",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Rhodri",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 1",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Meinir",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 1",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "https://board-en.seafight.com/attachments/islands8-png.10954/",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Historische externe Referenz",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Idris",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 2",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Cadoc",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 3",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildentürme",
+      "name": "Neirin",
+      "description": "Historische Turmbezeichnung, 2016 bei Umbenennung rückblickend erwähnt.",
+      "values": {
+        "Nachträgliche Zuordnung": "Level 4",
+        "Grundtypen": "defensiv / neutral / offensiv",
+        "2014-HP": "nicht durch zeitgenössische Quelle belegt"
+      },
+      "period": "vor 2016 – genaue Einführung offen",
+      "source": [
+        "TOWER16"
+      ],
+      "confidence": "2016-Rückblick; NICHT 2014-Stats",
+      "image": "",
+      "note": "Zahlenwerte aus 2016/2017 sind bewusst nicht als Originalwerte 2014 aufgeführt.",
+      "tag": "",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Kategorieillustration / kein belegtes Originalbild",
+        "in_game_recommendation": "Research reference only",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildeninsel & Türme",
+      "name": "10 Türme – Abyssal-Konzept",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Vergleich: 2017 bzw. Abyssal-Konzept",
+      "source": [
+        "TOWERS17"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildeninsel & Türme",
+      "name": "Offene Hafeneinfahrt – Abyssal-Konzept",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Vergleich: 2017 bzw. Abyssal-Konzept",
+      "source": [
+        "TOWERS17"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    },
+    {
+      "category": "Gildeninsel & Türme",
+      "name": "Turmreparatur: kein Schaden während Reparatur – spätere Seafight-FAQ",
+      "description": "Separat gekennzeichnete Design- oder Rechenreferenz für Abyssal Dominion; kein historischer Seafight-Gegenstand.",
+      "values": {
+        "Status": "Eigene Planung, nicht Seafight-Original",
+        "Weiterführende Details": "Siehe Kampf- und Preisrechner / Admin-Studio"
+      },
+      "period": "Vergleich: 2017 bzw. Abyssal-Konzept",
+      "source": [
+        "TOWERS17"
+      ],
+      "confidence": "Abyssal Dominion – Konzept / spätere Referenz",
+      "image": "",
+      "note": "Nicht als historische Spielmechanik verwenden.",
+      "tag": "Eigenes Konzept",
+      "technical": {
+        "price": null,
+        "damage": null,
+        "image_status": "Eigene Illustration",
+        "price_label": "Historischer Preis nicht belegt"
+      }
+    }
+  ],
+  "sources": {
+    "W10K": {
+      "title": "Historische Kanonenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%A4%A7%E7%A0%B2",
+      "period": "2010 (Wiki) "
+    },
+    "W10M": {
+      "title": "Historische Munitionsübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E7%A0%B2%E5%BC%BE",
+      "period": "2010 (Wiki), Packungsgröße Goldmunition umstritten"
+    },
+    "W10H": {
+      "title": "Historische Händler-/Harpunenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/seafight/%E5%95%86%E4%BA%BA",
+      "period": "2010 (Wiki)"
+    },
+    "W10D": {
+      "title": "Seafight Wiki Japan – Decks (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E7%94%B2%E6%9D%BF",
+      "period": "Archiv/FAQ"
+    },
+    "W10Z": {
+      "title": "Seafight Wiki Japan – Zubehör (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E4%BB%98%E5%B1%9E%E5%93%81",
+      "period": "Archiv/FAQ"
+    },
+    "W10S": {
+      "title": "Seafight Wiki Japan – Segel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E5%B8%86",
+      "period": "Archiv/FAQ"
+    },
+    "W10U": {
+      "title": "Seafight Wiki Japan – Kristallaufwertung (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%BC%B7%E5%8C%96",
+      "period": "Archiv/FAQ"
+    },
+    "W10P": {
+      "title": "Seafight Wiki Japan – Pistolen (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB",
+      "period": "Archiv/FAQ"
+    },
+    "W10B": {
+      "title": "Seafight Wiki Japan – Säbel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%82%B5%E3%83%BC%E3%83%99%E3%83%AB",
+      "period": "Archiv/FAQ"
+    },
+    "W10A": {
+      "title": "Seafight Wiki Japan – Aruba (2010)",
+      "url": "https://wikiwiki.jp/op6543/ARUBA%E3%81%AE%E5%A4%A7%E9%87%9C/%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0",
+      "period": "Archiv/FAQ"
+    },
+    "W10E": {
+      "title": "Seafight Wiki Japan – Elite-Schiffe (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%88%E8%88%B9",
+      "period": "Archiv/FAQ"
+    },
+    "ID14": {
+      "title": "Elitepvpers: Item-IDs, Beitrag 13.12.2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3526117-specific-item-id-request.html",
+      "period": "Archiv/FAQ"
+    },
+    "F13": {
+      "title": "Seafight DE: Marktplatz-FAQ, gestartet 18.11.2013 (später aktualisiert)",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "period": "Archiv/FAQ"
+    },
+    "FA13": {
+      "title": "Seafight EN: Munitions-FAQ, gestartet 18.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/ammunition.9856/",
+      "period": "Archiv/FAQ"
+    },
+    "FB13": {
+      "title": "Seafight EN: Action Items, gestartet 01.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/action-items.1824/",
+      "period": "Archiv/FAQ"
+    },
+    "OLD": {
+      "title": "Historische deutsche Fan-Hilfeseite / Waffenbilder",
+      "url": "https://seafight-hilfe.de.tl/Waffen.htm",
+      "period": "Archiv/FAQ"
+    },
+    "OLDH": {
+      "title": "Historische deutsche Fan-Hilfeseite / Händler",
+      "url": "https://seafight-hilfe.de.tl/H.ae.ndler.htm",
+      "period": "Archiv/FAQ"
+    },
+    "EV": {
+      "title": "Seafight-Historie (Retrospektive mit Datumsangaben, 2019)",
+      "url": "https://board-de.seafight.com/threads/seafight-2018-revue-passieren-lassen.83290/",
+      "period": "Archiv/FAQ"
+    },
+    "EM": {
+      "title": "Historische Fan-Seite – Eventitems (Archivstand nicht datiert)",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "period": "Archiv/FAQ"
+    },
+    "2012": {
+      "title": "Spielerbeleg vom Juli 2012 zu Schiffsausrüstung",
+      "url": "https://www.elitepvpers.com/forum/seafight/2048440-sell-2-elited-seafight-boats-under-70-a.html",
+      "period": "Archiv/FAQ"
+    },
+    "2013": {
+      "title": "Spielerbeleg August 2013 zu Munition/IDs",
+      "url": "https://www.elitepvpers.com/forum/seafight/2799625-ammo-cannon-ids.html",
+      "period": "Archiv/FAQ"
+    },
+    "DH14": {
+      "title": "Offizielles Seafight IT FAQ – Schicksalshammer, 15.10.2014",
+      "url": "https://board-it.seafight.com/threads/faq-il-cannone-martello-del-destino.53361/",
+      "period": "Archiv/FAQ"
+    },
+    "VA14": {
+      "title": "Offizielles Seafight DE Forum – Originaldiskussion 08.–09.08.2014",
+      "url": "https://board-de.seafight.com/threads/was-ist-das-fuer-ein-juwel.46134/",
+      "period": "Archiv/FAQ"
+    },
+    "CN18": {
+      "title": "Offizielles Seafight EN FAQ – Kanonenwerte (Einträge 2018; NICHT 2014)",
+      "url": "https://board-en.seafight.com/threads/cannons.1822/",
+      "period": "Archiv/FAQ"
+    },
+    "SH14": {
+      "title": "Seafight ES – historische Schiffsdesigns/Bokors Kelch 2014",
+      "url": "https://board-es.seafight.com/threads/edicion-de-nuevos-disenos-no-tocar.50620/",
+      "period": "Archiv/FAQ"
+    },
+    "MENU13": {
+      "title": "Seafight DE · Seekarte & HP/VP (FAQ ab 2013; später bearbeitet)",
+      "url": "https://board-de.seafight.com/threads/die-seekarte-die-menueleisten.857/",
+      "when": "FAQ 2013, Redaktion später möglich"
+    },
+    "CREW13": {
+      "title": "Seafight DE · Taverne und Crew (FAQ ab 2013)",
+      "url": "https://board-de.seafight.com/threads/die-taverne-und-crew.863/",
+      "when": "FAQ 2013, spätere Erweiterungen möglich"
+    },
+    "SKILL13": {
+      "title": "Seafight EN · Skill Tree (2013-FAQ, bearb. 2018)",
+      "url": "https://board-en.seafight.com/threads/skill-tree.966/",
+      "when": "2013-FAQ, zuletzt 2018 editiert"
+    },
+    "SKILL5": {
+      "title": "Ältere deutschsprachige Talente-Übersicht mit 5 Stufen",
+      "url": "https://jackolantern.yooco.de/talente",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5OG": {
+      "title": "Ältere Talentwerte · Pfad Ogoun",
+      "url": "https://jackolantern.yooco.de/pfad_des_ougun",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5AG": {
+      "title": "Ältere Talentwerte · Pfad Agwe",
+      "url": "https://jackolantern.yooco.de/pfad_des_agwe",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5LE": {
+      "title": "Ältere Talentwerte · Pfad Legba",
+      "url": "https://jackolantern.yooco.de/pfad_des_legba",
+      "when": "undatierter Archivstand"
+    },
+    "SKILL5BA": {
+      "title": "Ältere Talentwerte · Basis",
+      "url": "https://jackolantern.yooco.de/basisfhigkeiten",
+      "when": "undatierter Archivstand"
+    },
+    "CASTBUG": {
+      "title": "Archiv · alte Bug-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/bug_kastelle",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CASTMAST": {
+      "title": "Archiv · alte Mast-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/mast_kastelle",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CASTHECK": {
+      "title": "Archiv · alte Heck-Kastelle (Stufen 1–5)",
+      "url": "https://jackolantern.yooco.de/heck_kastell",
+      "when": "undatierte alte Kastellversion"
+    },
+    "CAST2014": {
+      "title": "Seafight-Accountbeschreibung aus dem Jahr 2014 · Kastelle und Decks",
+      "url": "https://www.elitepvpers.com/forum/browsergames-trading/2405543-b-2-top-seafight-accs-de1-de2-s-psc-ukash-paypal-skrill.html",
+      "when": "Spielerbeleg; Zeitkontext prüfen"
+    },
+    "SLOTS2014": {
+      "title": "Seafight-Spielerdiskussion zu Slotpreisen (2014)",
+      "url": "https://www.elitepvpers.com/forum/seafight/2133208-seafight-talk-56.html",
+      "when": "September 2014, Spielerbeleg"
+    },
+    "D14": {
+      "title": "Seafight EN · Decks-FAQ 2. August 2014",
+      "url": "https://board-en.seafight.com/threads/decks.47455/",
+      "when": "02.08.2014, FAQ"
+    },
+    "D13": {
+      "title": "Seafight · Kristallhöhle Deck-Aufwertung (2013)",
+      "url": "https://board-en.seafight.com/threads/deck-upgrades-in-the-crystal-cave.23/",
+      "when": "12.11.2013"
+    },
+    "D14CHANGE": {
+      "title": "Seafight · Gold→Perlen→Kristall-Deck (2014)",
+      "url": "https://board-en.seafight.com/threads/php-ams-update.22046/",
+      "when": "2014"
+    },
+    "D15": {
+      "title": "Seafight · Deck-Ablösung durch Slots (Ankündigung 2015)",
+      "url": "https://board-en.seafight.com/threads/milestone-5-transmogrification-system.55402/",
+      "when": "14.01.2015, nur Grenze"
+    },
+    "DECKPRICE": {
+      "title": "Spielerrechnung · Deck-Preise im Mai 2014",
+      "url": "https://board-en.seafight.com/threads/cost-of-the-game.27989/",
+      "when": "Mai 2014, Community-Näherung"
+    },
+    "HP14": {
+      "title": "Seafight DE · Spieleraufstellung HP / VP vom 1. Juni 2014",
+      "url": "https://board-de.seafight.com/threads/maximale-hp-maximale-vp-update-liste.33519/",
+      "when": "01.06.2014, umstrittene Summe"
+    },
+    "HPFAQLATE": {
+      "title": "Seafight EN · HP/VP Höchstwerte – später aktualisierte FAQ",
+      "url": "https://board-en.seafight.com/threads/hp-and-vp-maximum-amounts.100/",
+      "when": "FAQ ab 2013, Stand später erweitert; nicht ungeprüft 2014 zuordnen"
+    },
+    "BLESS14": {
+      "title": "Seafight DE · Gunst der Königin / Kristallsegen vom 16. August 2014",
+      "url": "https://board-de.seafight.com/threads/gunst-der-koenigin-erhalten.47358/",
+      "when": "16.08.2014, Teamantwort"
+    },
+    "BUFFOLD": {
+      "title": "Klassische Elite- und Eventitems, Amulette, Segen",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "when": "Archivierte Classic-Übersicht"
+    },
+    "MARKET13": {
+      "title": "Seafight DE · Der Marktplatz und historische Items",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "when": "ab 2013, später mehrfach bearbeitet"
+    },
+    "CHEST14": {
+      "title": "Seafight DE · Schatztruhen-Diskussion 2014",
+      "url": "https://board-de.seafight.com/threads/truhen-inhalt.51768/",
+      "when": "September 2014"
+    },
+    "ALT:W10K": {
+      "title": "Seafight Wiki Japan – Kanonen (Stand 2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%A4%A7%E7%A0%B2",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10M": {
+      "title": "Seafight Wiki Japan – Kanonenkugeln (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E7%A0%B2%E5%BC%BE",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10H": {
+      "title": "Seafight Wiki Japan – Händler/Harpunen (2010)",
+      "url": "https://wikiwiki.jp/seafight/%E5%95%86%E4%BA%BA",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10D": {
+      "title": "Seafight Wiki Japan – Decks (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E7%94%B2%E6%9D%BF",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10Z": {
+      "title": "Seafight Wiki Japan – Zubehör (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E4%BB%98%E5%B1%9E%E5%93%81",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10S": {
+      "title": "Seafight Wiki Japan – Segel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E5%B8%86",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10U": {
+      "title": "Seafight Wiki Japan – Kristallaufwertung (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%BC%B7%E5%8C%96",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10P": {
+      "title": "Seafight Wiki Japan – Pistolen (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10B": {
+      "title": "Seafight Wiki Japan – Säbel (2010)",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E3%82%B5%E3%83%BC%E3%83%99%E3%83%AB",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10A": {
+      "title": "Seafight Wiki Japan – Aruba (2010)",
+      "url": "https://wikiwiki.jp/op6543/ARUBA%E3%81%AE%E5%A4%A7%E9%87%9C/%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:W10E": {
+      "title": "Seafight Wiki Japan – Elite-Schiffe (2010/11)",
+      "url": "https://wikiwiki.jp/op6543/%E9%80%A0%E8%88%B9%E6%89%80/%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%88%E8%88%B9",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:ID14": {
+      "title": "Elitepvpers: Item-IDs, Beitrag 13.12.2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3526117-specific-item-id-request.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:F13": {
+      "title": "Seafight DE: Marktplatz-FAQ, gestartet 18.11.2013 (später aktualisiert)",
+      "url": "https://board-de.seafight.com/threads/der-marktplatz.866/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:FA13": {
+      "title": "Seafight EN: Munitions-FAQ, gestartet 18.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/ammunition.9856/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:FB13": {
+      "title": "Seafight EN: Action Items, gestartet 01.12.2013 (später aktualisiert)",
+      "url": "https://board-en.seafight.com/threads/action-items.1824/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:OLD": {
+      "title": "Historische deutsche Fan-Hilfeseite / Waffenbilder",
+      "url": "https://seafight-hilfe.de.tl/Waffen.htm",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:OLDH": {
+      "title": "Historische deutsche Fan-Hilfeseite / Händler",
+      "url": "https://seafight-hilfe.de.tl/H.ae.ndler.htm",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:EV": {
+      "title": "Seafight-Historie (Retrospektive mit Datumsangaben, 2019)",
+      "url": "https://board-de.seafight.com/threads/seafight-2018-revue-passieren-lassen.83290/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:EM": {
+      "title": "Historische Fan-Seite – Eventitems (Archivstand nicht datiert)",
+      "url": "https://jackolantern.yooco.de/elite_und__eventitems",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:2012": {
+      "title": "Spielerbeleg vom Juli 2012 zu Schiffsausrüstung",
+      "url": "https://www.elitepvpers.com/forum/seafight/2048440-sell-2-elited-seafight-boats-under-70-a.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:2013": {
+      "title": "Spielerbeleg August 2013 zu Munition/IDs",
+      "url": "https://www.elitepvpers.com/forum/seafight/2799625-ammo-cannon-ids.html",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:DH14": {
+      "title": "Offizielles Seafight IT FAQ – Schicksalshammer, 15.10.2014",
+      "url": "https://board-it.seafight.com/threads/faq-il-cannone-martello-del-destino.53361/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:VA14": {
+      "title": "Offizielles Seafight DE Forum – Originaldiskussion 08.–09.08.2014",
+      "url": "https://board-de.seafight.com/threads/was-ist-das-fuer-ein-juwel.46134/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:CN18": {
+      "title": "Offizielles Seafight EN FAQ – Kanonenwerte (Einträge 2018; NICHT 2014)",
+      "url": "https://board-en.seafight.com/threads/cannons.1822/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "ALT:SH14": {
+      "title": "Seafight ES – historische Schiffsdesigns/Bokors Kelch 2014",
+      "url": "https://board-es.seafight.com/threads/edicion-de-nuevos-disenos-no-tocar.50620/",
+      "when": "Quelle aus erstem Katalog"
+    },
+    "NPC14": {
+      "title": "Seafightplayers – NPCs (ca. 2014)",
+      "url": "https://seafightplayers.wordpress.com/npcs/",
+      "period": "ca. 2014 – Fanliste"
+    },
+    "CREATURE14": {
+      "title": "Seafightplayers – Creatures / Monster (ca. 2014)",
+      "url": "https://seafightplayers.wordpress.com/creatures/",
+      "period": "ca. 2014 – Fanliste"
+    },
+    "DECK2014": {
+      "title": "Offizielle Deck-FAQ",
+      "url": "https://board-en.seafight.com/threads/decks.47455/",
+      "period": "August 2014, Thread nachträglich bearbeitet"
+    },
+    "DECK2013": {
+      "title": "Offizielle Ankündigung zu Deck-Veredelungen",
+      "url": "https://board-en.seafight.com/threads/deck-upgrades-in-the-crystal-cave.23/",
+      "period": "November 2013, offizielle Ankündigung"
+    },
+    "CURRENCY2013": {
+      "title": "Seafight DE – Gold, Perlen und Kristalle",
+      "url": "https://board-de.seafight.com/threads/spielwaehrung-gold-perlen-kronen-kristalle-und-yulong-muenzen.859/",
+      "period": "18.11.2013 angelegt, weitere Währungen später ergänzt"
+    },
+    "NPC11": {
+      "title": "Seafight-Nacho – NPC HP und Gold",
+      "url": "https://seafightnacho.blogspot.com/",
+      "period": "28.09.2011 – Fanliste"
+    },
+    "NPC12": {
+      "title": "MaxiGame Türkisch – NPC Schiffe",
+      "url": "https://www.maxigamerz.com/konu/seafight-npc-gemiler.205706/",
+      "period": "ca. 2012–2013 – Community"
+    },
+    "MON": {
+      "title": "Seafight Monster und ihre Belohnungen – Archiv",
+      "url": "https://jackolantern.yooco.de/monster_und_ihre_belohnungen",
+      "period": "Datierung unsicher – Fanarchiv"
+    },
+    "NPCOFF": {
+      "title": "Seafight – NPCs offizieller FAQ-Thread",
+      "url": "https://board-en.seafight.com/threads/npcs.1823/",
+      "period": "Thread 2013, nachträglich aktualisiert"
+    },
+    "MAPPT": {
+      "title": "Seafight PT – NPC Übersicht auf Karten",
+      "url": "https://board-pt.seafight.com/threads/npcs.6130/",
+      "period": "älterer Guide, Verfügbarkeit schwankend"
+    },
+    "MAP14": {
+      "title": "Seafight – Quests FAQ",
+      "url": "https://board-en.seafight.com/threads/quests.1920/",
+      "period": "02.12.2013, Inhalt möglicherweise aktualisiert"
+    },
+    "WORLD": {
+      "title": "Seafight – Weltkarte",
+      "url": "https://board-en.seafight.com/threads/world-map.171887/",
+      "period": "nach 2014 – nur Vergleich, keine Classic-Daten"
+    },
+    "ISLAND": {
+      "title": "Seafight – Gildeninseln",
+      "url": "https://board-en.seafight.com/threads/guild-islands.172089/",
+      "period": "nach 2014 – nur Vergleich"
+    },
+    "TOWER16": {
+      "title": "Seafight DE – Gildenturmabgleich",
+      "url": "https://board-de.seafight.com/threads/gildenturmabgleich.69768/",
+      "period": "26.07.2016 – rückblickend alte Turmnamen"
+    },
+    "TOWER17": {
+      "title": "Seafight – Guild Tower Statistics",
+      "url": "https://board-en.seafight.com/threads/guild-tower-statistics.167996/",
+      "period": "27.01.2017 – NICHT Classic-Werte"
+    },
+    "WIN13": {
+      "title": "Seafight – Winterevent 2013 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-winter-event-2013.1696/",
+      "period": "30.11.2013"
+    },
+    "PUMP14": {
+      "title": "Seafight – Kürbisfestival 2014 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-pumpkin-festival-2014.53682/",
+      "period": "30.10.2014"
+    },
+    "HUNT14": {
+      "title": "Seafight – Great Pack Hunt 2014 (offiziell)",
+      "url": "https://board-en.seafight.com/threads/the-great-pack-hunt-seafights-8th-birthday.17930/",
+      "period": "18.03.2014"
+    },
+    "RAID14": {
+      "title": "Seafight – Raid Map Changes",
+      "url": "https://board-en.seafight.com/threads/raid-map-changes.54446/",
+      "period": "03.12.2014"
+    },
+    "BONUS13": {
+      "title": "Seafight – Bonus Maps",
+      "url": "https://board-en.seafight.com/threads/bonus-maps.1813/",
+      "period": "01.12.2013, FAQ möglicherweise aktualisiert"
+    },
+    "TEST13": {
+      "title": "Seafight – Paying Pearls Instead of Testing",
+      "url": "https://board-en.seafight.com/threads/paying-pearls-instead-of-testing.27/",
+      "period": "12.11.2013"
+    },
+    "GROUP13": {
+      "title": "Seafight – Group System",
+      "url": "https://board-en.seafight.com/threads/group-system.1921/",
+      "period": "02.12.2013"
+    },
+    "PEARL13": {
+      "title": "Seafight – Pearls",
+      "url": "https://board-en.seafight.com/threads/pearls.1830/",
+      "period": "2013 – Änderungen möglich"
+    },
+    "UI13": {
+      "title": "Seafight DE – Menüleisten Seekarte",
+      "url": "https://board-de.seafight.com/threads/die-seekarte-die-menueleisten.857/",
+      "period": "2013 – FAQ möglicherweise aktualisiert"
+    },
+    "BIBLE": {
+      "title": "Seafight – FAQ Index",
+      "url": "https://board-en.seafight.com/threads/index.2506/",
+      "period": "2013 angelegt; dynamisch ergänzt"
+    },
+    "QUEST13": {
+      "title": "Seafight – Quests 3–4",
+      "url": "https://board-en.seafight.com/threads/quests-level-3-4.1916/",
+      "period": "Thread 2013; manche Questbelohnungen später aktualisiert"
+    },
+    "WORLD2010": {
+      "title": "Seafight klassische Seekarte – GamePro Screenshot",
+      "url": "https://www.gamepro.de/galerien/seafight%2C92671.html",
+      "period": "Archivbild, genaue Datierung offen"
+    },
+    "ISLANDFAN": {
+      "title": "Seafight Wiki – Guild Towers",
+      "url": "https://seafight.fandom.com/wiki/Guild_Towers",
+      "period": "Fanwiki, spätere Änderungen möglich"
+    },
+    "FORMULA14": {
+      "title": "Seafight-Team zu nicht abgeschlossenen Schadensformeln (13.11.2014)",
+      "url": "https://board-de.seafight.com/threads/kannonenschaden-frage-an-aloyse.53353/page-10",
+      "period": "November 2014, offizielle Äußerung, Grafiken ggf. extern nicht mehr erreichbar"
+    },
+    "VARIANCE14": {
+      "title": "Forum Team zur Schadensvarianz bei Kanonen",
+      "url": "https://board-en.seafight.com/threads/cannon-damage.21878/",
+      "period": "April 2014"
+    },
+    "CANNON17": {
+      "title": "Erklärte Kanonenformel und Zusatzschaden – 2017",
+      "url": "https://board-en.seafight.com/threads/critical-damage.169704/",
+      "period": "2017 – NICHT 2014-Originalformel"
+    },
+    "COST14": {
+      "title": "Deck- und Upgrade-Preisrechnung aus Seafight-Forum",
+      "url": "https://board-en.seafight.com/threads/cost-of-the-game.27989/",
+      "period": "2014, Spielerbeitrag"
+    },
+    "CASTLE14": {
+      "title": "Kastelle 2014, Community-Anleitung",
+      "url": "https://board-en.seafight.com/threads/castles-a-how-to-guide.54240/",
+      "period": "November 2014, Community"
+    },
+    "CASTLECOST14": {
+      "title": "Kastellkosten/Slotkosten, Community-Zusammenstellung 2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3253666-seafight-usefull-infomation-2.html",
+      "period": "Mai 2014, nicht amtlich"
+    },
+    "SHIELD13": {
+      "title": "Voodoo-Schild / Schadensreihenfolge",
+      "url": "https://board-en.seafight.com/threads/voodoo-shield.1716/",
+      "period": "Thread 2013, später bearbeitet"
+    },
+    "TOWERS17": {
+      "title": "Gildentürme 2017, nur spätere Vergleichswerte",
+      "url": "https://board-en.seafight.com/threads/guild-tower-statistics.167996/",
+      "period": "2017; nicht als 2014 ausgeben"
+    },
+    "PAYMENT14": {
+      "title": "Paymentartikel-Preise (2014)",
+      "url": "https://board-de.seafight.com/threads/die-paymentartikel.35688/",
+      "period": "2014, offizielle FAQ; Aktualisierungen möglich"
+    }
+  },
+  "gallery": [
+    {
+      "url": "https://images.cgames.de/images/gsgp/287/seafight_2199298.jpg",
+      "title": "Alte Seekarte / Inseln",
+      "note": "Archiv-Screenshot; genaues Jahr offen",
+      "source": "https://www.gamepro.de/galerien/seafight%2C92671.html"
+    },
+    {
+      "url": "https://game-game.com/ui/css/images/upload/59/2193806278064d10c7491730b83823a8_full.jpg",
+      "title": "Serena – mehrere Monster auf Seekarte",
+      "note": "Grafikreferenz, Datierung nicht verifiziert",
+      "source": "https://game-game.com/online-seafight/"
+    },
+    {
+      "url": "https://board-en.seafight.com/attachments/islands2-png.10948/",
+      "title": "Gildeninsel – Bauplätze und Festung",
+      "note": "Späterer Screenshot, NICHT als 2014 datiert",
+      "source": "https://board-en.seafight.com/threads/guild-islands.172089/"
+    },
+    {
+      "url": "https://board-en.seafight.com/attachments/islands8-png.10954/",
+      "title": "Gildenturm-Verwaltung",
+      "note": "Späteres Interface; zeigt einen defensiven Level-1-Turm",
+      "source": "https://board-en.seafight.com/threads/guild-islands.172089/"
+    },
+    {
+      "url": "https://board-en.seafight.com/attachments/correct-png.15744/",
+      "title": "Mehrere Türme und Schiffe an Gildeninsel",
+      "note": "Späterer Screenshot, nur optischer Vergleich",
+      "source": "https://board-en.seafight.com/threads/are-the-guild-islands-working-correctly.183820/"
+    },
+    {
+      "url": "https://i.imgur.com/8HiI7u2.png",
+      "title": "Kraken-Sonderkarte",
+      "note": "Datum des Screenshots ungesichert",
+      "source": "https://board-es.seafight.com/threads/mapa-laguna-del-kraken.61835/"
+    }
+  ],
+  "disclaimer": "Nicht jeder Eintrag ist exakt auf 2006–2014 datierbar. Wertquellen und spätere Vergleichsbilder sind explizit markiert.",
+  "new_features": [
+    "Numerische Preisfelder mit Packungsgröße",
+    "Belegstatus",
+    "Illustrationszuordnung",
+    "Quellen & Kampfrechner",
+    "Originalgrafiken für Abyssal Admin"
+  ]
+}

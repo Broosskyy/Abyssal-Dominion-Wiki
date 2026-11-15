@@ -1,0 +1,318 @@
+{
+  "status": "Historisch dokumentierte Stichprobe; keine vollständige Seafight-Preisliste",
+  "items": {
+    "8-Pfünder": {
+      "amount": 750,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "12-Pfünder": {
+      "amount": 2000,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "16-Pfünder": {
+      "amount": 3500,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "20-Pfünder": {
+      "amount": 6000,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "24-Pfünder": {
+      "amount": 8500,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "30-Pfünder": {
+      "amount": 10000,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "50-Pfünder": {
+      "amount": 7500,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "55-Pfünder": {
+      "amount": 7500,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10K"
+    },
+    "Kettenkugeln": {
+      "amount": 10,
+      "currency": "Gold",
+      "quantity": 10,
+      "damage": 4,
+      "source": "W10M"
+    },
+    "Steinkugeln": {
+      "amount": 15,
+      "currency": "Gold",
+      "quantity": 10,
+      "damage": 6,
+      "source": "W10M"
+    },
+    "Splitterkugeln": {
+      "amount": 20,
+      "currency": "Gold",
+      "quantity": 10,
+      "damage": 10,
+      "source": "W10M"
+    },
+    "Brandkugeln": {
+      "amount": 25,
+      "currency": "Gold",
+      "quantity": 10,
+      "damage": 14,
+      "source": "W10M"
+    },
+    "Hohlkugeln": {
+      "amount": 30,
+      "currency": "Gold",
+      "quantity": 10,
+      "damage": 20,
+      "source": "W10M"
+    },
+    "Explosivkugeln": {
+      "amount": 50,
+      "currency": "Perlen",
+      "quantity": 100,
+      "damage": 75,
+      "source": "W10M"
+    },
+    "Schneekugeln": {
+      "amount": 50,
+      "currency": "Perlen",
+      "quantity": 100,
+      "damage": 75,
+      "source": "W10M"
+    },
+    "Leuchtkugeln": {
+      "amount": 50,
+      "currency": "Perlen",
+      "quantity": 100,
+      "damage": 75,
+      "source": "W10M"
+    },
+    "Kürbiskugeln": {
+      "amount": 50,
+      "currency": "Perlen",
+      "quantity": 100,
+      "damage": 75,
+      "source": "W10M"
+    },
+    "Fußballkugeln": {
+      "amount": 90,
+      "currency": "Perlen",
+      "quantity": 100,
+      "damage": 75,
+      "source": "W10M"
+    },
+    "Harpune Klasse 1": {
+      "amount": 25,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 10,
+      "source": "W10H"
+    },
+    "Harpune Klasse 2": {
+      "amount": 75,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 25,
+      "source": "W10H"
+    },
+    "Harpune Klasse 3": {
+      "amount": 120,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 50,
+      "source": "W10H"
+    },
+    "Harpune Klasse 4": {
+      "amount": 100,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 250,
+      "source": "W10H"
+    },
+    "Harpune Klasse 5": {
+      "amount": 200,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 500,
+      "source": "W10H"
+    },
+    "Geschützlampe Klasse 1": {
+      "amount": 5,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Geschützlampe Klasse 2": {
+      "amount": 12,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Geschützlampe Klasse 3": {
+      "amount": 20,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Geschützlampe Klasse 4": {
+      "amount": 10,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Sklave Klasse 1": {
+      "amount": 100,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Sklave Klasse 2": {
+      "amount": 200,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Sklave Klasse 3": {
+      "amount": 300,
+      "currency": "Gold",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    },
+    "Sklave Klasse 4": {
+      "amount": 50,
+      "currency": "Perlen",
+      "quantity": 1,
+      "damage": 0,
+      "source": "W10H"
+    }
+  },
+  "deck_prices_2014_community": [
+    15000,
+    22000,
+    32000,
+    48000,
+    70000,
+    100000,
+    140000,
+    200000,
+    280000,
+    360000
+  ],
+  "deck_crystals_2014_community": [
+    65,
+    95,
+    145,
+    215,
+    315,
+    445,
+    620,
+    840,
+    1130,
+    1505
+  ],
+  "source_references": {
+    "W10K": {
+      "title": "Historische Kanonenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E5%A4%A7%E7%A0%B2",
+      "period": "2010 (Wiki) "
+    },
+    "W10M": {
+      "title": "Historische Munitionsübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/op6543/%E6%AD%A6%E5%99%A8/%E7%A0%B2%E5%BC%BE",
+      "period": "2010 (Wiki), Packungsgröße Goldmunition umstritten"
+    },
+    "W10H": {
+      "title": "Historische Händler-/Harpunenübersicht – Wiki 2010",
+      "url": "https://wikiwiki.jp/seafight/%E5%95%86%E4%BA%BA",
+      "period": "2010 (Wiki)"
+    },
+    "FORMULA14": {
+      "title": "Seafight-Team zu nicht abgeschlossenen Schadensformeln (13.11.2014)",
+      "url": "https://board-de.seafight.com/threads/kannonenschaden-frage-an-aloyse.53353/page-10",
+      "period": "November 2014, offizielle Äußerung, Grafiken ggf. extern nicht mehr erreichbar"
+    },
+    "VARIANCE14": {
+      "title": "Forum Team zur Schadensvarianz bei Kanonen",
+      "url": "https://board-en.seafight.com/threads/cannon-damage.21878/",
+      "period": "April 2014"
+    },
+    "CANNON17": {
+      "title": "Erklärte Kanonenformel und Zusatzschaden – 2017",
+      "url": "https://board-en.seafight.com/threads/critical-damage.169704/",
+      "period": "2017 – NICHT 2014-Originalformel"
+    },
+    "COST14": {
+      "title": "Deck- und Upgrade-Preisrechnung aus Seafight-Forum",
+      "url": "https://board-en.seafight.com/threads/cost-of-the-game.27989/",
+      "period": "2014, Spielerbeitrag"
+    },
+    "DECK2013": {
+      "title": "Offizielle Ankündigung zu Deck-Veredelungen",
+      "url": "https://board-en.seafight.com/threads/deck-upgrades-in-the-crystal-cave.23/",
+      "period": "November 2013, offizielle Ankündigung"
+    },
+    "DECK2014": {
+      "title": "Offizielle Deck-FAQ",
+      "url": "https://board-en.seafight.com/threads/decks.47455/",
+      "period": "August 2014, Thread nachträglich bearbeitet"
+    },
+    "CASTLE14": {
+      "title": "Kastelle 2014, Community-Anleitung",
+      "url": "https://board-en.seafight.com/threads/castles-a-how-to-guide.54240/",
+      "period": "November 2014, Community"
+    },
+    "CASTLECOST14": {
+      "title": "Kastellkosten/Slotkosten, Community-Zusammenstellung 2014",
+      "url": "https://www.elitepvpers.com/forum/seafight/3253666-seafight-usefull-infomation-2.html",
+      "period": "Mai 2014, nicht amtlich"
+    },
+    "SHIELD13": {
+      "title": "Voodoo-Schild / Schadensreihenfolge",
+      "url": "https://board-en.seafight.com/threads/voodoo-shield.1716/",
+      "period": "Thread 2013, später bearbeitet"
+    },
+    "TOWERS17": {
+      "title": "Gildentürme 2017, nur spätere Vergleichswerte",
+      "url": "https://board-en.seafight.com/threads/guild-tower-statistics.167996/",
+      "period": "2017; nicht als 2014 ausgeben"
+    },
+    "PAYMENT14": {
+      "title": "Paymentartikel-Preise (2014)",
+      "url": "https://board-de.seafight.com/threads/die-paymentartikel.35688/",
+      "period": "2014, offizielle FAQ; Aktualisierungen möglich"
+    }
+  }
+}
