@@ -1,0 +1,56 @@
+name: Unpack Abyssal Dominion Wiki archive (once)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-archive-once.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    if: github.repository == 'Broosskyy/Abyssal-Dominion-Wiki'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Extract ZIP without losing directory structure
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          import zipfile
+
+          root = Path.cwd().resolve()
+          archive = root / "seafight_classic_abyssal_6_module_v3.zip"
+          with zipfile.ZipFile(archive) as zf:
+              entries = zf.infolist()
+              for info in entries:
+                  name = info.filename.replace("\\", "/")
+                  target = (root / name).resolve()
+                  if root not in target.parents:
+                      raise ValueError(f"Unsafe ZIP path: {info.filename!r}")
+                  if name.startswith(".git/") or name.startswith(".github/workflows/"):
+                      raise ValueError(f"Forbidden ZIP path: {info.filename!r}")
+                  if ((info.external_attr >> 16) & 0o170000) == 0o120000:
+                      raise ValueError(f"Symlink in ZIP: {info.filename!r}")
+                  if info.is_dir():
+                      target.mkdir(parents=True, exist_ok=True)
+                  else:
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with zf.open(info) as source, target.open("wb") as destination:
+                          shutil.copyfileobj(source, destination)
+              print(f"Extracted {sum(not e.is_dir() for e in entries)} files")
+
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Extract Abyssal Dominion Wiki archive"
+            git push
+          fi
