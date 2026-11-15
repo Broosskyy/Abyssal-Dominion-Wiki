@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sf01",
+    "game": "Seafight",
+    "type": "Kampf",
+    "title": "Historischer Flottenkampf",
+    "when": "Aufnahmedatum nicht verifiziert",
+    "img": "https://aisstatic-a.akamaihd.net/gc/img5293391e4f06b/seafight-screenshot-01-jpg.jpg",
+    "source": "https://de.gamechannel.com/spiele/action/seafight.html",
+    "about": "Schiffe im PvP, weiße Geschossbahnen, Treffer, Brand und HUD."
+  },
+  {
+    "id": "sf02",
+    "game": "Seafight",
+    "type": "Kampf",
+    "title": "Kanonensalven und Treffer",
+    "when": "Aufnahmedatum nicht verifiziert",
+    "img": "https://aisstatic-a.akamaihd.net/gc/img5293392f87049/seafight-screenshot-04-jpg.jpg",
+    "source": "https://de.gamechannel.com/spiele/action/seafight.html",
+    "about": "Schussbahnen, Explosionen, Inselrand, gegnerische Schiffe und Zielmarkierungen."
+  },
+  {
+    "id": "sf03",
+    "game": "Seafight",
+    "type": "Classic-UI",
+    "title": "Seekarte und alte Kampfanzeige",
+    "when": "Artikel zur Classic-Zeit; Aufnahmejahr nicht gesichert",
+    "img": "https://images.cgames.de/images/gamestar/290/seafight_2199285.jpg",
+    "source": "https://www.gamestar.de/artikel/seafight-im-test-browserspiel-oldie-unter-piratenflagge%2C2321007.html",
+    "about": "Kleine Schiffe auf Seekarte, NPC, Schadenszahlen, alte Leisten und Itemslots."
+  },
+  {
+    "id": "sf04",
+    "game": "Seafight",
+    "type": "Classic-UI",
+    "title": "Alte Waffenhändler-Oberfläche",
+    "when": "Alter Client, konkretes Jahr ungeprüft",
+    "img": "https://www.jeux-alternatifs.com/im/ill/484.jpg",
+    "source": "https://www.jeux-alternatifs.com/Seafight-jeu74_generale_1_1.html",
+    "about": "Historisches Händlerfenster mit verschiedenen Kanonenkugeln und Preisen."
+  },
+  {
+    "id": "sf05",
+    "game": "Seafight",
+    "type": "Munition",
+    "title": "Original-Munitionsauswahl",
+    "when": "Spätere Oberfläche – nicht ungeprüft als 2014 datieren",
+    "img": "https://i.imgur.com/lzOX10W.png",
+    "source": "https://board-it.seafight.com/threads/munizioni.69177/",
+    "about": "Viele Originalsymbole: Voodoo, Kürbis, Schnee, Phosphor, Leucht, Explosiv, weitere Varianten."
+  },
+  {
+    "id": "sf06",
+    "game": "Seafight",
+    "type": "Event",
+    "title": "Monster und Feuerwirkung",
+    "when": "Aufnahmejahr nicht gesichert",
+    "img": "https://bananatic-15199.kxcdn.com/es/photos/50-1452529861.jpg",
+    "source": "https://www.bananatic.com/es/juegos/seafight-50/",
+    "about": "Monster, farbige Schüsse, weiße Flugbahnen, Feuer und Splash am Treffer."
+  },
+  {
+    "id": "bos01",
+    "game": "Battle of Sea",
+    "type": "Kampf",
+    "title": "PvP-Massenschlacht",
+    "when": "Spätere Aufnahme, nicht Seafight 2014",
+    "img": "https://cdn-icon.bluestacks.com/4B-WZRbgOJ20o5JVnR77F-bHNxOcVjkoW0f6gXZae7W1J1vJp3VY1MFjmxhDxVh6Ow%3Ds0",
+    "source": "https://www.bluestacks.com/apps/action/battle-of-sea-pirate-fight-on-pc.html",
+    "about": "Viele Geschosse parallel, weiße Flugspuren, orange Explosionen und Schadenszahlen."
+  },
+  {
+    "id": "bos02",
+    "game": "Battle of Sea",
+    "type": "Kampf",
+    "title": "Kugeln und Zielringe",
+    "when": "Spätere Aufnahme",
+    "img": "https://i.ibb.co/mcgHyXD/ONE.png",
+    "source": "https://forum.battleofsea.com/thread-5?page=6",
+    "about": "Schiffe, Name-/Gildenanzeige, Geschosse und Zielkreise."
+  },
+  {
+    "id": "bos03",
+    "game": "Battle of Sea",
+    "type": "Kampf",
+    "title": "Schuss auf bewegtes Schiff",
+    "when": "Spätere Aufnahme",
+    "img": "https://images.sftcdn.net/images/t_app-cover-l%2Cf_auto/p/9785a8cc-ad48-476e-bad2-8507ac9710f8/3344127990/battle-of-sea-pirate-fight-screenshot.png",
+    "source": "https://battle-of-sea-pirate-fight.softonic.com.tr/android",
+    "about": "Getrennte Ziel- und Spieleranzeige, sichtbarer Geschossflug."
+  },
+  {
+    "id": "bos04",
+    "game": "Battle of Sea",
+    "type": "Menüs",
+    "title": "NPC-Auftrag und Shop",
+    "when": "Spätere Aufnahme",
+    "img": "https://i.ibb.co/chFY2kmd/3.png",
+    "source": "https://forum.battleofsea.com/en/thread-130",
+    "about": "Questpanel im Spiel mit Missionsstatus, Karte und Bottom-Bar."
+  }
+]

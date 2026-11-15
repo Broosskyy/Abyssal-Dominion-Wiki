@@ -1,0 +1,98 @@
+[
+  {
+    "game": "Seafight",
+    "area": "Munition",
+    "title": "Munitions-FAQ (Thread ab Dezember 2013)",
+    "year": "2013 begonnen · später überarbeitet",
+    "url": "https://board-en.seafight.com/threads/ammunition.9856/",
+    "detail": "Namen, Geschossbilder, Schäden, Preise und Spezialwirkungen. Später ergänzte Werte nicht als 2014 behandeln."
+  },
+  {
+    "game": "Seafight",
+    "area": "Munition",
+    "title": "Original-Munitionübersicht mit Icons",
+    "year": "Datum des Screenshots nicht gesichert",
+    "url": "https://board-it.seafight.com/threads/munizioni.69177/",
+    "detail": "Munitionsfenster mit Voodoo, Kürbis, Schnee, Phosphor und mehr."
+  },
+  {
+    "game": "Seafight",
+    "area": "Munition",
+    "title": "Halloween 2014 / Kürbismunition",
+    "year": "2014",
+    "url": "https://board-en.seafight.com/threads/the-pumpkin-festival-2014.53682/",
+    "detail": "Original-Event-FAQ über Kürbiskugeln, Essenzen, NPCs, Schiffe und Pets."
+  },
+  {
+    "game": "Seafight",
+    "area": "Event",
+    "title": "Winterevent 2014",
+    "year": "November/Dezember 2014",
+    "url": "https://board-de.seafight.com/threads/das-winter-event-2014.54929/",
+    "detail": "Schneekugeln und Heimdall-Design – zeitgenössische Eventankündigung."
+  },
+  {
+    "game": "Seafight",
+    "area": "Ausrüstung",
+    "title": "Werft-FAQ",
+    "year": "November 2013",
+    "url": "https://board-en.seafight.com/threads/shipyard-ship.1717/",
+    "detail": "Menüs und Kategorien für Kanonen, Ausrüstung, Besatzung, Kugeln und Spezialitems."
+  },
+  {
+    "game": "Seafight",
+    "area": "Ausrüstung",
+    "title": "Kanonen-ID-Liste aus 2014",
+    "year": "Oktober 2014",
+    "url": "https://www.elitepvpers.com/forum/seafight/3420744-new-canon-3.html",
+    "detail": "Spielerforum mit damaliger Liste von Kanonen und IDs (Community-Quelle)."
+  },
+  {
+    "game": "Seafight",
+    "area": "Kampf",
+    "title": "Original-Kampfaufnahmen",
+    "year": "Zeitraum nicht verifiziert",
+    "url": "https://de.gamechannel.com/spiele/action/seafight.html",
+    "detail": "Seekarten-Screenshots mit Schussbahnen, Explosionen und Schiffstreffern."
+  },
+  {
+    "game": "Seafight",
+    "area": "Video",
+    "title": "PvP-Trailer",
+    "year": "2011",
+    "url": "https://www.gamestar.de/videos/seafight-pvp-trailer-zu-den-seeschlachten,15623.html",
+    "detail": "Bewegte Gameplay-Referenz der Classic-Zeit; noch nicht framegenau vermessen."
+  },
+  {
+    "game": "Battle of Sea",
+    "area": "Kampf",
+    "title": "Offizielle In-Game-Bildersammlung",
+    "year": "Spätere Spielversionen",
+    "url": "https://forum.battleofsea.com/thread-5?page=6",
+    "detail": "Echte Spielbilder mit Schiffen, Munition, Karte und HUD."
+  },
+  {
+    "game": "Battle of Sea",
+    "area": "Video",
+    "title": "Gameplay-Videoarchiv",
+    "year": "Spätere Spielversionen",
+    "url": "https://forum.battleofsea.com/en/thread-39?page=47&scroll=ok",
+    "detail": "Spieleraufnahmen und Gameplayclips zum Vergleich."
+  },
+  {
+    "game": "Battle of Sea",
+    "area": "Munition",
+    "title": "Offizielle Update-Historie",
+    "year": "Verschiedene Jahre",
+    "url": "https://www.battleofsea.com/updates",
+    "detail": "Einzel-/Mehrfachkugel, Feuerball-Optik und neue Effekte."
+  },
+  {
+    "game": "Battle of Sea",
+    "area": "Munition",
+    "title": "Offizielles Entwicklerforum / Patches",
+    "year": "Spätere Versionen",
+    "url": "https://forum.battleofsea.com/en/thread-3",
+    "detail": "Änderungen an Kanonenkugeln, Fireworks, Heilung, Spezialmunition und Schiffs-Effekten."
+  }
+]
