@@ -1,0 +1,1620 @@
+{
+  "meta": {
+    "project": "Battle of Sea – originales Quellenarchiv",
+    "date": "2026-11-15",
+    "purpose": "Reine Recherche. Seafight und Abyssal getrennt.",
+    "count": 113,
+    "sourceWarning": "Alle HP, EXP und Goldwerte sind archivierbare, versionsabhängige Entwicklerangaben; nicht live validiert."
+  },
+  "sources": {
+    "npc": [
+      "Offizielle NPC-Liste",
+      "https://forum.battleofsea.com/en/thread-12",
+      "Alte NPC-FAQ, zwischen 2022 und 2024 erweitert"
+    ],
+    "islands": [
+      "Offizielle Insel- und Turmübersicht",
+      "https://www.battleofsea.com/blog/islands",
+      "Werte gemäß aktuell abrufbarer Übersicht; können geändert werden"
+    ],
+    "islandOld": [
+      "Gildeninsel-Forum (ältere / geänderte Werte)",
+      "https://forum.battleofsea.com/en/thread-13",
+      "Alte Forumsammlung, Werte abweichend"
+    ],
+    "deck": [
+      "Offizielle Deck-System-FAQ",
+      "https://forum.battleofsea.com/en/thread-161",
+      "Dezember 2025, nicht Seafight-Classic"
+    ],
+    "baron": [
+      "Baron und Admiral Baron – Entwicklerdaten",
+      "https://forum.battleofsea.com/en/thread-64",
+      "Listenwerte / Anpassungen 2023"
+    ],
+    "dragon": [
+      "Dragon und Dead Dragon – Entwicklerdaten",
+      "https://forum.battleofsea.com/en/thread-99",
+      "Beitrag 2024, nicht zwingend heutige HP"
+    ],
+    "items": [
+      "Items in the Game – Entwicklerforum",
+      "https://forum.battleofsea.com/en/thread-106",
+      "Mehrfach bearbeitete FAQ, 2024ff."
+    ],
+    "updates": [
+      "Offizielle Battle-of-Sea-Patchnotes",
+      "https://forum.battleofsea.com/en/thread-3",
+      "Versionsabhängige Mechaniken und Balancing"
+    ],
+    "updates22": [
+      "Offizielle Updates 2021–2022",
+      "https://www.battleofsea.com/en/updates",
+      "Historische Patchnotes"
+    ],
+    "council": [
+      "Council of Captain and Crew",
+      "https://forum.battleofsea.com/thread-77",
+      "Kapitäns-/Crew-Funktionen, versioniert"
+    ],
+    "port": [
+      "Port Royal Bonusmap",
+      "https://forum.battleofsea.com/en/thread-69",
+      "Offizielle Bonusmap-Beschreibung"
+    ],
+    "blog": [
+      "Offizieller Guide",
+      "https://www.battleofsea.com/en/blog",
+      "Themen- und Systemübersicht"
+    ]
+  },
+  "entries": [
+    {
+      "id": "BOS-001",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 3200,
+        "Gold von": 98,
+        "Gold bis": 100,
+        "EXP": 2,
+        "Karten": "1/1, 1/2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-002",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 4250,
+        "Gold von": 100,
+        "Gold bis": 102,
+        "EXP": 3,
+        "Karten": "1/1, 1/2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-003",
+      "category": "NPC-Schiffe",
+      "name": "Big Beard",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 6100,
+        "Gold von": 103,
+        "Gold bis": 105,
+        "EXP": 3,
+        "Karten": "1/1, 1/2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-004",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 9350,
+        "Gold von": 108,
+        "Gold bis": 110,
+        "EXP": 3,
+        "Karten": "2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-005",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 11000,
+        "Gold von": 110,
+        "Gold bis": 115,
+        "EXP": 3,
+        "Karten": "2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-006",
+      "category": "NPC-Schiffe",
+      "name": "Devil Gangs",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 13200,
+        "Gold von": 115,
+        "Gold bis": 120,
+        "EXP": 4,
+        "Karten": "2"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-007",
+      "category": "NPC-Schiffe",
+      "name": "White Flags",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 15500,
+        "Gold von": 133,
+        "Gold bis": 145,
+        "EXP": 5,
+        "Karten": "3"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-008",
+      "category": "NPC-Schiffe",
+      "name": "White Flags",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 17400,
+        "Gold von": 150,
+        "Gold bis": 160,
+        "EXP": 5,
+        "Karten": "3"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-009",
+      "category": "NPC-Schiffe",
+      "name": "Black Gangs",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 19300,
+        "Gold von": 165,
+        "Gold bis": 180,
+        "EXP": 5,
+        "Karten": "3"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-010",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 21650,
+        "Gold von": 195,
+        "Gold bis": 205,
+        "EXP": 7,
+        "Karten": "4"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-011",
+      "category": "NPC-Schiffe",
+      "name": "Black Gangs",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 23500,
+        "Gold von": 213,
+        "Gold bis": 223,
+        "EXP": 7,
+        "Karten": "4"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-012",
+      "category": "NPC-Schiffe",
+      "name": "Smoke Jack",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 25500,
+        "Gold von": 220,
+        "Gold bis": 230,
+        "EXP": 8,
+        "Karten": "4"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-013",
+      "category": "NPC-Schiffe",
+      "name": "Black Gangs",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 26400,
+        "Gold von": 235,
+        "Gold bis": 245,
+        "EXP": 9,
+        "Karten": "5"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-014",
+      "category": "NPC-Schiffe",
+      "name": "Black Gangs",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 28800,
+        "Gold von": 258,
+        "Gold bis": 270,
+        "EXP": 9,
+        "Karten": "5"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-015",
+      "category": "NPC-Schiffe",
+      "name": "Cruel Francois",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 30750,
+        "Gold von": 275,
+        "Gold bis": 285,
+        "EXP": 10,
+        "Karten": "5"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-016",
+      "category": "NPC-Schiffe",
+      "name": "Cruel Francois",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 32700,
+        "Gold von": 302,
+        "Gold bis": 313,
+        "EXP": 11,
+        "Karten": "6"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-017",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. Jack",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 34350,
+        "Gold von": 319,
+        "Gold bis": 330,
+        "EXP": 11,
+        "Karten": "6"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-018",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. Jack",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 36000,
+        "Gold von": 330,
+        "Gold bis": 341,
+        "EXP": 12,
+        "Karten": "6"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-019",
+      "category": "NPC-Schiffe",
+      "name": "Pirate Morgan",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 37800,
+        "Gold von": 363,
+        "Gold bis": 374,
+        "EXP": 13,
+        "Karten": "7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-020",
+      "category": "NPC-Schiffe",
+      "name": "Pirate Morgan",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 39900,
+        "Gold von": 385,
+        "Gold bis": 396,
+        "EXP": 13,
+        "Karten": "7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-021",
+      "category": "NPC-Schiffe",
+      "name": "Corsair William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 41700,
+        "Gold von": 401,
+        "Gold bis": 412,
+        "EXP": 14,
+        "Karten": "7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-022",
+      "category": "NPC-Schiffe",
+      "name": "Monster Gang",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 43500,
+        "Gold von": 418,
+        "Gold bis": 429,
+        "EXP": 15,
+        "Karten": "8"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-023",
+      "category": "NPC-Schiffe",
+      "name": "White Pearl",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 45400,
+        "Gold von": 445,
+        "Gold bis": 456,
+        "EXP": 15,
+        "Karten": "8"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-024",
+      "category": "NPC-Schiffe",
+      "name": "Corsair William",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 47000,
+        "Gold von": 462,
+        "Gold bis": 473,
+        "EXP": 16,
+        "Karten": "8"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-025",
+      "category": "NPC-Schiffe",
+      "name": "Calico Jack",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 70800,
+        "Gold von": 140,
+        "Gold bis": 165,
+        "EXP": 240,
+        "Karten": "9–10"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-026",
+      "category": "NPC-Schiffe",
+      "name": "Easy Murderer",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 71400,
+        "Gold von": 165,
+        "Gold bis": 190,
+        "EXP": 370,
+        "Karten": "9–10"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-027",
+      "category": "NPC-Schiffe",
+      "name": "Noble Murderer",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 72000,
+        "Gold von": 165,
+        "Gold bis": 190,
+        "EXP": 260,
+        "Karten": "9–10"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-028",
+      "category": "NPC-Schiffe",
+      "name": "Rackham",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 49200,
+        "Gold von": 484,
+        "Gold bis": 495,
+        "EXP": 18,
+        "Karten": "11"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-029",
+      "category": "NPC-Schiffe",
+      "name": "Rackham",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 50400,
+        "Gold von": 450,
+        "Gold bis": 460,
+        "EXP": 20,
+        "Karten": "11"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-030",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. Ranger",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 50400,
+        "Gold von": 495,
+        "Gold bis": 506,
+        "EXP": 20,
+        "Karten": "11–13"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-031",
+      "category": "NPC-Schiffe",
+      "name": "Cpt. Ranger",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 51000,
+        "Gold von": 495,
+        "Gold bis": 506,
+        "EXP": 20,
+        "Karten": "12–13"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-032",
+      "category": "NPC-Schiffe",
+      "name": "Cocoa",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 75000,
+        "Gold von": 195,
+        "Gold bis": 205,
+        "EXP": 270,
+        "Karten": "12–13"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-033",
+      "category": "NPC-Schiffe",
+      "name": "Calico Jack",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 72000,
+        "Gold von": 170,
+        "Gold bis": 185,
+        "EXP": 290,
+        "Karten": "14–15"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-034",
+      "category": "NPC-Schiffe",
+      "name": "Murderer",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 73200,
+        "Gold von": 195,
+        "Gold bis": 210,
+        "EXP": 290,
+        "Karten": "14–15"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-035",
+      "category": "NPC-Schiffe",
+      "name": "Edward Low",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 75000,
+        "Gold von": 220,
+        "Gold bis": 230,
+        "EXP": 300,
+        "Karten": "14–15"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-036",
+      "category": "NPC-Schiffe",
+      "name": "Capt. Drake",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 57000,
+        "Gold von": 583,
+        "Gold bis": 605,
+        "EXP": 25,
+        "Karten": "16–17"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-037",
+      "category": "NPC-Schiffe",
+      "name": "Royal Fortune",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 58200,
+        "Gold von": 594,
+        "Gold bis": 616,
+        "EXP": 25,
+        "Karten": "16–17"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-038",
+      "category": "NPC-Schiffe",
+      "name": "Sebastian Elcano",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 60600,
+        "Gold von": 627,
+        "Gold bis": 649,
+        "EXP": 27,
+        "Karten": "16–17"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-039",
+      "category": "NPC-Schiffe",
+      "name": "Barbaros Hayrettin",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 63600,
+        "Gold von": 680,
+        "Gold bis": 705,
+        "EXP": 30,
+        "Karten": "18–19"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-040",
+      "category": "NPC-Schiffe",
+      "name": "Vasco da Gama",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 61800,
+        "Gold von": 649,
+        "Gold bis": 682,
+        "EXP": 27,
+        "Karten": "18–19"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-041",
+      "category": "NPC-Schiffe",
+      "name": "Morgan",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 63600,
+        "Gold von": 680,
+        "Gold bis": 705,
+        "EXP": 30,
+        "Karten": "18–19"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-042",
+      "category": "NPC-Schiffe",
+      "name": "Captain Kidd",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 105000,
+        "Gold von": 300,
+        "Gold bis": 310,
+        "EXP": 225,
+        "Karten": "20–21"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-043",
+      "category": "NPC-Schiffe",
+      "name": "Capt. Bellamy",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 58200,
+        "Gold von": 920,
+        "Gold bis": 930,
+        "EXP": 70,
+        "Karten": "20–21"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-044",
+      "category": "NPC-Schiffe",
+      "name": "Black Bart",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 60600,
+        "Gold von": 930,
+        "Gold bis": 940,
+        "EXP": 70,
+        "Karten": "20–21"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-045",
+      "category": "NPC-Schiffe",
+      "name": "Charles Vane",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 91200,
+        "Gold von": 930,
+        "Gold bis": 940,
+        "EXP": 70,
+        "Karten": "22/1–23/7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-046",
+      "category": "NPC-Schiffe",
+      "name": "Mary Read",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 91500,
+        "Gold von": 930,
+        "Gold bis": 940,
+        "EXP": 80,
+        "Karten": "22/1–23/7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-047",
+      "category": "NPC-Schiffe",
+      "name": "Mrs. Ching",
+      "detail": "Archivierte NPC-Variante mit konkreten Karten- und Belohnungswerten.",
+      "stats": {
+        "HP": 108000,
+        "Gold von": 310,
+        "Gold bis": 320,
+        "EXP": 470,
+        "Karten": "22/1–23/7"
+      },
+      "source": "npc",
+      "period": "NPC-FAQ (archiviert, später erweitert)"
+    },
+    {
+      "id": "BOS-048",
+      "category": "Gildeninseln",
+      "name": "Insel-Turm Stufe I",
+      "detail": "Offizieller Turmwert, zugehörige Gildeninsel mit insgesamt 12 Türmen.",
+      "stats": {
+        "HP": 500000,
+        "Schaden/Schuss": 300,
+        "Goldkosten": 50000,
+        "Reichweite": 135,
+        "Ladezeit in s": 2.5,
+        "Reparaturwert": 150
+      },
+      "source": "islands",
+      "period": "Aktueller Guide; Werte versionsabhängig"
+    },
+    {
+      "id": "BOS-049",
+      "category": "Gildeninseln",
+      "name": "Insel-Turm Stufe II",
+      "detail": "Offizieller Turmwert, zugehörige Gildeninsel mit insgesamt 12 Türmen.",
+      "stats": {
+        "HP": 1250000,
+        "Schaden/Schuss": 500,
+        "Goldkosten": 125000,
+        "Reichweite": 135,
+        "Ladezeit in s": 2.5,
+        "Reparaturwert": 200
+      },
+      "source": "islands",
+      "period": "Aktueller Guide; Werte versionsabhängig"
+    },
+    {
+      "id": "BOS-050",
+      "category": "Gildeninseln",
+      "name": "Insel-Turm Stufe III",
+      "detail": "Offizieller Turmwert, zugehörige Gildeninsel mit insgesamt 12 Türmen.",
+      "stats": {
+        "HP": 2500000,
+        "Schaden/Schuss": 750,
+        "Goldkosten": 250000,
+        "Reichweite": 135,
+        "Ladezeit in s": 2.5,
+        "Reparaturwert": 300
+      },
+      "source": "islands",
+      "period": "Aktueller Guide; Werte versionsabhängig"
+    },
+    {
+      "id": "BOS-051",
+      "category": "Gildeninseln",
+      "name": "12 Türme pro Gildeninsel",
+      "detail": "Nach Zerstörung aller 12 Türme kann eine Gilde die Insel übernehmen.",
+      "stats": {
+        "Türme": 12,
+        "Karten ab Stufe": 5,
+        "Mechanik": "Höchster Turmschaden bestimmt Besitzer"
+      },
+      "source": "islands",
+      "period": "Aktueller Guide"
+    },
+    {
+      "id": "BOS-052",
+      "category": "Gildeninseln",
+      "name": "Ein Inselbesitz – NPC-Schadensbonus",
+      "detail": "Alle Gildenmitglieder profitieren von einem Inselbonus.",
+      "stats": {
+        "NPC-Schadensbonus": "+5 %"
+      },
+      "source": "islands",
+      "period": "Aktueller Guide"
+    },
+    {
+      "id": "BOS-053",
+      "category": "Gildeninseln",
+      "name": "Zwei oder mehr Inseln – NPC-Bonus",
+      "detail": "Offizieller Guide nennt erhöhten NPC-Schaden bei zwei oder mehr Inseln.",
+      "stats": {
+        "NPC-Schadensbonus": "+10 %"
+      },
+      "source": "islands",
+      "period": "Aktueller Guide; älterer Forumbeitrag nennt andere Zahl"
+    },
+    {
+      "id": "BOS-054",
+      "category": "Gildeninseln",
+      "name": "Eigene Inselkarte – NPC-Belohnung",
+      "detail": "Gold- und Erfahrungsertrag auf Karten mit eigener Insel.",
+      "stats": {
+        "Goldbonus": "+10 %",
+        "EXP-Bonus": "+10 %"
+      },
+      "source": "islands",
+      "period": "Aktueller Guide"
+    },
+    {
+      "id": "BOS-055",
+      "category": "Gildeninseln",
+      "name": "Eigene Inselkarte – Reparatur",
+      "detail": "Reparaturgeschwindigkeit bei Gildenmitgliedern auf eigener Inselkarte.",
+      "stats": {
+        "Reparaturtempo": "+20 %"
+      },
+      "source": "islands",
+      "period": "Aktueller Guide"
+    },
+    {
+      "id": "BOS-056",
+      "category": "Gildeninseln",
+      "name": "Ältere Inselwerte abweichend",
+      "detail": "Im älteren Forum stehen andere Turmpreise und HP; dieser Quellenkonflikt ist nicht bereinigt und nicht durch Durchschnitt ersetzt.",
+      "stats": {
+        "Beleg": "Ältere Forumsfassung",
+        "Status": "Wertekonflikt, versionieren"
+      },
+      "source": "islandOld",
+      "period": "Historischer Vergleich"
+    },
+    {
+      "id": "BOS-057",
+      "category": "Decks",
+      "name": "Gelbes Deck 1",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Heil-/Heilkanonenschaden",
+        "Wert": "+10 %",
+        "Deckteile": 2,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-058",
+      "category": "Decks",
+      "name": "Gelbes Deck 2",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Harpunen-Nachladezeit",
+        "Wert": "−0,5 s",
+        "Deckteile": 2,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-059",
+      "category": "Decks",
+      "name": "Gelbes Deck 3",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Reparaturbetrag",
+        "Wert": "+5 %",
+        "Deckteile": 2,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-060",
+      "category": "Decks",
+      "name": "Gelbes Deck 4",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Schiffs-HP",
+        "Wert": "+2.000",
+        "Deckteile": 2,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-061",
+      "category": "Decks",
+      "name": "Gelbes Deck 5",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Kritischer Schaden",
+        "Wert": "+3 %",
+        "Deckteile": 3,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-062",
+      "category": "Decks",
+      "name": "Gelbes Deck 6",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Cooldown Geschwindigkeitsitem",
+        "Wert": "−2 s",
+        "Deckteile": 3,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-063",
+      "category": "Decks",
+      "name": "Gelbes Deck 7",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Schiffstempo",
+        "Wert": "+1",
+        "Deckteile": 4,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-064",
+      "category": "Decks",
+      "name": "Gelbes Deck 8",
+      "detail": "Deckausbau: zuerst acht gelbe Stufen, danach blaue.",
+      "stats": {
+        "Bonus": "Kanonen-Nachladezeit",
+        "Wert": "−0,1 s",
+        "Deckteile": 4,
+        "Erfolgswahrscheinlichkeit": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-065",
+      "category": "Decks",
+      "name": "Blaues Deck 1",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Heil-/Heilkanonenschaden",
+        "Wert": "+25 %",
+        "Deckteile": 3,
+        "Erfolg in %": 50
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-066",
+      "category": "Decks",
+      "name": "Blaues Deck 2",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Harpunen-Nachladezeit",
+        "Wert": "−1 s",
+        "Deckteile": 3,
+        "Erfolg in %": 40
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-067",
+      "category": "Decks",
+      "name": "Blaues Deck 3",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Reparaturbetrag",
+        "Wert": "+15 %",
+        "Deckteile": 5,
+        "Erfolg in %": 40
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-068",
+      "category": "Decks",
+      "name": "Blaues Deck 4",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Schiffs-HP",
+        "Wert": "+7.000",
+        "Deckteile": 5,
+        "Erfolg in %": 30
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-069",
+      "category": "Decks",
+      "name": "Blaues Deck 5",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Kritischer Schaden",
+        "Wert": "+10 %",
+        "Deckteile": 6,
+        "Erfolg in %": 30
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-070",
+      "category": "Decks",
+      "name": "Blaues Deck 6",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Cooldown Geschwindigkeitsitem",
+        "Wert": "−4 s",
+        "Deckteile": 6,
+        "Erfolg in %": 30
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-071",
+      "category": "Decks",
+      "name": "Blaues Deck 7",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Schiffstempo",
+        "Wert": "+4",
+        "Deckteile": 8,
+        "Erfolg in %": 25
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-072",
+      "category": "Decks",
+      "name": "Blaues Deck 8",
+      "detail": "Upgrade nach Abschluss der gelben Decks mit steigender Fehlschlagquote.",
+      "stats": {
+        "Bonus": "Kanonen-Nachladezeit",
+        "Wert": "−0,25 s",
+        "Deckteile": 8,
+        "Erfolg in %": 20
+      },
+      "source": "deck",
+      "period": "Deck-FAQ, Stand Dez. 2025"
+    },
+    {
+      "id": "BOS-073",
+      "category": "Decks",
+      "name": "Blaues Deck – Fehlschlagschutz",
+      "detail": "Nach drei fehlgeschlagenen Versuchen ist der vierte garantiert erfolgreich.",
+      "stats": {
+        "Chance pro Fehlschlag": "+10 Prozentpunkte",
+        "Vierter Versuch": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ 2025"
+    },
+    {
+      "id": "BOS-074",
+      "category": "Decks",
+      "name": "Blaues Deck – garantierte Upgradechance",
+      "detail": "Optionaler Echtgeld-unabhängiger Perleneinsatz laut FAQ.",
+      "stats": {
+        "Kosten": 500,
+        "Währung": "Perlen",
+        "Erfolg": "100 %"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ 2025; Preise können geändert werden"
+    },
+    {
+      "id": "BOS-075",
+      "category": "Decks",
+      "name": "Munition-Verbrauch pro Schuss",
+      "detail": "Battle of Sea betont in Deck-FAQ einen Verbrauch von einer Kugel pro Schuss unabhängig von Decks.",
+      "stats": {
+        "Kugeln pro Schuss": 1,
+        "Zusätzliche Kanonen durch Decks": "nein"
+      },
+      "source": "deck",
+      "period": "Deck-FAQ 2025"
+    },
+    {
+      "id": "BOS-076",
+      "category": "Bossgegner",
+      "name": "Admiral Baron",
+      "detail": "Spawnt regional nach dem zehnten versenkten Baron, am selben Ort.",
+      "stats": {
+        "Boss-HP": 11000000,
+        "Belohnung SP": 185000,
+        "Belohnung EXP": 97500,
+        "Baron-Versenkungen": 10
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-077",
+      "category": "Bossgegner",
+      "name": "Baron",
+      "detail": "Pro Karte ab Level 3; Stärke und Belohnungen nach Zone unterschiedlich.",
+      "stats": {
+        "Anzahl je Karte": 1,
+        "Startkartenlevel": 3
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-078",
+      "category": "Bossgegner",
+      "name": "Baron Zone 1",
+      "detail": "Offizielle Belohnungstabelle nach Kartenbereich.",
+      "stats": {
+        "Karten": "3–5",
+        "Goldspanne": "15.400–16.500",
+        "EXP": 3350
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-079",
+      "category": "Bossgegner",
+      "name": "Baron Zone 2",
+      "detail": "Offizielle Belohnungstabelle nach Kartenbereich.",
+      "stats": {
+        "Karten": "6–8",
+        "Goldspanne": "22.800–23.500",
+        "EXP": 4500
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-080",
+      "category": "Bossgegner",
+      "name": "Baron Zone 3",
+      "detail": "Offizielle Belohnungstabelle nach Kartenbereich.",
+      "stats": {
+        "Karten": "9–13",
+        "Goldspanne": "27.700–29.500",
+        "EXP": 5550
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-081",
+      "category": "Bossgegner",
+      "name": "Baron Zone 4",
+      "detail": "Offizielle Belohnungstabelle nach Kartenbereich.",
+      "stats": {
+        "Karten": "14–19",
+        "Goldspanne": "35.000–38.000",
+        "EXP": 7200
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-082",
+      "category": "Bossgegner",
+      "name": "Baron Zone 5",
+      "detail": "Offizielle Belohnungstabelle nach Kartenbereich.",
+      "stats": {
+        "Karten": "20–23",
+        "Goldspanne": "52.500–55.000",
+        "EXP": 10500
+      },
+      "source": "baron",
+      "period": "Forumstand 2023"
+    },
+    {
+      "id": "BOS-083",
+      "category": "Bossgegner",
+      "name": "Dragon",
+      "detail": "Nach Entwickler-Forum auf Kartenlevel 5 und höher; aktuelle Werte können abweichen.",
+      "stats": {
+        "HP": 5000000,
+        "Belohnung Gold": 11500,
+        "Belohnung EXP": 46500
+      },
+      "source": "dragon",
+      "period": "Forumstand Juli 2024"
+    },
+    {
+      "id": "BOS-084",
+      "category": "Bossgegner",
+      "name": "Dead Dragon",
+      "detail": "Nach zehn Drachen-Sinks in einer Region erscheint der Dead Dragon.",
+      "stats": {
+        "HP": 15000000,
+        "Belohnung SP": 250000,
+        "Belohnung EXP": 130000,
+        "Drachen-Sinks": 10
+      },
+      "source": "dragon",
+      "period": "Forumstand Juli 2024"
+    },
+    {
+      "id": "BOS-085",
+      "category": "Items",
+      "name": "Gunner's Eye",
+      "detail": "Je Salve 15 % zusätzlicher Schaden gegen feindliche Schiffe; nicht gleichzeitig mit Sharpshooter.",
+      "stats": {
+        "Schaden gegen Spieler": "+15 %",
+        "Verbrauch": "1 pro wirksamer Salve"
+      },
+      "source": "items",
+      "period": "Offizielle Item-FAQ"
+    },
+    {
+      "id": "BOS-086",
+      "category": "Items",
+      "name": "Sharpshooter",
+      "detail": "Erweitert Reichweite gegen feindliche Schiffe, ohne nutzlose Verbräuche.",
+      "stats": {
+        "Zusätzliche Reichweite": 20,
+        "Verbrauch": "1 bei wirksamem Einsatz"
+      },
+      "source": "items",
+      "period": "Offizielle Item-FAQ"
+    },
+    {
+      "id": "BOS-087",
+      "category": "Items",
+      "name": "Poseidon's Blessing",
+      "detail": "HP-Heilung ohne Überschreitung des Maximums; entfernt Verlangsamung.",
+      "stats": {
+        "Heilung HP": 10000,
+        "Immunität s": 3,
+        "Cooldown s": 45
+      },
+      "source": "items",
+      "period": "Offizielle Item-FAQ"
+    },
+    {
+      "id": "BOS-088",
+      "category": "Items",
+      "name": "Call for Aid",
+      "detail": "Koordinaten-Signal an Gilde/Allianz auf gleicher Karte; ohne kostenpflichtige Munition.",
+      "stats": {
+        "Cooldown s": 30,
+        "Tageslimit": 10,
+        "VIP und Gilde": "erforderlich"
+      },
+      "source": "items",
+      "period": "Offizielle Item-FAQ; spätere Änderungen möglich"
+    },
+    {
+      "id": "BOS-089",
+      "category": "Items",
+      "name": "Slowdown Rocket",
+      "detail": "Verlangsamt einen Spieler für kurze Zeit.",
+      "stats": {
+        "Verlangsamung": "50 %",
+        "Wirkung s": 5,
+        "Cooldown s": 45,
+        "Reichweite": 100
+      },
+      "source": "items",
+      "period": "Offizielle Item-FAQ, 2024"
+    },
+    {
+      "id": "BOS-090",
+      "category": "Kapitän & Crew",
+      "name": "Kapitänsrat",
+      "detail": "Pro Kategorie nur ein Kapitän gleichzeitig auswählbar, dauerhafte Wirkung bis zum Wechsel.",
+      "stats": {
+        "Kosten pro Wechsel": 500,
+        "Währung": "Perlen",
+        "Kategorien": "mehrere"
+      },
+      "source": "council",
+      "period": "Mehrfach ergänztes Entwicklerforum"
+    },
+    {
+      "id": "BOS-091",
+      "category": "Kapitän & Crew",
+      "name": "Henry Every – Angriffskapitän",
+      "detail": "Einer der Angriffskapitäne mit drei offensiven Boni.",
+      "stats": {
+        "Schießpulver": "+10 %",
+        "Rakete/Ballistik": "+15 %",
+        "Kanonenreichweite +": "20 %"
+      },
+      "source": "council",
+      "period": "Archivierter Entwicklerbeitrag"
+    },
+    {
+      "id": "BOS-092",
+      "category": "Kapitän & Crew",
+      "name": "Helmsman",
+      "detail": "Permanentes Besatzungsmitglied, ursprünglich über Auktion erhältlich.",
+      "stats": {
+        "Tempo": "+4 Seemeilen"
+      },
+      "source": "council",
+      "period": "Ergänzung 2018"
+    },
+    {
+      "id": "BOS-093",
+      "category": "Kapitän & Crew",
+      "name": "Lookout",
+      "detail": "Permanentes Besatzungsmitglied mit größerer Sichtweite.",
+      "stats": {
+        "Sichtweite": "+30 Einheiten"
+      },
+      "source": "council",
+      "period": "Ergänzung 2018"
+    },
+    {
+      "id": "BOS-094",
+      "category": "Kapitän & Crew",
+      "name": "Carpenter",
+      "detail": "Permanentes Besatzungsmitglied mit zusätzlicher Reparatur.",
+      "stats": {
+        "Reparaturbetrag": "+15 %"
+      },
+      "source": "council",
+      "period": "Ergänzung 2018"
+    },
+    {
+      "id": "BOS-095",
+      "category": "Munition & VFX",
+      "name": "Einzel-/Mehrfachkugeln am PC",
+      "detail": "In den Einstellungen werden einzelne oder mehrere Kugeln als Optik gewählt.",
+      "stats": {
+        "Feature": "Darstellungsauswahl",
+        "Plattform": "PC"
+      },
+      "source": "updates22",
+      "period": "Patch v3.0.2, Juli 2022"
+    },
+    {
+      "id": "BOS-096",
+      "category": "Munition & VFX",
+      "name": "Mehrfachkugeln auf Mobilgeräten",
+      "detail": "Später wurde die Grafikoption auch mobil nachgereicht.",
+      "stats": {
+        "Feature": "Darstellungsauswahl",
+        "Plattform": "Mobil"
+      },
+      "source": "updates",
+      "period": "Spätere Patchnotes"
+    },
+    {
+      "id": "BOS-097",
+      "category": "Munition & VFX",
+      "name": "Feuerballmunition",
+      "detail": "Fireball-Cannonballs haben eigenen grafischen Effekt und besonderen Schadens-/SP-Bonus.",
+      "stats": {
+        "Bonus SP": "Update v3.0.2: ×2 statt +20 %"
+      },
+      "source": "updates22",
+      "period": "Patch v3.0.2, Juli 2022"
+    },
+    {
+      "id": "BOS-098",
+      "category": "Munition & VFX",
+      "name": "Fireworks gegen Insel-Türme",
+      "detail": "Im Update v3.7.2 wurde der Turm-Multiplikator angepasst.",
+      "stats": {
+        "Vorher": "×1,25",
+        "Gegen Türme": "×1,4"
+      },
+      "source": "updates",
+      "period": "Version v3.7.2"
+    },
+    {
+      "id": "BOS-099",
+      "category": "Munition & VFX",
+      "name": "Spezialkugeln gegen Insel-Türme",
+      "detail": "Gegen Türme erhöhte Munition aus dem Perlenverkauf wie Fireball oder Summer Flame.",
+      "stats": {
+        "Vorher": "×1,25",
+        "Gegen Türme": "×1,5"
+      },
+      "source": "updates",
+      "period": "Version v3.7.2"
+    },
+    {
+      "id": "BOS-100",
+      "category": "Munition & VFX",
+      "name": "Hollow Cannonballs",
+      "detail": "Laut Patchnotiz ausdrücklich eine Ausnahme beim Vergleich mit anderen Kugel-Multiplikatoren.",
+      "stats": {
+        "Status": "Sonderfall",
+        "Wert": "nicht pauschal ×1,25"
+      },
+      "source": "updates",
+      "period": "Version v3.7.2"
+    },
+    {
+      "id": "BOS-101",
+      "category": "Munition & VFX",
+      "name": "Raketenschuss neu visualisiert",
+      "detail": "Ältere Update-Chronik dokumentiert Änderung des Raketenabschusses.",
+      "stats": {
+        "Feature": "eigener Effekt",
+        "Phase": "Abschuss"
+      },
+      "source": "updates22",
+      "period": "Juli 2022"
+    },
+    {
+      "id": "BOS-102",
+      "category": "Munition & VFX",
+      "name": "Fireball / Fireworks – Kameraeffekte",
+      "detail": "Optionale Extra-Kameraeffekte bei Feuerball, Feuerwerk und Raketen.",
+      "stats": {
+        "Option": "Camera Effects",
+        "Plattform": "PC"
+      },
+      "source": "updates",
+      "period": "Neuere Updates"
+    },
+    {
+      "id": "BOS-103",
+      "category": "Munition & VFX",
+      "name": "Heilkugel-Grafik erneuert",
+      "detail": "Heilkugeln und Feuerwerk wurden optisch überarbeitet.",
+      "stats": {
+        "Feature": "eigenständiger Heilungs-VFX"
+      },
+      "source": "updates",
+      "period": "Neuere Updates"
+    },
+    {
+      "id": "BOS-104",
+      "category": "Munition & VFX",
+      "name": "Wasserschaum unter Schiffen",
+      "detail": "Schaum-/Wake-Animationen separat aktivierbar.",
+      "stats": {
+        "Option": "Foam / Environment",
+        "Typ": "Wasserbewegung"
+      },
+      "source": "updates",
+      "period": "Neuere Updates"
+    },
+    {
+      "id": "BOS-105",
+      "category": "Munition & VFX",
+      "name": "Sinking VFX",
+      "detail": "Visualisierung beim Versenken von NPC oder Spieler; optional abschaltbar.",
+      "stats": {
+        "Option": "Environment Animations"
+      },
+      "source": "updates22",
+      "period": "Ab v2.x dokumentiert"
+    },
+    {
+      "id": "BOS-106",
+      "category": "Munition & VFX",
+      "name": "Optischer Fireball-Override durch Schiffdesign",
+      "detail": "Bestimmte Designs überschreiben die sichtbare Projektiloptik unabhängig vom verwendeten Kugeltyp.",
+      "stats": {
+        "Schiff": "Sultan-ı Derya",
+        "Effekt": "Fireball sichtbar trotz Hollow"
+      },
+      "source": "updates",
+      "period": "Version v3.6.6"
+    },
+    {
+      "id": "BOS-107",
+      "category": "Munition & VFX",
+      "name": "Kugeltrails auf bewegten Zielen",
+      "detail": "Zielkorrektur, damit Geschosse visuell am bewegten Schiff treffen.",
+      "stats": {
+        "Feature": "Dynamische Zielposition"
+      },
+      "source": "updates",
+      "period": "Neuere Updates"
+    },
+    {
+      "id": "BOS-108",
+      "category": "Karten & Events",
+      "name": "Port Royal Bonusmap",
+      "detail": "15 Wellen, durch Hekate-Kartenstücke zugänglich.",
+      "stats": {
+        "Wellen": 15,
+        "Designchance": "50 %",
+        "Design-Laufzeit Tage": 30,
+        "PvP-Schadensbuff": "+7 % / 20 Tage"
+      },
+      "source": "port",
+      "period": "Offizielle FAQ, Fassung 2023"
+    },
+    {
+      "id": "BOS-109",
+      "category": "Karten & Events",
+      "name": "Tortuga",
+      "detail": "Sicherer Hafen/Map mit wichtigen NPCs wie Hekate, Deckhand und Kapitänsrat.",
+      "stats": {
+        "Typ": "Safe Zone / Portal",
+        "System": "Shop und Kapitäne"
+      },
+      "source": "updates22",
+      "period": "Historische Updates, später erweitert"
+    },
+    {
+      "id": "BOS-110",
+      "category": "Karten & Events",
+      "name": "MOBA 5v5",
+      "detail": "Separater Event-Modus mit gleichwertigen Schiffen.",
+      "stats": {
+        "Teams": "5 gegen 5"
+      },
+      "source": "updates22",
+      "period": "Historischer Updatevermerk"
+    },
+    {
+      "id": "BOS-111",
+      "category": "Karten & Events",
+      "name": "Global Chat",
+      "detail": "Offizielles Update dokumentiert Sprachkanäle sowie Gilden-/Allianz-Chat.",
+      "stats": {
+        "Kanäle": "Gilde, Sprache, weitere"
+      },
+      "source": "updates",
+      "period": "Neuere Update-FAQ"
+    },
+    {
+      "id": "BOS-112",
+      "category": "Karten & Events",
+      "name": "Kartenwechsel per Rand",
+      "detail": "Kartenwechseloption bei Kartengrenzen, mit eigener Tastaturfunktion.",
+      "stats": {
+        "Plattform": "PC / Tastatur"
+      },
+      "source": "updates22",
+      "period": "2022er Patchnotes"
+    },
+    {
+      "id": "BOS-113",
+      "category": "Karten & Events",
+      "name": "Speed-, Reparatur-, Deck-UI",
+      "detail": "Shop, Werft, Skills und aktive Items wurden mit den Patches mehrfach umorganisiert.",
+      "stats": {
+        "Version": "v3.6.6 und später"
+      },
+      "source": "updates",
+      "period": "Neuere UI-Updates"
+    }
+  ]
+}
