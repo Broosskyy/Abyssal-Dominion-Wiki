@@ -22,3 +22,6 @@ Das frühere [Abyssal-Entwicklungsarchiv V4](Seafight_Classic_Abyssal_v4/index.h
 Die historischen Screenshots bleiben den jeweiligen Rechteinhabern zugeordnet und werden über ihre Ursprungsseiten eingebunden oder verlinkt. Nicht mehr verfügbare Fremdbilder werden als fehlend gekennzeichnet. Daten aus nachträglich bearbeiteten FAQs werden nicht ohne Zeitbeleg auf 2006–2014 zurückdatiert.
 
 Nicht offizielles Fan-/Recherchearchiv, keine Zugehörigkeit zu Bigpoint/Seafight oder Battle of Sea.
+
+## Eigenständige Entwicklungstools
+- [Munitions- & Effekt-Editor](tools/munition-editor/): 35 Munitionen, 78 Fassungen, 20 Referenzblätter, Salven mit 1/3/6/9/12 Geschossen. Effektarten, Einzelschichten und Stärken konfigurierbar; variantenspezifische Speicherung im Browser. Eigene VFX-Entwürfe, keine historischen Originalanimationen.
