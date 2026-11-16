@@ -51,3 +51,6 @@ Geschoss und Schweif können als zwei Instanzen gleichzeitig dargestellt werden.
 ## Validierung
 
 Geprüft wurden sechs erzeugte Beispielpakete: Loot, Item, Schiff, mehrfarbige Leuchtmunition, Geschenke und Zuckerstangen. ZIP-CRC, SHA-256, PNG-Transparenz und Abmessungen wurden geprüft. Die sechs Szenen und 26 Animationen wurden in Godot 4.6.3 importiert und instanziiert; Framezahlen, FPS, Phasenaktivierung, Icon-Laden und Ankerpunkte wurden kontrolliert. Das ist ein Ressourcentest, kein vollständiger Test im aktuellen APK-Spielablauf.
+
+## Einheiten und Weltobjekte
+NPC-, Monster-, Insel-, Gildeninsel- und Turmpakete verwenden denselben Importweg. `content.json` enthält zugehörige Entwurfsdaten; `asset.gd.get_content_definition()` stellt sie zur Verfügung. Treffer- und Kollisionsknoten sind zunächst deaktiviert, damit ein Bildimport keine Spiellogik unbeabsichtigt einschaltet. Inselkonturen und Turmplätze werden mit dem gewählten Anker und der Grafiktransformierung exportiert. Für bewegliche NPC-Schiffe fehlen bei den vorhandenen Einzelbildern weitere Richtungsansichten.

@@ -14,12 +14,17 @@ const runtime=`extends Node2D
 ## Standalone 2D asset exported by the Abyssal Wiki. Gameplay binding is explicit.
 @onready var visual: AnimatedSprite2D = $Visual
 var asset_manifest: Dictionary = {}
+var content_definition: Dictionary = {}
 
 func _ready() -> void:
 \tvar folder: String = get_script().resource_path.get_base_dir()
 \tvar parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(folder + "/manifest.json"))
 \tif parsed is Dictionary:
 \t\tasset_manifest = parsed
+\tif FileAccess.file_exists(folder + "/content.json"):
+\t\tvar content: Variant = JSON.parse_string(FileAccess.get_file_as_string(folder + "/content.json"))
+\t\tif content is Dictionary:
+\t\t\tcontent_definition = content
 \tplay_phase(StringName(asset_manifest.get("default_animation", "idle")))
 
 func play_phase(phase: StringName) -> bool:
@@ -37,14 +42,19 @@ func get_icon() -> Texture2D:
 \tvar path: String = get_script().resource_path.get_base_dir() + "/icon.png"
 \treturn load(path) as Texture2D
 
+func get_content_definition() -> Dictionary:
+\treturn content_definition.duplicate(true)
+
 func get_asset_id() -> String:
 \treturn String(asset_manifest.get("id", ""))
 `;
 async function build(options){const assetId=id(options.id||options.name),folder='assets/editor_exports/'+assetId+'/',files=[],animations=[],inventory={};if(!Array.isArray(options.animations)||!options.animations.length)throw Error('Keine Animationen für das Paket vorhanden.');for(const source of options.animations){if(!/^[a-z][a-z0-9_]*$/.test(source.name)||animations.some(a=>a.name===source.name))throw Error('Ungültiger oder doppelter Animationsname.');if(source.frames<1||source.frames>64||source.duration<=0||source.canvas.width!==source.width*source.frames||source.canvas.height!==source.height)throw Error('Spritebogen-Abmessungen passen nicht zu den Animationsdaten.');const file=source.name+'.png',data=await bytes(await png(source.canvas)),a={name:source.name,file,frames:source.frames,width:source.width,height:source.height,duration:source.duration,loop:!!source.loop,pivot:source.pivot||[source.width*.5,source.height*.5],enabled:source.enabled!==false};animations.push(a);files.push({name:folder+file,data});inventory[file]={bytes:data.length,sha256:await sha(data)}}const icon=await bytes(await png(options.icon));files.push({name:folder+'icon.png',data:icon});inventory['icon.png']={bytes:icon.length,sha256:await sha(icon)};
 const manifest={schema:'abyssal.game-asset',version:1,id:assetId,name:options.name,type:options.type,engine:'Godot 4',project:'Abyssal-Dominion-Beta/rebuild/m3052',resource_root:'res://'+folder,scene:'asset.tscn',icon:'icon.png',default_animation:animations.some(a=>a.name==='idle')?'idle':animations[0].name,animations:Object.fromEntries(animations.map(a=>[a.name,{file:a.file,frames:a.frames,frame_size:[a.width,a.height],fps:a.frames/a.duration,duration_seconds:a.duration,loop:a.loop,pivot_px:a.pivot,enabled:a.enabled}])),source:'editor.json',files:inventory,display:options.display||{},integration:{ready_as_godot_resource:true,gameplay_assignment_required:true,native_3d:false,...options.integration},notes:options.notes||[]};
 const first=animations[0],logicalWidth=Number(options.display?.logical_width)||first.width,sceneScale=logicalWidth/first.width;
-const scene=`[gd_scene load_steps=3 format=3]\n\n[ext_resource type="Script" path="res://${folder}asset.gd" id="1"]\n[ext_resource type="SpriteFrames" path="res://${folder}frames.tres" id="2"]\n\n[node name="EditorAsset" type="Node2D"]\nscale = Vector2(${sceneScale}, ${sceneScale})\nscript = ExtResource("1")\nmetadata/asset_id = "${assetId}"\nmetadata/asset_type = "${options.type}"\n\n[node name="Visual" type="AnimatedSprite2D" parent="."]\nsprite_frames = ExtResource("2")\nanimation = &"${manifest.default_animation}"\ntexture_filter = 2\n`;
+let collisionResource='',collisionNodes='',extraSteps=0;const collision=options.content?.collision;if(collision?.shape==='circle'&&Number.isFinite(collision.radius)&&collision.radius>0){extraSteps=1;collisionResource=`[sub_resource type="CircleShape2D" id="HitShape"]\nradius = ${collision.radius/sceneScale}\n\n`;collisionNodes=`\n[node name="HitArea" type="Area2D" parent="."]\ncollision_layer = 0\ncollision_mask = 0\nmonitoring = false\nmonitorable = false\ninput_pickable = false\n\n[node name="CollisionShape2D" type="CollisionShape2D" parent="HitArea"]\nshape = SubResource("HitShape")\ndisabled = true\n`}else if(collision?.shape==='polygon'&&Array.isArray(collision.points)&&collision.points.length>=3&&collision.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite))){collisionNodes=`\n[node name="HitArea" type="Area2D" parent="."]\ncollision_layer = 0\ncollision_mask = 0\nmonitoring = false\nmonitorable = false\ninput_pickable = false\n\n[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HitArea"]\npolygon = PackedVector2Array(${collision.points.flatMap(p=>p.map(v=>v/sceneScale)).join(', ')})\ndisabled = true\n`}
+const scene=`[gd_scene load_steps=${3+extraSteps} format=3]\n\n[ext_resource type="Script" path="res://${folder}asset.gd" id="1"]\n[ext_resource type="SpriteFrames" path="res://${folder}frames.tres" id="2"]\n\n${collisionResource}[node name="EditorAsset" type="Node2D"]\nscale = Vector2(${sceneScale}, ${sceneScale})\nscript = ExtResource("1")\nmetadata/asset_id = "${assetId}"\nmetadata/asset_type = "${options.type}"\n\n[node name="Visual" type="AnimatedSprite2D" parent="."]\nsprite_frames = ExtResource("2")\nanimation = &"${manifest.default_animation}"\ntexture_filter = 2\n${collisionNodes}`;
 const readme=`ABYSSAL DOMINION – SPIELASSET ${assetId}\n\n1. ZIP entpacken und den Ordner assets/ in das aktive Godot-Projekt rebuild/m3052/ kopieren.\n2. Godot öffnen und den automatischen PNG-Import abwarten.\n3. res://${folder}asset.tscn öffnen oder in eine Szene ziehen.\n4. icon.png als Texture2D für Inventar-/Item-Icons verwenden.\n5. Bei Munition play_phase(&"projectile"), play_phase(&"trail"), play_phase(&"impact") usw. aufrufen.\n\nmanifest.json enthält Größen, Pivot, FPS, Phasen, Asset-ID und Prüfsummen. editor.json kann in den Wiki-Editor zurückimportiert werden.\n\nDas Paket enthält keine Vorschau-Schiffe und keinen Meerhintergrund. Gewählte Schatten, Seltenheitsrahmen und VFX sind Teil des Assets.\nDie konkrete Zuordnung zu Item, Loot-Tabelle, Event oder Waffe bleibt ein eigener Integrationsschritt. Der Export lädt nichts auf einen Spielserver hoch und ändert keine Spielwerte.\nSchiffspakete enthalten eine 2D-Einzelansicht. Für fahrbare Spieler-Schiffe fehlen weitere Richtungsansichten; es wird kein 3D-Modell erzeugt.\n`;
+if(options.content){manifest.content_file='content.json';files.push({name:folder+'content.json',data:options.content})}
 files.push({name:folder+'manifest.json',data:manifest},{name:folder+'editor.json',data:options.editorRecord},{name:folder+'frames.tres',data:spriteFrames(assetId,animations)},{name:folder+'asset.tscn',data:scene},{name:folder+'asset.gd',data:runtime},{name:folder+'README.txt',data:readme});return {blob:await zip(files),manifest,files:files.map(f=>f.name),filename:assetId+'-godot.zip'}}
 globalThis.AbyssalGamePack={id,build,zip,png,crc32};
 })();

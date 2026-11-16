@@ -30,3 +30,6 @@ Nicht offizielles Fan-/Recherchearchiv, keine Zugehörigkeit zu Bigpoint/Seafigh
 
 ## Export ins Godot-Spiel
 Beide Editor-Bereiche bieten jetzt **Spielpakete als ZIP** mit transparenten PNG-Atlanten, Godot-Szene, SpriteFrames, Manifest und editierbarer Quelle. [Importablauf und Grenzen](tools/SPIELASSET_IMPORT.md). Die visuelle Ressource ist damit importierbar; die Zuordnung zu einem konkreten Spielinhalt bleibt ein Integrationsschritt.
+
+## Einheiten und Welt
+Die Asset-Werkstatt enthält jetzt acht Bereiche: Loot, Items, Schiffe, NPCs, Monster, normale Inseln, Gildeninseln und Türme. Neue Pakete können `content.json` mit klar gekennzeichneten Entwurfswerten, getrennten Grafik-IDs, deaktivierter Treffer-/Küstengeometrie und Gildeninsel-Bauplätzen enthalten. [Client-/Server-Konzept](tools/CLIENT_SERVER_PLAN.md).
