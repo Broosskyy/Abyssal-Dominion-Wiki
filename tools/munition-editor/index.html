@@ -5,6 +5,21 @@
 <div class="shot-meta"><span id="ad-shot-name"></span><span id="ad-shot-stage"></span></div>
 <canvas id="ad-shot-canvas" width="1240" height="620" role="img" aria-label="Munitionsvorschau auf Basis der hochgeladenen Entwürfe mit umschaltbarer Geschossanzahl"></canvas>
 <div class="viz-controls"><label class="form-label">Geschosse <select class="form-select" id="ad-shot-count"><option value="1">1</option><option value="3">3</option><option value="6" selected>6</option><option value="9">9</option><option value="12">12</option></select></label><button type="button" class="btn btn-primary" id="ad-shot-restart">Salve abspielen</button><button type="button" class="btn" id="ad-shot-pause">Pause</button><label class="form-label">Tempo <select class="form-select" id="ad-shot-speed"><option value="1">Normal</option><option value="0.5">Halbes Tempo</option></select></label><label class="form-check"><input type="checkbox" class="form-check-input" id="ad-shot-loop" checked><span class="form-check-label">Wiederholen</span></label></div>
+<details open><summary>Fertige Entwürfe speichern</summary>
+<div class="viz-controls">
+<label class="form-label" for="preset-name">Name des Entwurfs<input class="form-control" id="preset-name" type="text" maxlength="100" placeholder="Zum Beispiel: Weihnachtsgeschenk Gold"></label>
+<button type="button" class="btn btn-primary" id="preset-save">Entwurf speichern</button>
+</div>
+<div class="viz-controls">
+<label class="form-label">Gespeicherte Entwürfe<select class="form-select" id="preset-list"><option value="">Noch kein Entwurf gespeichert</option></select></label>
+<button type="button" class="btn" id="preset-load">Entwurf laden</button>
+<button type="button" class="btn" id="preset-json">JSON herunterladen</button>
+<button type="button" class="btn" id="preset-png">Vorschaubild als PNG</button>
+</div>
+<label class="form-label">Gespeicherte JSON-Datei importieren<input class="form-control" id="preset-import" type="file" accept=".json,application/json"></label>
+<p id="preset-status" role="status" aria-live="polite">Entwürfe bleiben in diesem Browser gespeichert. JSON sichert die Einstellungen als Datei; PNG speichert das aktuelle Vorschaubild.</p>
+</details>
+
 <details open><summary>Effekte selbst einstellen</summary>
 <div class="viz-controls">
 <label class="form-check"><input class="form-check-input" type="checkbox" id="fx-bodyOn" checked><span class="form-check-label">Kugelkörper</span></label>
