@@ -24,4 +24,4 @@ Die historischen Screenshots bleiben den jeweiligen Rechteinhabern zugeordnet un
 Nicht offizielles Fan-/Recherchearchiv, keine Zugehörigkeit zu Bigpoint/Seafight oder Battle of Sea.
 
 ## Eigenständige Entwicklungstools
-- [Munitions- & Effekt-Editor](tools/munition-editor/): 35 Munitionen, 78 Fassungen, 20 Referenzblätter, Salven mit 1/3/6/9/12 Geschossen. Effektarten, Einzelschichten und Stärken konfigurierbar; variantenspezifische Speicherung im Browser. Eigene VFX-Entwürfe, keine historischen Originalanimationen.
+- [Munitions- & Effekt-Editor](tools/munition-editor/): 37 Munitionen, 83 Fassungen, 20 Referenzblätter, Salven mit 1/3/6/9/12 Geschossen. Effektarten, Einzelschichten und Stärken konfigurierbar; variantenspezifische Speicherung im Browser. Eigene VFX-Entwürfe, keine historischen Originalanimationen.
