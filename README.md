@@ -27,3 +27,6 @@ Nicht offizielles Fan-/Recherchearchiv, keine Zugehörigkeit zu Bigpoint/Seafigh
 - [Munitions- & Effekt-Editor](tools/munition-editor/): 37 Munitionen, 83 Fassungen, 20 Referenzblätter, Salven mit 1/3/6/9/12 Geschossen. Effektarten, Einzelschichten und Stärken konfigurierbar; variantenspezifische Speicherung im Browser. Eigene VFX-Entwürfe, keine historischen Originalanimationen.
 
 - [Editor-Werkstatt](tools/): Loot-/Sammelevent-Editor (11 Vorlagen), Item-Editor (12 Vorlagen), 2D-Schiffsdesign-Editor (9 vorhandene Grafiken), eigene Bildimporte, Farbzonen, Undo/Redo, Browser-Speicherung und JSON-/PNG-/8-Frame-Spritebogen-Export. Der Munitionseditor bietet zusätzlich eine Zeitleiste und vier Phasen-Sprungmarken.
+
+## Export ins Godot-Spiel
+Beide Editor-Bereiche bieten jetzt **Spielpakete als ZIP** mit transparenten PNG-Atlanten, Godot-Szene, SpriteFrames, Manifest und editierbarer Quelle. [Importablauf und Grenzen](tools/SPIELASSET_IMPORT.md). Die visuelle Ressource ist damit importierbar; die Zuordnung zu einem konkreten Spielinhalt bleibt ein Integrationsschritt.
