@@ -15,6 +15,7 @@ const runtime=`extends Node2D
 @onready var visual: AnimatedSprite2D = $Visual
 var asset_manifest: Dictionary = {}
 var content_definition: Dictionary = {}
+var health_phase: StringName = &"idle"
 
 func _ready() -> void:
 \tvar folder: String = get_script().resource_path.get_base_dir()
@@ -25,6 +26,7 @@ func _ready() -> void:
 \t\tvar content: Variant = JSON.parse_string(FileAccess.get_file_as_string(folder + "/content.json"))
 \t\tif content is Dictionary:
 \t\t\tcontent_definition = content
+\tvisual.animation_finished.connect(_on_phase_finished)
 \tplay_phase(StringName(asset_manifest.get("default_animation", "idle")))
 
 func play_phase(phase: StringName) -> bool:
@@ -37,6 +39,37 @@ func play_phase(phase: StringName) -> bool:
 \tvisual.visible = bool(info.get("enabled", true))
 \tvisual.play(phase)
 \treturn visual.visible
+
+## Call from the game with server-confirmed HP; this only changes visuals.
+func set_health(current: float, maximum: float) -> bool:
+\tif maximum <= 0.0:
+\t\treturn false
+\tvar ratio: float = clampf(current / maximum * 100.0, 0.0, 100.0)
+\tvar thresholds: Dictionary = content_definition.get("effects", {}).get("hp_thresholds", {})
+\thealth_phase = &"idle"
+\tif ratio <= 0.0:
+\t\thealth_phase = &"destroyed"
+\telif ratio <= float(thresholds.get("critical_percent", 25.0)):
+\t\thealth_phase = &"critical"
+\telif ratio <= float(thresholds.get("damage_percent", 60.0)):
+\t\thealth_phase = &"damage"
+\tif not visual.sprite_frames.has_animation(health_phase):
+\t\tif health_phase == &"critical" and visual.sprite_frames.has_animation(&"damage"):
+\t\t\thealth_phase = &"damage"
+\t\telse:
+\t\t\thealth_phase = &"idle"
+\tif visual.animation == health_phase:
+\t\treturn true
+\treturn play_phase(health_phase)
+
+func show_event(event: StringName) -> bool:
+\tif not event in [&"attack", &"damage", &"heal", &"repair", &"shield", &"item", &"destroyed"]:
+\t\treturn false
+\treturn play_phase(event)
+
+func _on_phase_finished() -> void:
+\tif visual.animation != &"destroyed":
+\t\tplay_phase(health_phase)
 
 func get_icon() -> Texture2D:
 \tvar path: String = get_script().resource_path.get_base_dir() + "/icon.png"
@@ -53,7 +86,7 @@ const manifest={schema:'abyssal.game-asset',version:1,id:assetId,name:options.na
 const first=animations[0],logicalWidth=Number(options.display?.logical_width)||first.width,sceneScale=logicalWidth/first.width;
 let collisionResource='',collisionNodes='',extraSteps=0;const collision=options.content?.collision;if(collision?.shape==='circle'&&Number.isFinite(collision.radius)&&collision.radius>0){extraSteps=1;collisionResource=`[sub_resource type="CircleShape2D" id="HitShape"]\nradius = ${collision.radius/sceneScale}\n\n`;collisionNodes=`\n[node name="HitArea" type="Area2D" parent="."]\ncollision_layer = 0\ncollision_mask = 0\nmonitoring = false\nmonitorable = false\ninput_pickable = false\n\n[node name="CollisionShape2D" type="CollisionShape2D" parent="HitArea"]\nshape = SubResource("HitShape")\ndisabled = true\n`}else if(collision?.shape==='polygon'&&Array.isArray(collision.points)&&collision.points.length>=3&&collision.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite))){collisionNodes=`\n[node name="HitArea" type="Area2D" parent="."]\ncollision_layer = 0\ncollision_mask = 0\nmonitoring = false\nmonitorable = false\ninput_pickable = false\n\n[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HitArea"]\npolygon = PackedVector2Array(${collision.points.flatMap(p=>p.map(v=>v/sceneScale)).join(', ')})\ndisabled = true\n`}
 const scene=`[gd_scene load_steps=${3+extraSteps} format=3]\n\n[ext_resource type="Script" path="res://${folder}asset.gd" id="1"]\n[ext_resource type="SpriteFrames" path="res://${folder}frames.tres" id="2"]\n\n${collisionResource}[node name="EditorAsset" type="Node2D"]\nscale = Vector2(${sceneScale}, ${sceneScale})\nscript = ExtResource("1")\nmetadata/asset_id = "${assetId}"\nmetadata/asset_type = "${options.type}"\n\n[node name="Visual" type="AnimatedSprite2D" parent="."]\nsprite_frames = ExtResource("2")\nanimation = &"${manifest.default_animation}"\ntexture_filter = 2\n${collisionNodes}`;
-const readme=`ABYSSAL DOMINION – SPIELASSET ${assetId}\n\n1. ZIP entpacken und den Ordner assets/ in das aktive Godot-Projekt rebuild/m3052/ kopieren.\n2. Godot öffnen und den automatischen PNG-Import abwarten.\n3. res://${folder}asset.tscn öffnen oder in eine Szene ziehen.\n4. icon.png als Texture2D für Inventar-/Item-Icons verwenden.\n5. Bei Munition play_phase(&"projectile"), play_phase(&"trail"), play_phase(&"impact") usw. aufrufen.\n\nmanifest.json enthält Größen, Pivot, FPS, Phasen, Asset-ID und Prüfsummen. editor.json kann in den Wiki-Editor zurückimportiert werden.\n\nDas Paket enthält keine Vorschau-Schiffe und keinen Meerhintergrund. Gewählte Schatten, Seltenheitsrahmen und VFX sind Teil des Assets.\nDie konkrete Zuordnung zu Item, Loot-Tabelle, Event oder Waffe bleibt ein eigener Integrationsschritt. Der Export lädt nichts auf einen Spielserver hoch und ändert keine Spielwerte.\nSchiffspakete enthalten eine 2D-Einzelansicht. Für fahrbare Spieler-Schiffe fehlen weitere Richtungsansichten; es wird kein 3D-Modell erzeugt.\n`;
+const readme=`ABYSSAL DOMINION – SPIELASSET ${assetId}\n\n1. ZIP entpacken und den Ordner assets/ in das aktive Godot-Projekt rebuild/m3052/ kopieren.\n2. Godot öffnen und den automatischen PNG-Import abwarten.\n3. res://${folder}asset.tscn öffnen oder in eine Szene ziehen.\n4. icon.png als Texture2D für Inventar-/Item-Icons verwenden.\n5. Bei Munition play_phase(&"projectile"), play_phase(&"trail"), play_phase(&"impact") usw. aufrufen.\n\nWelteffekte: set_health(aktuelle_hp, maximale_hp) wählt vorhandene HP-Zustände; show_event(&"attack"), show_event(&"heal"), show_event(&"shield") usw. lösen vorhandene Ereignisse aus. vfx_* sind zusätzliche transparente Effektbögen und werden alternativ zur zusammengesetzten Phase benutzt, nicht doppelt darübergelegt. Schadens-/Heilzahlen im Spritebogen sind vorgerenderte Vorschautexte; dynamische Spielzahlen müssen vom Client gerendert werden.\n\nmanifest.json enthält Größen, Pivot, FPS, Phasen, Asset-ID und Prüfsummen. editor.json kann in den Wiki-Editor zurückimportiert werden.\n\nDas Paket enthält keine Vorschau-Schiffe und keinen Meerhintergrund. Gewählte Schatten, Seltenheitsrahmen und VFX sind Teil des Assets.\nDie konkrete Zuordnung zu Item, Loot-Tabelle, Event oder Waffe bleibt ein eigener Integrationsschritt. Der Export lädt nichts auf einen Spielserver hoch und ändert keine Spielwerte.\nSchiffspakete enthalten eine 2D-Einzelansicht. Für fahrbare Spieler-Schiffe fehlen weitere Richtungsansichten; es wird kein 3D-Modell erzeugt.\n`;
 if(options.content){manifest.content_file='content.json';files.push({name:folder+'content.json',data:options.content})}
 files.push({name:folder+'manifest.json',data:manifest},{name:folder+'editor.json',data:options.editorRecord},{name:folder+'frames.tres',data:spriteFrames(assetId,animations)},{name:folder+'asset.tscn',data:scene},{name:folder+'asset.gd',data:runtime},{name:folder+'README.txt',data:readme});return {blob:await zip(files),manifest,files:files.map(f=>f.name),filename:assetId+'-godot.zip'}}
 globalThis.AbyssalGamePack={id,build,zip,png,crc32};
